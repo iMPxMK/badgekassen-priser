@@ -37,8 +37,8 @@ async function motSiden() {
   else if (!d1.godkjent) daarlig.push(`del 1 ble ikke godkjent: ${d1.feil.join("; ")}`);
   if (!d2) daarlig.push("del 2 ga ikke noe resultat");
   else for (const s of d2.steg) if (s.resultat !== "ok") daarlig.push(`${s.navn}: ${s.resultat}`);
-  // fullført = prisene er godkjent, del 2 er gått gjennom, og Steam stoppet oss ikke
-  const fullfort = !!d1?.godkjent && !!d2 && !d2.gaOpp;
+  // fullført = prisene er godkjent, og hvert steg i del 2 er kjørt (ikke hoppet over) uten at Steam stoppet oss
+  const fullfort = !!d1?.godkjent && !!d2 && !d2.gaOpp && !d2.steg.some((s) => s.resultat.startsWith("hoppet over"));
   if (!prove && (d1 || d2)) {
     st.netter = [...(st.netter ?? []).filter((n) => n.natt !== natt), { natt, fullfort, start: d1?.start ?? d2?.start, slutt: d2?.slutt ?? d1?.slutt }];
     fs.writeFileSync(STATUS, JSON.stringify(st, null, 1) + "\n");
