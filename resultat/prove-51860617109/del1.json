@@ -1,0 +1,37 @@
+{
+ "natt": "prove",
+ "prove": true,
+ "start": "2026-12-25T22:56:25.964Z",
+ "slutt": "2026-12-25T23:00:25.128Z",
+ "kode": 0,
+ "strupinger": 0,
+ "gaOpp": false,
+ "siste": [
+  "- Nett: 0 nettverksfeil, 0 strupinger, 0 uten valuta, kurs fra norges-bank",
+  "- Tid: 237 sek",
+  "- Publisert: 3000 rader, 1709 spill"
+ ],
+ "godkjent": true,
+ "feil": [],
+ "tall": {
+  "spill": 1709,
+  "spillFor": 1716,
+  "rader": 3000,
+  "topp": 30,
+  "ferske": 30,
+  "oppslag": 70,
+  "nettfeil": 0,
+  "utenPris": 0,
+  "eldreEnn7d": 1542,
+  "utenSettpris": 0,
+  "hentet": 65
+ },
+ "motForrige": {
+  "felles": 63,
+  "like": 58,
+  "over10": 1,
+  "mistet": 0,
+  "store": [],
+  "antallStore": 0
+ }
+}
