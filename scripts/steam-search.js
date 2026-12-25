@@ -1,6 +1,7 @@
 /**
  * Steams markedssøk slik det er etter ombyggingen i november 2026 (den gamle adressen market/search/render svarer 404).
- * Uten innlogging, og bare laveste utsalgspris: `cBuyOrders` er alltid 0 her, så
+ * Brukes av nattjobbens fetch-icons.js, fetch-boosters.js, fetch-card-market.js og market-prices.js. Python-motoren har sin egen
+ * utgave (fetch_search_page i fetch_prices.py). Uten innlogging, og bare laveste utsalgspris: `cBuyOrders` er alltid 0 her, så
  * kjøpsordrene må fortsatt hentes én og én fra ordreboka.
  *
  *   GET market/actions?q=Search&qp=[{ appid: 753, filters: { Game: ["app_908050", …], item_class: ["item_class_2"], … },
@@ -116,4 +117,16 @@ async function canary(get) {
   return p.rows.some((x) => x.h.startsWith("440-") && x.ask !== null) ? null : "søket finner ikke en boosterpakke som alltid er til salgs (filtrene kan ha fått nye navn)";
 }
 
-module.exports = { GAMES_MAX, ITEM_CLASS, PAGE_MAX, SEARCH_GAP_MS, canary, dollars, parseSearch, searchGap, searchUrl, steamGet };
+/** Pausene etter struping når Steam ikke sier hvor lenge: 90 s, 5 min, 15 min. Den fjerde strupingen stopper skriptet (`MAX_THROTTLE`). */
+const THROTTLE_WAITS_MS = [90000, 300000, 900000];
+const MAX_THROTTLE = THROTTLE_WAITS_MS.length + 1;
+const throttleWaitMs = (n) => THROTTLE_WAITS_MS[Math.min(Math.max(n, 1), THROTTLE_WAITS_MS.length) - 1];
+/** Retry-After (sekunder eller HTTP-dato) → sekunder, null = ikke oppgitt */
+function retryAfterS(value, now = Date.now()) {
+  if (value === null || value === undefined || value === "") return null;
+  const n = Number(value);
+  const s = Number.isFinite(n) ? n : Math.ceil((Date.parse(value) - now) / 1000);
+  return Number.isFinite(s) && s > 0 ? s : null;
+}
+
+module.exports = { MAX_THROTTLE, retryAfterS, throttleWaitMs, GAMES_MAX, ITEM_CLASS, PAGE_MAX, SEARCH_GAP_MS, canary, dollars, parseSearch, searchGap, searchUrl, steamGet };

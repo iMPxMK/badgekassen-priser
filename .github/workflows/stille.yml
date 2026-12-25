@@ -1,0 +1,28 @@
+# Varsler med en sak når prisjobben ikke har fullført en natt på over 30 timer. Spør aldri Steam.
+name: Går prisjobben
+
+on:
+  schedule:
+    - cron: "37 4,10,16,22 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  sjekk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env: { GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { ref: testdata, path: t, sparse-checkout: status.json, sparse-checkout-cone-mode: false }
+      - id: s
+        run: node scripts/stille.js
+      - if: steps.s.outputs.tekst != ''
+        env: { TEKST: "${{ steps.s.outputs.tekst }}" }
+        run: |
+          nr=$(gh issue list --state open --search 'in:title "Prisjobben står"' --json number --jq '.[0].number // empty')
+          [ -n "$nr" ] || gh issue create --title "Prisjobben står" --body "$TEKST"

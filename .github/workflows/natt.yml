@@ -1,0 +1,121 @@
+# Testnettene: henter prisene om natta, i to deler på høyst 5,5 timer hver. Skriver bare til grenen `testdata`.
+# GitHub starter planlagte jobber flere timer for sent, derfor fire tidspunkt. Vakten slipper gjennom den første i vinduet
+# 16:30–06:10 UTC, én gang per natt, og ingen flere etter tre fullførte netter (scripts/natt-lib.js).
+name: Prisnatt
+
+on:
+  schedule:
+    - cron: "23 13 * * *"
+    - cron: "23 15 * * *"
+    - cron: "41 17 * * *"
+    - cron: "53 19 * * *"
+  workflow_dispatch:
+    inputs:
+      prove:
+        description: "Kort prøve (ca. 15 min). Uten kryss: en hel natt, om vakten sier ja."
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+# ett om gangen mot Steam, også sammen med «Prøve mot Steam»
+concurrency:
+  group: steam
+  cancel-in-progress: false
+
+env:
+  PROVE: ${{ github.event_name == 'workflow_dispatch' && inputs.prove }}
+
+jobs:
+  vakt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      kjor: ${{ steps.v.outputs.kjor }}
+      natt: ${{ steps.v.outputs.natt }}
+      frist: ${{ steps.v.outputs.frist }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { ref: testdata, path: t, sparse-checkout: status.json, sparse-checkout-cone-mode: false }
+      - run: node --test tests/*.test.js
+      - id: v
+        run: node scripts/vakt.js
+
+  del1:
+    name: Del 1, kjøpsordrene
+    needs: vakt
+    if: needs.vakt.outputs.kjor == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    permissions: { contents: write }
+    env: { NATT: "${{ needs.vakt.outputs.natt }}", FRIST: "${{ needs.vakt.outputs.frist }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { ref: testdata, path: t }
+      - run: node scripts/natt.js del1
+      - run: bash scripts/lagre.sh del1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: del1, path: resultat, retention-days: 14, if-no-files-found: ignore }
+
+  del2:
+    name: Del 2, pakker, kort og billigste
+    needs: [vakt, del1]
+    if: ${{ !cancelled() && needs.vakt.outputs.kjor == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    permissions: { contents: write }
+    env: { NATT: "${{ needs.vakt.outputs.natt }}", FRIST: "${{ needs.vakt.outputs.frist }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { ref: testdata, path: t }
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with: { name: del1, path: resultat }
+      - run: node scripts/natt.js del2
+      - run: bash scripts/lagre.sh del2
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: del2, path: resultat/del2.json, retention-days: 14, if-no-files-found: ignore }
+
+  rapport:
+    name: Dagsrapport
+    needs: [vakt, del1, del2]
+    if: ${{ always() && needs.vakt.outputs.kjor == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions: { contents: write, issues: write }
+    env: { NATT: "${{ needs.vakt.outputs.natt }}", GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { ref: testdata, path: t }
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with: { path: resultat, merge-multiple: true }
+      - id: r
+        run: node scripts/rapport.js
+      - run: bash scripts/lagre.sh rapport
+      - name: Legg rapporten i saken «Dagsrapport, testnettene» (gir e-post til den som følger repoet)
+        run: |
+          nr=$(gh issue list --state open --search 'in:title "Dagsrapport, testnettene"' --json number --jq '.[0].number // empty')
+          if [ -n "$nr" ]; then gh issue comment "$nr" --body-file resultat/rapport.md
+          else gh issue create --title "Dagsrapport, testnettene" --body-file resultat/rapport.md; fi
+      - name: Rød kjøring når noe må ses på
+        if: steps.r.outputs.daarlig == 'true'
+        run: exit 1
+
+  varsel:
+    name: Varsel når jobben selv feiler
+    needs: [vakt, rapport]
+    if: ${{ failure() && needs.rapport.result != 'failure' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: { issues: write }
+    steps:
+      - run: gh issue create --repo "$GITHUB_REPOSITORY" --title "Prisjobben feilet" --body "Se kjøringen, $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+        env: { GH_TOKEN: "${{ github.token }}" }
