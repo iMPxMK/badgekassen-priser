@@ -27,6 +27,7 @@
 
 const fs = require("fs");
 const path = require("path");
+const { MAX_THROTTLE, retryAfterS, throttleWaitMs } = require("./steam-search.js");
 
 const root = path.resolve(__dirname, "..");
 const badgesPath = path.join(root, "data", "badges.json");
@@ -282,12 +283,18 @@ async function runGems(badges, sce, gems) {
   for (const a of Object.keys(badges.games || {})) if (!order.includes(a)) order.push(a);
   const todo = order.filter((a) => !gems.games[a] || !gems.games[a].at || Date.now() - new Date(gems.games[a].at).getTime() > MAX_AGE).slice(0, cap);
   console.log(`Gem-verdier: ${todo.length} spill mangler (${order.length - todo.length} fra før).`);
+  let struping = 0;
+  let pause = GOO_SLEEP;
   const goo = async (appid, type, border) => {
-    await sleep(GOO_SLEEP);
+    await sleep(pause);
     const res = await get(`https://steamcommunity.com/auction/ajaxgetgoovalueforitemtype/?appid=${appid}&item_type=${type}&border_color=${border}`);
     if (res.status === 429 || res.status === 403) {
-      console.log(`  Steam ${res.status} på gem-verdi, venter 5 min`);
-      await sleep(300000);
+      if (++struping >= MAX_THROTTLE) return null;
+      const ra = retryAfterS(res.headers.get("retry-after"));
+      const ms = ra ? ra * 1000 : throttleWaitMs(struping);
+      pause = Math.min(pause * 2, 28000);
+      console.log(`  Steam struper (${res.status}) på gem-verdi, venter ${Math.round(ms / 1000)} s (${struping}/${MAX_THROTTLE})`);
+      await sleep(ms);
       return null;
     }
     if (!res.ok) return null;
@@ -296,6 +303,10 @@ async function runGems(badges, sce, gems) {
   };
   let n = 0;
   for (const appid of todo) {
+    if (struping >= MAX_THROTTLE) {
+      console.log("Stoppet: Steam struper.");
+      break;
+    }
     const cards = (sce[appid] && sce[appid].counts && sce[appid].counts.cards) || (badges.games && badges.games[appid] && badges.games[appid].cards) || 0;
     const card = await goo(appid, 2, 0);
     if (card === null) continue;
