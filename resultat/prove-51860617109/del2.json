@@ -1,0 +1,70 @@
+{
+ "natt": "prove",
+ "prove": true,
+ "start": "2026-12-25T23:00:42.763Z",
+ "steg": [
+  {
+   "navn": "Boosterpakker",
+   "resultat": "ok",
+   "minutter": 0.7,
+   "strupinger": 0,
+   "poster": 2315,
+   "siste": [
+    "270190  270190-1Heart Booster Pack: 5,27 kr (64 kjøpsordre), utsalg 7,96 kr",
+    "2738750  2738750-REYNATIS Booster Pack: 2,59 kr (99 kjøpsordre), utsalg 36,82 kr",
+    "I fila: 2315 spill, 2304 med pakke (2058 med bilde), 2304 med pris."
+   ]
+  },
+  {
+   "navn": "Kortpriser",
+   "resultat": "ok",
+   "minutter": 0.1,
+   "strupinger": 0,
+   "poster": 876,
+   "siste": [
+    "Kortpriser fra markedet: 1716 spill, 2 på tur (2 uten kortliste), 2 søk minst. I fila fra før: 874 spill, 6984 kortpriser. Maks 2 spill, eldre enn 3 d, maks 5 min.",
+    "Ferdig etter 7 s og 2 forespørsler: 2 kortsøk, 12 kort (12 med pris), 0 tomme svar som ikke overskrev noe, 0 ubrukelige svar, 0 nettverksfeil, 0 strupinger.",
+    "I fila: 876 spill, 6997 kort, 6996 med pris."
+   ]
+  },
+  {
+   "navn": "Billigste badges",
+   "resultat": "ok",
+   "minutter": 0.5,
+   "strupinger": 0,
+   "poster": 3609,
+   "siste": [
+    "billigste: 512 kandidater (300 vanlige, 300 foil), 516 med kortliste, 3599 ordrebøker fra før",
+    "billigste: 2472 av 2472 ordrebøker skal hentes (budsjett 10)",
+    "billigste: ferdig, 10 kall til Steam på 1 min"
+   ]
+  },
+  {
+   "navn": "Utsalgspriser",
+   "resultat": "ok",
+   "minutter": 0.6,
+   "strupinger": 0,
+   "poster": null,
+   "siste": [
+    "Markedets utsalgspriser: 14109 spill, 11509 på tur (eldre enn 14 d). Fra før: 40648 priser i 2600 spill. Høyst 5 kall og 5 min.",
+    "Ferdig: 0 spill og 0 priser på 5 kall (1 runder ikke hele, 0 ubrukelige svar, 0 nettfeil, 0 strupinger). Stoppet: kallbudsjettet er brukt.",
+    "I alt: 40648 priser i 2600 spill."
+   ]
+  },
+  {
+   "navn": "SteamCardExchange",
+   "resultat": "ok",
+   "minutter": 0.3,
+   "strupinger": 0,
+   "poster": 3237,
+   "siste": [
+    "Kortpriser: 5 av 1716 spill hentes på nytt (eldre enn 3 d, maks 5).",
+    "Kortpriser ferdig: 5 hentet nå, 1706 av 1716 spill har priser.",
+    "Ferdig."
+   ]
+  }
+ ],
+ "strupinger": 0,
+ "gaOpp": false,
+ "slutt": "2026-12-25T23:03:37.387Z"
+}
