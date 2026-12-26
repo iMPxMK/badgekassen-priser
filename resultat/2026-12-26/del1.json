@@ -1,0 +1,115 @@
+{
+ "natt": "2026-12-26",
+ "prove": false,
+ "start": "2026-12-26T18:14:03.536Z",
+ "slutt": "2026-12-26T23:09:00.691Z",
+ "kode": 0,
+ "strupinger": 0,
+ "gaOpp": false,
+ "siste": [
+  "- Nett: 1 nettverksfeil, 0 strupinger, 0 uten valuta, kurs fra norges-bank",
+  "- Tid: 17695 sek",
+  "- Publisert: 3000 rader, 1725 spill"
+ ],
+ "godkjent": false,
+ "feil": [
+  "bare 1311 av de 1500 beste har fersk pris (krever 95 %)"
+ ],
+ "tall": {
+  "spill": 1725,
+  "spillFor": 1716,
+  "rader": 3000,
+  "topp": 1500,
+  "ferske": 1311,
+  "oppslag": 5462,
+  "nettfeil": 1,
+  "utenPris": 0,
+  "eldreEnn7d": 1242,
+  "utenSettpris": 0,
+  "hentet": 5344
+ },
+ "motForrige": {
+  "felles": 4459,
+  "like": 3263,
+  "over10": 1448,
+  "mistet": 55,
+  "store": [
+   {
+    "h": "2004080-Pink Bedroom",
+    "fra": 4.04,
+    "til": 0.95
+   },
+   {
+    "h": "552200-:kuromame:",
+    "fra": 2.84,
+    "til": 0.1
+   },
+   {
+    "h": "757300-Bunker",
+    "fra": 2.78,
+    "til": 0.65
+   },
+   {
+    "h": "1370170-Merry Christmas Theme",
+    "fra": 5.89,
+    "til": 3.77
+   },
+   {
+    "h": "520680-:mosaic:",
+    "fra": 2.04,
+    "til": 0.4
+   },
+   {
+    "h": "355240-Sound of Crustaceans",
+    "fra": 1.0801,
+    "til": 2.47
+   },
+   {
+    "h": "2131640-Background_7",
+    "fra": 2.43,
+    "til": 1.15
+   },
+   {
+    "h": "520080-The beginning",
+    "fra": 1.2351,
+    "til": 0.14
+   },
+   {
+    "h": "1629210-:EM_CuteHeart:",
+    "fra": 1.9334,
+    "til": 0.89
+   },
+   {
+    "h": "761600-Inabayama Castle",
+    "fra": 3.06,
+    "til": 2.27
+   },
+   {
+    "h": "2961460-回忆",
+    "fra": 1.3497,
+    "til": 2.12
+   },
+   {
+    "h": "1684610-Magical Girl",
+    "fra": 1.8168,
+    "til": 1.05
+   },
+   {
+    "h": "316180-SanLo Red",
+    "fra": 3,
+    "til": 2.24
+   },
+   {
+    "h": "1808780-:a_date:",
+    "fra": 2.2,
+    "til": 1.47
+   },
+   {
+    "h": "1141760-:dogeShock:",
+    "fra": 0.8,
+    "til": 0.07
+   }
+  ],
+  "antallStore": 162
+ }
+}
