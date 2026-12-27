@@ -1,0 +1,82 @@
+{
+ "natt": "2026-12-26",
+ "prove": false,
+ "start": "2026-12-26T23:09:18.627Z",
+ "steg": [
+  {
+   "navn": "Boosterpakker",
+   "resultat": "ok",
+   "minutter": 22.5,
+   "strupinger": 0,
+   "poster": 2363,
+   "siste": [
+    "270190  270190-1Heart Booster Pack: 5,27 kr (64 kjøpsordre), utsalg 8,16 kr",
+    "2738750  2738750-REYNATIS Booster Pack: 2,59 kr (99 kjøpsordre), utsalg 36,82 kr",
+    "I fila: 2363 spill, 2352 med pakke (2105 med bilde), 2352 med pris."
+   ]
+  },
+  {
+   "navn": "Kortpriser",
+   "resultat": "ok",
+   "minutter": 19.2,
+   "strupinger": 0,
+   "poster": 1011,
+   "siste": [
+    "125/150 spill, 136 forespørsler",
+    "Ferdig etter 1150 s og 161 forespørsler: 161 kortsøk, 939 kort (939 med pris), 0 tomme svar som ikke overskrev noe, 0 ubrukelige svar, 0 nettverksfeil, 0 strupinger.",
+    "I fila: 1011 spill, 7857 kort, 7856 med pris."
+   ]
+  },
+  {
+   "navn": "Billigste badges",
+   "resultat": "ok",
+   "minutter": 103.4,
+   "strupinger": 0,
+   "poster": 4937,
+   "siste": [
+    "ordrebøker 1750/1800 (101 min)",
+    "ordrebøker 1800/1800 (103 min)",
+    "billigste: ferdig, 1980 kall til Steam på 103 min"
+   ]
+  },
+  {
+   "navn": "Utsalgspriser",
+   "resultat": "ok",
+   "minutter": 36.6,
+   "strupinger": 0,
+   "poster": null,
+   "siste": [
+    "2000/11514 spill, 27849 priser, 290 kall, 2114 s",
+    "Ferdig: 2000 spill og 27849 priser på 300 kall (1 runder ikke hele, 0 ubrukelige svar, 0 nettfeil, 0 strupinger). Stoppet: kallbudsjettet er brukt.",
+    "I alt: 68497 priser i 4600 spill."
+   ]
+  },
+  {
+   "navn": "Gems-verdier",
+   "resultat": "ok",
+   "minutter": 2.4,
+   "strupinger": 0,
+   "poster": 3053,
+   "siste": [
+    "Gem-verdier: 15 spill mangler (1701 fra før).",
+    "Gem-verdier ferdig: 15 spill hentet nå, 3053 totalt.",
+    "Ferdig."
+   ]
+  },
+  {
+   "navn": "SteamCardExchange",
+   "resultat": "ok",
+   "minutter": 21.2,
+   "strupinger": 0,
+   "poster": 3245,
+   "siste": [
+    "kortpriser 400/400",
+    "Kortpriser ferdig: 400 hentet nå, 1716 av 1716 spill har priser.",
+    "Ferdig."
+   ]
+  }
+ ],
+ "strupinger": 0,
+ "gaOpp": false,
+ "slutt": "2026-12-27T02:35:15.759Z"
+}
