@@ -1,0 +1,113 @@
+{
+ "natt": "2026-12-27",
+ "prove": false,
+ "start": "2026-12-27T18:32:09.368Z",
+ "slutt": "2026-12-27T23:38:39.619Z",
+ "kode": 0,
+ "strupinger": 0,
+ "gaOpp": false,
+ "siste": [
+  "- Nett: 0 nettverksfeil, 0 strupinger, 0 uten valuta, kurs fra norges-bank",
+  "- Tid: 18388 sek",
+  "- Publisert: 3000 rader, 1698 spill"
+ ],
+ "godkjent": true,
+ "feil": [],
+ "tall": {
+  "spill": 1698,
+  "spillFor": 1716,
+  "rader": 3000,
+  "topp": 1500,
+  "ferske": 1500,
+  "oppslag": 5540,
+  "nettfeil": 0,
+  "utenPris": 0,
+  "eldreEnn7d": 742,
+  "utenSettpris": 0,
+  "hentet": 5356
+ },
+ "motForrige": {
+  "felles": 4492,
+  "like": 2631,
+  "over10": 1556,
+  "mistet": 45,
+  "store": [
+   {
+    "h": "2004080-Pink Bedroom",
+    "fra": 4.04,
+    "til": 0.95
+   },
+   {
+    "h": "552200-:kuromame:",
+    "fra": 2.84,
+    "til": 0.1
+   },
+   {
+    "h": "496660-:TheLetterR:",
+    "fra": 8.25,
+    "til": 5.91
+   },
+   {
+    "h": "1370170-Merry Christmas Theme",
+    "fra": 5.89,
+    "til": 3.62
+   },
+   {
+    "h": "551550-RANK \"D\" (Profile Background)",
+    "fra": 1.4033,
+    "til": 3.63
+   },
+   {
+    "h": "2876250-:kanna_butterfly:",
+    "fra": 5.2,
+    "til": 3.01
+   },
+   {
+    "h": "757300-Bunker",
+    "fra": 2.78,
+    "til": 0.65
+   },
+   {
+    "h": "367350-Pink Heart Land",
+    "fra": 4.98,
+    "til": 3.08
+   },
+   {
+    "h": "501020-:ColorCorn:",
+    "fra": 2.0188,
+    "til": 0.31
+   },
+   {
+    "h": "520680-:mosaic:",
+    "fra": 2.04,
+    "til": 0.4
+   },
+   {
+    "h": "2616720-3 Looming Owls",
+    "fra": 2,
+    "til": 0.49
+   },
+   {
+    "h": "2999030-:coolestcat:",
+    "fra": 2.14,
+    "til": 0.65
+   },
+   {
+    "h": "355240-Sound of Crustaceans",
+    "fra": 1.0801,
+    "til": 2.55
+   },
+   {
+    "h": "2824490-The Demon King (Black and White)",
+    "fra": 4.65,
+    "til": 3.19
+   },
+   {
+    "h": "1246250-The Ascendance of Gorby",
+    "fra": 4.34,
+    "til": 2.92
+   }
+  ],
+  "antallStore": 309
+ }
+}
