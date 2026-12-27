@@ -58,10 +58,11 @@ async function del1() {
   const for_ = les(path.join(T, "badges.json"));
   const prisFor = les(path.join(T, "prices.json")).items;
   const maks = Math.max(60, igjen());
-  // VERIFY_TOP 1700: kravet er fersk pris på 95 % av de 1 500 beste, og med 600 er bare de med profitt sikre
+  // VERIFY_TOP 3000 av 4000: kravet er fersk pris på 95 % av de 1 500 beste ETTER hentingen. Mange gamle priser faller når de sjekkes,
+  // og da rykker neste gjenstand på lista opp. Med 1700 var den ofte ikke sjekket (natta 26. des 2026: 1 311 av 1 500)
   const env = PROVE
     ? { BUDGET: "70", VERIFY_TOP: "60", VERIFY_CAP: "60", RECHECK_CAP: "5", POOL_CAP: "5", TOP_POOL_CAP: "0", MAX_SECONDS: "900" }
-    : { BUDGET: "9000", VERIFY_TOP: "1700", VERIFY_CAP: "4000", RECHECK_CAP: "1000", POOL_CAP: "1500", TOP_POOL_CAP: "1000", MAX_SECONDS: String(maks) };
+    : { BUDGET: "9000", VERIFY_TOP: "3000", VERIFY_CAP: "4000", RECHECK_CAP: "1000", POOL_CAP: "1500", TOP_POOL_CAP: "1000", MAX_SECONDS: String(maks) };
   const r = await kjor("python3", ["scripts/fetch_prices.py"], { ...env, DATA_DIR: kopi, SLEEP: "3", RECHECK_DAYS: "14", TOP_POOL_GAMES: "50", TOP_POOL_DAYS: "3", MAX_SCREEN_AGE_DAYS: "45", ICON_BUDGET: "0", MIN_BUY_ORDERS: "2" }, maks + 240);
   const ut = { natt: process.env.NATT, prove: PROVE, start: new Date(start).toISOString(), slutt: iso(), kode: r.kode, strupinger: r.struping, gaOpp: r.gaOpp, siste: r.siste, godkjent: false, feil: [] };
   if (r.kode !== 0) ut.feil.push(r.kode === 3 ? "motoren godtok ikke sine egne priser" : r.avbrutt ? "tiden var ute" : `motoren stoppet med kode ${r.kode}`);
