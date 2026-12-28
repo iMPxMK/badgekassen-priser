@@ -1,0 +1,82 @@
+{
+ "natt": "2026-12-27",
+ "prove": false,
+ "start": "2026-12-27T23:39:07.645Z",
+ "steg": [
+  {
+   "navn": "Boosterpakker",
+   "resultat": "ok",
+   "minutter": 23.9,
+   "strupinger": 0,
+   "poster": 2427,
+   "siste": [
+    "3341510  3341510-Neptunia Game Maker R:Evolution Booster Pack: 7,06 kr (63 kjøpsordre), utsalg 29,85 kr",
+    "717690  717690-OVERKILL's The Walking Dead Booster Pack: 5,37 kr (191 kjøpsordre), utsalg 10,75 kr",
+    "I fila: 2427 spill, 2416 med pakke (2163 med bilde), 2416 med pris."
+   ]
+  },
+  {
+   "navn": "Kortpriser",
+   "resultat": "ok",
+   "minutter": 18.8,
+   "strupinger": 0,
+   "poster": 1099,
+   "siste": [
+    "125/150 spill, 132 forespørsler",
+    "Ferdig etter 1129 s og 157 forespørsler: 157 kortsøk, 957 kort (957 med pris), 0 tomme svar som ikke overskrev noe, 0 ubrukelige svar, 0 nettverksfeil, 0 strupinger.",
+    "I fila: 1099 spill, 8454 kort, 8453 med pris."
+   ]
+  },
+  {
+   "navn": "Billigste badges",
+   "resultat": "ok",
+   "minutter": 97.2,
+   "strupinger": 0,
+   "poster": 5492,
+   "siste": [
+    "ordrebøker 1750/1800 (95 min)",
+    "ordrebøker 1800/1800 (97 min)",
+    "billigste: ferdig, 1869 kall til Steam på 97 min"
+   ]
+  },
+  {
+   "navn": "Utsalgspriser",
+   "resultat": "ok",
+   "minutter": 36.5,
+   "strupinger": 0,
+   "poster": null,
+   "siste": [
+    "2000/9517 spill, 26903 priser, 280 kall, 2034 s",
+    "Ferdig: 2100 spill og 28155 priser på 300 kall (1 runder ikke hele, 0 ubrukelige svar, 0 nettfeil, 0 strupinger). Stoppet: kallbudsjettet er brukt.",
+    "I alt: 96652 priser i 6700 spill."
+   ]
+  },
+  {
+   "navn": "Gems-verdier",
+   "resultat": "ok",
+   "minutter": 3.9,
+   "strupinger": 0,
+   "poster": 3078,
+   "siste": [
+    "gem-verdier 25/25",
+    "Gem-verdier ferdig: 25 spill hentet nå, 3078 totalt.",
+    "Ferdig."
+   ]
+  },
+  {
+   "navn": "SteamCardExchange",
+   "resultat": "ok",
+   "minutter": 21.5,
+   "strupinger": 0,
+   "poster": 3268,
+   "siste": [
+    "kortpriser 400/400",
+    "Kortpriser ferdig: 400 hentet nå, 1698 av 1698 spill har priser.",
+    "Ferdig."
+   ]
+  }
+ ],
+ "strupinger": 0,
+ "gaOpp": false,
+ "slutt": "2026-12-28T03:01:35.544Z"
+}
