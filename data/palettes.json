@@ -1,0 +1,62 @@
+{
+ "games": {
+  "425650": {
+   "key": "#e78d2e",
+   "deep": "#3b121c",
+   "source": "425650-:hf1up:"
+  },
+  "440660": {
+   "key": "#72698f",
+   "deep": "#21202c",
+   "source": "440660-Nebula"
+  },
+  "500590": {
+   "key": null,
+   "deep": null,
+   "source": "500590-Wolfie",
+   "note": "gråtone, standardstemning"
+  },
+  "585820": {
+   "key": null,
+   "deep": null,
+   "source": "585820-The Portal",
+   "note": "gråtone, standardstemning"
+  },
+  "589850": {
+   "key": "#00c6ef",
+   "deep": "#112331",
+   "source": "589850-:ButterflyBeydo:"
+  },
+  "598480": {
+   "key": "#0d131b",
+   "deep": "#4b4a42",
+   "source": "598480-:woo_rose:"
+  },
+  "679990": {
+   "key": "#fde148",
+   "deep": "#2c1528",
+   "source": "679990-:cagedsunset:"
+  },
+  "931500": {
+   "key": "#732934",
+   "deep": "#2b0e12",
+   "source": "931500-Flandre Scarlet"
+  },
+  "1061730": {
+   "key": "#a14644",
+   "deep": "#381417",
+   "source": "1061730-:smbheart:"
+  },
+  "1995880": {
+   "key": null,
+   "deep": null,
+   "source": "1995880-From the Blackness",
+   "note": "gråtone, standardstemning"
+  },
+  "2413050": {
+   "key": "#ff13b4",
+   "deep": "#470e3c",
+   "source": "2413050-:1985heart:"
+  }
+ }
+}

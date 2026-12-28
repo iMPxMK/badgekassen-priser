@@ -1,0 +1,1151 @@
+{
+ "425650-:hf1up:": {
+  "sig": "{\"eyes\": [{\"h\": 0.061, \"w\": 0.118, \"x\": 0.3299, \"y\": 0.5513}, {\"h\": 0.0631, \"w\": 0.0618, \"x\": 0.4972, \"y\": 0.6048}], \"face\": {\"h\": 0.5155, \"w\": 0.6651, \"x\": 0.1697, \"y\": 0.4347}, \"mouth\": {\"h\": 0.1782, \"w\": 0.5081, \"x\": 0.2777, \"y\": 0.6575}, \"pass\": 1, \"pbase\": null, \"raw\": 8, \"scores\": {\"eyes\": 0.051, \"face\": 0.239, \"mouth\": 0.09}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [
+   {
+    "x": 0.3299,
+    "y": 0.5513,
+    "w": 0.118,
+    "h": 0.061
+   },
+   {
+    "x": 0.4972,
+    "y": 0.6048,
+    "w": 0.0618,
+    "h": 0.0631
+   }
+  ],
+  "mirrored": false,
+  "mouth": {
+   "x": 0.2777,
+   "y": 0.6575,
+   "w": 0.5081,
+   "h": 0.1782
+  },
+  "mouthCurve": 1.375,
+  "rig": true,
+  "files": {
+   "base": "/life/425650-hf1up/base.webp",
+   "eyes": "/life/425650-hf1up/eyes.webp",
+   "mouth-0": "/life/425650-hf1up/mouth-0.webp",
+   "mouth-1": "/life/425650-hf1up/mouth-1.webp",
+   "mouth-2": "/life/425650-hf1up/mouth-2.webp"
+  },
+  "skin": "#ff9321",
+  "cov": {
+   "eyes": [
+    0.988,
+    0.951
+   ],
+   "mouth": 0.597
+  }
+ },
+ "589850-:ButterflyBeydo:": {
+  "sig": "{\"eyes\": [], \"face\": null, \"mouth\": null, \"pass\": 1, \"pbase\": \"/life/589850-ButterflyBeydo/pbase.webp\", \"raw\": 0, \"scores\": {\"eyes\": 0.0, \"face\": 0, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [],
+  "mirrored": false,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": false,
+  "reason": "ingen øyne"
+ },
+ "598480-:woo_rose:": {
+  "sig": "{\"eyes\": [], \"face\": null, \"mouth\": null, \"pass\": 1, \"pbase\": null, \"raw\": 0, \"scores\": {\"eyes\": 0.0, \"face\": 0, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [],
+  "mirrored": false,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": false,
+  "reason": "ingen øyne"
+ },
+ "1061730-:smbbanana:": {
+  "sig": "{\"eyes\": [], \"face\": null, \"mouth\": null, \"pass\": 1, \"pbase\": null, \"raw\": 0, \"scores\": {\"eyes\": 0.0, \"face\": 0, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [],
+  "mirrored": false,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": false,
+  "reason": "ingen øyne"
+ },
+ "1061730-:smbhammer:": {
+  "sig": "{\"eyes\": [], \"face\": null, \"mouth\": null, \"pass\": 1, \"pbase\": null, \"raw\": 0, \"scores\": {\"eyes\": 0.0, \"face\": 0, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [],
+  "mirrored": false,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": false,
+  "reason": "ingen øyne"
+ },
+ "1061730-:smbheart:": {
+  "sig": "{\"eyes\": [], \"face\": null, \"mouth\": null, \"pass\": 1, \"pbase\": null, \"raw\": 0, \"scores\": {\"eyes\": 0.0, \"face\": 0, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [],
+  "mirrored": false,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": false,
+  "reason": "ingen øyne"
+ },
+ "1061730-:smbmoon:": {
+  "sig": "{\"eyes\": [], \"face\": null, \"mouth\": null, \"pass\": 1, \"pbase\": null, \"raw\": 0, \"scores\": {\"eyes\": 0.0, \"face\": 0, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [],
+  "mirrored": false,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": false,
+  "reason": "ingen øyne"
+ },
+ "1061730-:smbskull:": {
+  "sig": "{\"eyes\": [{\"h\": 0.2704, \"w\": 0.2412, \"x\": 0.2482, \"y\": 0.3257}, {\"h\": 0.2667, \"w\": 0.2386, \"x\": 0.5574, \"y\": 0.3318}], \"face\": {\"h\": 0.9176, \"w\": 0.8527, \"x\": 0.0805, \"y\": 0.0596}, \"mouth\": {\"h\": 0.3208, \"w\": 0.4366, \"x\": 0.1084, \"y\": 0.607}, \"pass\": 1, \"pbase\": null, \"raw\": 10, \"scores\": {\"eyes\": 0.113, \"face\": 0.134, \"mouth\": 0.09}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [
+   {
+    "x": 0.2482,
+    "y": 0.3257,
+    "w": 0.2412,
+    "h": 0.2704
+   },
+   {
+    "x": 0.5574,
+    "y": 0.3318,
+    "w": 0.2386,
+    "h": 0.2667
+   }
+  ],
+  "mirrored": false,
+  "mouth": {
+   "x": 0.1084,
+   "y": 0.607,
+   "w": 0.4366,
+   "h": 0.3208
+  },
+  "mouthCurve": -0.158,
+  "rig": true,
+  "files": {
+   "base": "/life/1061730-smbskull/base.webp",
+   "eyes": "/life/1061730-smbskull/eyes.webp",
+   "mouth-0": "/life/1061730-smbskull/mouth-0.webp",
+   "mouth-1": "/life/1061730-smbskull/mouth-1.webp",
+   "mouth-2": "/life/1061730-smbskull/mouth-2.webp"
+  },
+  "skin": "#d9cbbd",
+  "cov": {
+   "eyes": [
+    0.585,
+    0.573
+   ],
+   "mouth": 0.633
+  }
+ },
+ "1995880-:adbucket:": {
+  "sig": "{\"eyes\": [], \"face\": null, \"mouth\": null, \"pass\": 1, \"pbase\": null, \"raw\": 0, \"scores\": {\"eyes\": 0.0, \"face\": 0, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [],
+  "mirrored": false,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": false,
+  "reason": "ingen øyne"
+ },
+ "1995880-:addogbed:": {
+  "sig": "{\"eyes\": [{\"h\": 0.0629, \"w\": 0.0869, \"x\": 0.0979, \"y\": 0.3889}, {\"h\": 0.0777, \"w\": 0.0996, \"x\": 0.8384, \"y\": 0.3722}], \"face\": null, \"mouth\": null, \"pass\": 1, \"pbase\": null, \"raw\": 6, \"scores\": {\"eyes\": 0.138, \"face\": 0, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [
+   {
+    "x": 0.0979,
+    "y": 0.3889,
+    "w": 0.0869,
+    "h": 0.0629
+   },
+   {
+    "x": 0.8384,
+    "y": 0.3722,
+    "w": 0.0996,
+    "h": 0.0777
+   }
+  ],
+  "mirrored": false,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": true,
+  "files": {
+   "base": "/life/1995880-addogbed/base.webp",
+   "eyes": "/life/1995880-addogbed/eyes.webp",
+   "mouth-0": "/life/1995880-addogbed/mouth-0.webp",
+   "mouth-1": "/life/1995880-addogbed/mouth-1.webp",
+   "mouth-2": "/life/1995880-addogbed/mouth-2.webp"
+  },
+  "skin": "#f8ecca",
+  "cov": {
+   "eyes": [
+    0.545,
+    0.725
+   ],
+   "mouth": null
+  }
+ },
+ "1995880-:adjen:": {
+  "sig": "{\"eyes\": [{\"h\": 0.1286, \"w\": 0.1988, \"x\": 0.2456, \"y\": 0.4701}, {\"h\": 0.1338, \"w\": 0.1948, \"x\": 0.5359, \"y\": 0.463}], \"face\": {\"h\": 0.7139, \"w\": 0.5848, \"x\": 0.1898, \"y\": 0.252}, \"mouth\": {\"h\": 0.0863, \"w\": 0.1819, \"x\": 0.398, \"y\": 0.7963}, \"pass\": 1, \"pbase\": null, \"raw\": 12, \"scores\": {\"eyes\": 0.28, \"face\": 0.447, \"mouth\": 0.176}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [
+   {
+    "x": 0.2456,
+    "y": 0.4701,
+    "w": 0.1988,
+    "h": 0.1286
+   },
+   {
+    "x": 0.5359,
+    "y": 0.463,
+    "w": 0.1948,
+    "h": 0.1338
+   }
+  ],
+  "mirrored": false,
+  "mouth": {
+   "x": 0.398,
+   "y": 0.7963,
+   "w": 0.1819,
+   "h": 0.0863
+  },
+  "mouthCurve": 1.232,
+  "rig": true,
+  "files": {
+   "base": "/life/1995880-adjen/base.webp",
+   "eyes": "/life/1995880-adjen/eyes.webp",
+   "mouth-0": "/life/1995880-adjen/mouth-0.webp",
+   "mouth-1": "/life/1995880-adjen/mouth-1.webp",
+   "mouth-2": "/life/1995880-adjen/mouth-2.webp"
+  },
+  "skin": "#cfab87",
+  "cov": {
+   "eyes": [
+    0.974,
+    0.884
+   ],
+   "mouth": 0.676
+  }
+ },
+ "1995880-:adminni:": {
+  "sig": "{\"eyes\": [], \"face\": {\"h\": 0.3558, \"w\": 0.3711, \"x\": 0.0186, \"y\": 0.0972}, \"mouth\": null, \"pass\": 1, \"pbase\": null, \"raw\": 5, \"scores\": {\"eyes\": 0.0, \"face\": 0.079, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [],
+  "mirrored": false,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": false,
+  "reason": "ingen øyne"
+ },
+ "1995880-:adsave:": {
+  "sig": "{\"eyes\": [], \"face\": null, \"mouth\": null, \"pass\": 1, \"pbase\": null, \"raw\": 0, \"scores\": {\"eyes\": 0.0, \"face\": 0, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [],
+  "mirrored": false,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": false,
+  "reason": "ingen øyne"
+ },
+ "425650-:hfbutternutbro:": {
+  "sig": "{\"eyes\": [{\"h\": 0.0643, \"w\": 0.0658, \"x\": 0.3816, \"y\": 0.661}], \"face\": {\"h\": 0.46, \"w\": 0.6103, \"x\": 0.2158, \"y\": 0.5256}, \"mouth\": {\"h\": 0.1166, \"w\": 0.5321, \"x\": 0.271, \"y\": 0.83}, \"pass\": 2, \"pbase\": null, \"raw\": 2, \"scores\": {\"eyes\": 0.045, \"face\": 0.09, \"mouth\": 0.105}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [
+   {
+    "x": 0.3816,
+    "y": 0.661,
+    "w": 0.0658,
+    "h": 0.0643
+   }
+  ],
+  "mirrored": false,
+  "mouth": {
+   "x": 0.271,
+   "y": 0.83,
+   "w": 0.5321,
+   "h": 0.1166
+  },
+  "mouthCurve": 0.437,
+  "rig": true,
+  "files": {
+   "base": "/life/425650-hfbutternutbro/base.webp",
+   "eyes": "/life/425650-hfbutternutbro/eyes.webp",
+   "mouth-0": "/life/425650-hfbutternutbro/mouth-0.webp",
+   "mouth-1": "/life/425650-hfbutternutbro/mouth-1.webp",
+   "mouth-2": "/life/425650-hfbutternutbro/mouth-2.webp"
+  },
+  "skin": "#ffca8e",
+  "cov": {
+   "eyes": [
+    0.848
+   ],
+   "mouth": 0.772
+  }
+ },
+ "425650-:hfpumpkin:": {
+  "sig": "{\"eyes\": [], \"face\": {\"h\": 0.5776, \"w\": 0.5252, \"x\": 0.294, \"y\": 0.3866}, \"mouth\": null, \"pass\": 1, \"pbase\": null, \"raw\": 1, \"scores\": {\"eyes\": 0.0, \"face\": 0.047, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [],
+  "mirrored": false,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": false,
+  "reason": "ingen øyne"
+ },
+ "425650-:hfskeleton:": {
+  "sig": "{\"eyes\": [], \"face\": null, \"mouth\": null, \"pass\": 1, \"pbase\": null, \"raw\": 0, \"scores\": {\"eyes\": 0.0, \"face\": 0, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [],
+  "mirrored": false,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": false,
+  "reason": "ingen øyne"
+ },
+ "425650-:hfwitch:": {
+  "sig": "{\"eyes\": [], \"face\": {\"h\": 0.3982, \"w\": 0.4541, \"x\": 0.3688, \"y\": 0.5985}, \"mouth\": null, \"pass\": 1, \"pbase\": null, \"raw\": 1, \"scores\": {\"eyes\": 0.0, \"face\": 0.081, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [],
+  "mirrored": false,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": false,
+  "reason": "ingen øyne"
+ },
+ "440660-:freyjafighter:": {
+  "sig": "{\"eyes\": [], \"face\": null, \"mouth\": null, \"pass\": 1, \"pbase\": null, \"raw\": 3, \"scores\": {\"eyes\": 0.0, \"face\": 0, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [],
+  "mirrored": false,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": false,
+  "reason": "ingen øyne"
+ },
+ "440660-:odinfighter:": {
+  "sig": "{\"eyes\": [], \"face\": null, \"mouth\": null, \"pass\": 1, \"pbase\": \"/life/440660-odinfighter/pbase.webp\", \"raw\": 2, \"scores\": {\"eyes\": 0.0, \"face\": 0, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [],
+  "mirrored": false,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": false,
+  "reason": "ingen øyne"
+ },
+ "440660-:skadifighter:": {
+  "sig": "{\"eyes\": [], \"face\": null, \"mouth\": null, \"pass\": 1, \"pbase\": \"/life/440660-skadifighter/pbase.webp\", \"raw\": 0, \"scores\": {\"eyes\": 0.0, \"face\": 0, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [],
+  "mirrored": false,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": false,
+  "reason": "ingen øyne"
+ },
+ "440660-:surtfighter:": {
+  "sig": "{\"eyes\": [], \"face\": null, \"mouth\": null, \"pass\": 1, \"pbase\": null, \"raw\": 0, \"scores\": {\"eyes\": 0.0, \"face\": 0, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [],
+  "mirrored": false,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": false,
+  "reason": "ingen øyne"
+ },
+ "440660-:tyrfighter:": {
+  "sig": "{\"eyes\": [], \"face\": null, \"mouth\": null, \"pass\": 1, \"pbase\": null, \"raw\": 0, \"scores\": {\"eyes\": 0.0, \"face\": 0, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [],
+  "mirrored": false,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": false,
+  "reason": "ingen øyne"
+ },
+ "500590-:puppycuriouspup:": {
+  "sig": "{\"eyes\": [{\"h\": 0.2545, \"w\": 0.2631, \"x\": 0.2715, \"y\": 0.5223}, {\"h\": 0.2451, \"w\": 0.2064, \"x\": 0.7068, \"y\": 0.5104}], \"face\": {\"h\": 0.9607, \"w\": 0.9763, \"x\": 0.0145, \"y\": 0.0}, \"mouth\": {\"h\": 0.0759, \"w\": 0.1247, \"x\": 0.6425, \"y\": 0.81}, \"pass\": 1, \"pbase\": null, \"raw\": 12, \"scores\": {\"eyes\": 0.124, \"face\": 0.148, \"mouth\": 0.074}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [
+   {
+    "x": 0.2715,
+    "y": 0.5223,
+    "w": 0.2631,
+    "h": 0.2545
+   },
+   {
+    "x": 0.7068,
+    "y": 0.5104,
+    "w": 0.2064,
+    "h": 0.2451
+   }
+  ],
+  "mirrored": false,
+  "mouth": {
+   "x": 0.6425,
+   "y": 0.81,
+   "w": 0.1247,
+   "h": 0.0759
+  },
+  "mouthCurve": 0.888,
+  "rig": true,
+  "files": {
+   "base": "/life/500590-puppycuriouspup/base.webp",
+   "eyes": "/life/500590-puppycuriouspup/eyes.webp",
+   "mouth-0": "/life/500590-puppycuriouspup/mouth-0.webp",
+   "mouth-1": "/life/500590-puppycuriouspup/mouth-1.webp",
+   "mouth-2": "/life/500590-puppycuriouspup/mouth-2.webp"
+  },
+  "skin": "#f9ac35",
+  "cov": {
+   "eyes": [
+    0.819,
+    0.872
+   ],
+   "mouth": 0.639
+  }
+ },
+ "500590-:puppypawfect:": {
+  "sig": "{\"eyes\": [], \"face\": {\"h\": 0.7325, \"w\": 0.9875, \"x\": 0.0125, \"y\": 0.1043}, \"mouth\": null, \"pass\": 1, \"pbase\": null, \"raw\": 1, \"scores\": {\"eyes\": 0.0, \"face\": 0.046, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [],
+  "mirrored": false,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": false,
+  "reason": "ingen øyne"
+ },
+ "500590-:puppypiece:": {
+  "sig": "{\"eyes\": [], \"face\": null, \"mouth\": null, \"pass\": 1, \"pbase\": null, \"raw\": 0, \"scores\": {\"eyes\": 0.0, \"face\": 0, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [],
+  "mirrored": false,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": false,
+  "reason": "ingen øyne"
+ },
+ "500590-:puppyprettypup:": {
+  "sig": "{\"eyes\": [{\"h\": 0.0401, \"w\": 0.0936, \"x\": 0.3325, \"y\": 0.526}, {\"h\": 0.0571, \"w\": 0.0847, \"x\": 0.6398, \"y\": 0.4841}], \"face\": {\"h\": 0.5274, \"w\": 0.641, \"x\": 0.2248, \"y\": 0.3927}, \"mouth\": {\"h\": 0.0712, \"w\": 0.1432, \"x\": 0.4968, \"y\": 0.8104}, \"pass\": 1, \"pbase\": null, \"raw\": 12, \"scores\": {\"eyes\": 0.071, \"face\": 0.109, \"mouth\": 0.086}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [
+   {
+    "x": 0.3325,
+    "y": 0.526,
+    "w": 0.0936,
+    "h": 0.0401
+   },
+   {
+    "x": 0.6398,
+    "y": 0.4841,
+    "w": 0.0847,
+    "h": 0.0571
+   }
+  ],
+  "mirrored": false,
+  "mouth": {
+   "x": 0.4968,
+   "y": 0.8104,
+   "w": 0.1432,
+   "h": 0.0712
+  },
+  "mouthCurve": 0.734,
+  "rig": true,
+  "files": {
+   "base": "/life/500590-puppyprettypup/base.webp",
+   "eyes": "/life/500590-puppyprettypup/eyes.webp",
+   "mouth-0": "/life/500590-puppyprettypup/mouth-0.webp",
+   "mouth-1": "/life/500590-puppyprettypup/mouth-1.webp",
+   "mouth-2": "/life/500590-puppyprettypup/mouth-2.webp"
+  },
+  "skin": "#faab33",
+  "cov": {
+   "eyes": [
+    0.662,
+    0.477
+   ],
+   "mouth": 0.714
+  }
+ },
+ "500590-:puppywalk:": {
+  "sig": "{\"eyes\": [{\"h\": 0.2505, \"w\": 0.2132, \"x\": 0.3056, \"y\": 0.5398}], \"face\": {\"h\": 0.9351, \"w\": 0.7328, \"x\": 0.2257, \"y\": 0.0105}, \"mouth\": {\"h\": 0.1088, \"w\": 0.1289, \"x\": 0.306, \"y\": 0.7444}, \"pass\": 1, \"pbase\": \"/life/500590-puppywalk/pbase.webp\", \"raw\": 10, \"scores\": {\"eyes\": 0.145, \"face\": 0.068, \"mouth\": 0.112}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [
+   {
+    "x": 0.3056,
+    "y": 0.5398,
+    "w": 0.2132,
+    "h": 0.2505
+   }
+  ],
+  "mirrored": false,
+  "mouth": {
+   "x": 0.306,
+   "y": 0.7444,
+   "w": 0.1289,
+   "h": 0.1088
+  },
+  "mouthCurve": 0.517,
+  "rig": true,
+  "files": {
+   "base": "/life/500590-puppywalk/base.webp",
+   "eyes": "/life/500590-puppywalk/eyes.webp",
+   "mouth-0": "/life/500590-puppywalk/mouth-0.webp",
+   "mouth-1": "/life/500590-puppywalk/mouth-1.webp",
+   "mouth-2": "/life/500590-puppywalk/mouth-2.webp"
+  },
+  "skin": "#f8ad31",
+  "cov": {
+   "eyes": [
+    0.768
+   ],
+   "mouth": 0.36
+  }
+ },
+ "585820-:arthog:": {
+  "sig": "{\"eyes\": [], \"face\": null, \"mouth\": null, \"pass\": 1, \"pbase\": null, \"raw\": 0, \"scores\": {\"eyes\": 0.0, \"face\": 0, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [],
+  "mirrored": false,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": false,
+  "reason": "ingen øyne"
+ },
+ "585820-:eighteen:": {
+  "sig": "{\"eyes\": [{\"h\": 0.055, \"w\": 0.0432, \"x\": 0.5064, \"y\": 0.2774}, {\"h\": 0.0396, \"w\": 0.055, \"x\": 0.6697, \"y\": 0.283}], \"face\": {\"h\": 0.2918, \"w\": 0.285, \"x\": 0.4956, \"y\": 0.1099}, \"mouth\": null, \"pass\": 1, \"pbase\": null, \"raw\": 7, \"scores\": {\"eyes\": 0.101, \"face\": 0.067, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [
+   {
+    "x": 0.5064,
+    "y": 0.2774,
+    "w": 0.0432,
+    "h": 0.055
+   },
+   {
+    "x": 0.6697,
+    "y": 0.283,
+    "w": 0.055,
+    "h": 0.0396
+   }
+  ],
+  "mirrored": false,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": true,
+  "files": {
+   "base": "/life/585820-eighteen/base.webp",
+   "eyes": "/life/585820-eighteen/eyes.webp",
+   "mouth-0": "/life/585820-eighteen/mouth-0.webp",
+   "mouth-1": "/life/585820-eighteen/mouth-1.webp",
+   "mouth-2": "/life/585820-eighteen/mouth-2.webp"
+  },
+  "skin": "#e56848",
+  "cov": {
+   "eyes": [
+    0.842,
+    0.741
+   ],
+   "mouth": null
+  }
+ },
+ "585820-:gleamf:": {
+  "sig": "{\"eyes\": [], \"face\": {\"h\": 0.4598, \"w\": 0.6777, \"x\": 0.3223, \"y\": 0.0485}, \"mouth\": null, \"pass\": 1, \"pbase\": null, \"raw\": 1, \"scores\": {\"eyes\": 0.0, \"face\": 0.044, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [],
+  "mirrored": false,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": false,
+  "reason": "ingen øyne"
+ },
+ "585820-:proudborne:": {
+  "sig": "{\"eyes\": [], \"face\": null, \"mouth\": null, \"pass\": 1, \"pbase\": null, \"raw\": 0, \"scores\": {\"eyes\": 0.0, \"face\": 0, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [],
+  "mirrored": false,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": false,
+  "reason": "ingen øyne"
+ },
+ "585820-:regulus:": {
+  "sig": "{\"eyes\": [{\"h\": 0.0406, \"w\": 0.0576, \"x\": 0.5597, \"y\": 0.229}], \"face\": {\"h\": 0.4135, \"w\": 0.4686, \"x\": 0.2641, \"y\": 0.0515}, \"mouth\": {\"h\": 0.1064, \"w\": 0.1822, \"x\": 0.3902, \"y\": 0.4466}, \"pass\": 1, \"pbase\": null, \"raw\": 6, \"scores\": {\"eyes\": 0.042, \"face\": 0.105, \"mouth\": 0.067}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [
+   {
+    "x": 0.5597,
+    "y": 0.229,
+    "w": 0.0576,
+    "h": 0.0406
+   }
+  ],
+  "mirrored": false,
+  "mouth": {
+   "x": 0.3902,
+   "y": 0.4466,
+   "w": 0.1822,
+   "h": 0.1064
+  },
+  "mouthCurve": 0.999,
+  "rig": true,
+  "files": {
+   "base": "/life/585820-regulus/base.webp",
+   "eyes": "/life/585820-regulus/eyes.webp",
+   "mouth-0": "/life/585820-regulus/mouth-0.webp",
+   "mouth-1": "/life/585820-regulus/mouth-1.webp",
+   "mouth-2": "/life/585820-regulus/mouth-2.webp"
+  },
+  "skin": "#df703f",
+  "cov": {
+   "eyes": [
+    0.843
+   ],
+   "mouth": 0.768
+  }
+ },
+ "585820-:silthar:": {
+  "sig": "{\"eyes\": [{\"h\": 0.0635, \"w\": 0.0908, \"x\": 0.3559, \"y\": 0.3289}, {\"h\": 0.0668, \"w\": 0.0979, \"x\": 0.5151, \"y\": 0.3298}], \"face\": {\"h\": 0.4743, \"w\": 0.424, \"x\": 0.256, \"y\": 0.1946}, \"mouth\": {\"h\": 0.0517, \"w\": 0.179, \"x\": 0.3789, \"y\": 0.5585}, \"pass\": 1, \"pbase\": null, \"raw\": 16, \"scores\": {\"eyes\": 0.181, \"face\": 0.334, \"mouth\": 0.097}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [
+   {
+    "x": 0.3559,
+    "y": 0.3289,
+    "w": 0.0908,
+    "h": 0.0635
+   },
+   {
+    "x": 0.5151,
+    "y": 0.3298,
+    "w": 0.0979,
+    "h": 0.0668
+   }
+  ],
+  "mirrored": false,
+  "mouth": {
+   "x": 0.3789,
+   "y": 0.5585,
+   "w": 0.179,
+   "h": 0.0517
+  },
+  "mouthCurve": 0.066,
+  "rig": true,
+  "files": {
+   "base": "/life/585820-silthar/base.webp",
+   "eyes": "/life/585820-silthar/eyes.webp",
+   "mouth-0": "/life/585820-silthar/mouth-0.webp",
+   "mouth-1": "/life/585820-silthar/mouth-1.webp",
+   "mouth-2": "/life/585820-silthar/mouth-2.webp"
+  },
+  "skin": "#da7270",
+  "cov": {
+   "eyes": [
+    0.805,
+    0.762
+   ],
+   "mouth": 0.988
+  }
+ },
+ "585820-:threb:": {
+  "sig": "{\"eyes\": [{\"h\": 0.0376, \"w\": 0.0614, \"x\": 0.7244, \"y\": 0.3972}, {\"h\": 0.0545, \"w\": 0.0596, \"x\": 0.7754, \"y\": 0.3854}], \"face\": {\"h\": 0.4446, \"w\": 0.4216, \"x\": 0.5252, \"y\": 0.2799}, \"mouth\": {\"h\": 0.043, \"w\": 0.1292, \"x\": 0.7184, \"y\": 0.6081}, \"pass\": 1, \"pbase\": null, \"raw\": 8, \"scores\": {\"eyes\": 0.062, \"face\": 0.11, \"mouth\": 0.105}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [
+   {
+    "x": 0.7244,
+    "y": 0.3972,
+    "w": 0.0614,
+    "h": 0.0376
+   },
+   {
+    "x": 0.7754,
+    "y": 0.3854,
+    "w": 0.0596,
+    "h": 0.0545
+   }
+  ],
+  "mirrored": false,
+  "mouth": {
+   "x": 0.7184,
+   "y": 0.6081,
+   "w": 0.1292,
+   "h": 0.043
+  },
+  "mouthCurve": -0.0,
+  "rig": true,
+  "files": {
+   "base": "/life/585820-threb/base.webp",
+   "eyes": "/life/585820-threb/eyes.webp",
+   "mouth-0": "/life/585820-threb/mouth-0.webp",
+   "mouth-1": "/life/585820-threb/mouth-1.webp",
+   "mouth-2": "/life/585820-threb/mouth-2.webp"
+  },
+  "skin": "#4bb21a",
+  "cov": {
+   "eyes": [
+    0.786,
+    0.981
+   ],
+   "mouth": 1.0
+  }
+ },
+ "589850-:FishBeydo:": {
+  "sig": "{\"eyes\": [{\"h\": 0.0436, \"w\": 0.0494, \"x\": 0.1086, \"y\": 0.4549}], \"face\": {\"h\": 0.493, \"w\": 0.4739, \"x\": 0.0166, \"y\": 0.23}, \"mouth\": {\"h\": 0.0877, \"w\": 0.1134, \"x\": 0.0155, \"y\": 0.5239}, \"pass\": 1, \"pbase\": null, \"raw\": 4, \"scores\": {\"eyes\": 0.155, \"face\": 0.052, \"mouth\": 0.057}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [
+   {
+    "x": 0.1086,
+    "y": 0.4549,
+    "w": 0.0494,
+    "h": 0.0436
+   }
+  ],
+  "mirrored": false,
+  "mouth": {
+   "x": 0.0155,
+   "y": 0.5239,
+   "w": 0.1134,
+   "h": 0.0877
+  },
+  "mouthCurve": 0.415,
+  "rig": true,
+  "files": {
+   "base": "/life/589850-FishBeydo/base.webp",
+   "eyes": "/life/589850-FishBeydo/eyes.webp",
+   "mouth-0": "/life/589850-FishBeydo/mouth-0.webp",
+   "mouth-1": "/life/589850-FishBeydo/mouth-1.webp",
+   "mouth-2": "/life/589850-FishBeydo/mouth-2.webp"
+  },
+  "skin": "#fc4502",
+  "cov": {
+   "eyes": [
+    0.836
+   ],
+   "mouth": 0.288
+  }
+ },
+ "589850-:HappyBeydo:": {
+  "sig": "{\"eyes\": [], \"face\": null, \"mouth\": null, \"pass\": 1, \"pbase\": null, \"raw\": 0, \"scores\": {\"eyes\": 0.0, \"face\": 0, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [],
+  "mirrored": false,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": false,
+  "reason": "ingen øyne"
+ },
+ "589850-:LeafBeydo:": {
+  "sig": "{\"eyes\": [], \"face\": null, \"mouth\": null, \"pass\": 1, \"pbase\": null, \"raw\": 0, \"scores\": {\"eyes\": 0.0, \"face\": 0, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [],
+  "mirrored": false,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": false,
+  "reason": "ingen øyne"
+ },
+ "589850-:SadBeydo:": {
+  "sig": "{\"eyes\": [], \"face\": null, \"mouth\": null, \"pass\": 1, \"pbase\": null, \"raw\": 0, \"scores\": {\"eyes\": 0.0, \"face\": 0, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [],
+  "mirrored": false,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": false,
+  "reason": "ingen øyne"
+ },
+ "598480-:woo_candles:": {
+  "sig": "{\"eyes\": [], \"face\": null, \"mouth\": null, \"pass\": 1, \"pbase\": \"/life/598480-woo_candles/pbase.webp\", \"raw\": 0, \"scores\": {\"eyes\": 0.0, \"face\": 0, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [],
+  "mirrored": false,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": false,
+  "reason": "for få dekkende piksler"
+ },
+ "598480-:woo_crow:": {
+  "sig": "{\"eyes\": [], \"face\": {\"h\": 0.2597, \"w\": 0.442, \"x\": 0.2267, \"y\": 0.1998}, \"mouth\": null, \"pass\": 1, \"pbase\": \"/life/598480-woo_crow/pbase.webp\", \"raw\": 3, \"scores\": {\"eyes\": 0.0, \"face\": 0.048, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [],
+  "mirrored": false,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": false,
+  "reason": "ingen øyne"
+ },
+ "598480-:woo_lighthouse:": {
+  "sig": "{\"eyes\": [{\"h\": 0.1936, \"w\": 0.1719, \"x\": 0.4374, \"y\": 0.4127}], \"face\": {\"h\": 0.547, \"w\": 0.4766, \"x\": 0.2747, \"y\": 0.0241}, \"mouth\": null, \"pass\": 1, \"pbase\": null, \"raw\": 5, \"scores\": {\"eyes\": 0.05, \"face\": 0.231, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [
+   {
+    "x": 0.0185,
+    "y": 0.4213,
+    "w": 0.1719,
+    "h": 0.1936
+   },
+   {
+    "x": 0.4374,
+    "y": 0.4127,
+    "w": 0.1719,
+    "h": 0.1936
+   }
+  ],
+  "mirrored": true,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": true,
+  "files": {
+   "base": "/life/598480-woo_lighthouse/base.webp",
+   "eyes": "/life/598480-woo_lighthouse/eyes.webp",
+   "mouth-0": "/life/598480-woo_lighthouse/mouth-0.webp",
+   "mouth-1": "/life/598480-woo_lighthouse/mouth-1.webp",
+   "mouth-2": "/life/598480-woo_lighthouse/mouth-2.webp"
+  },
+  "skin": "#696a69",
+  "cov": {
+   "eyes": [
+    0.86,
+    0.868
+   ],
+   "mouth": null
+  }
+ },
+ "598480-:woo_one:": {
+  "sig": "{\"eyes\": [{\"h\": 0.0618, \"w\": 0.0813, \"x\": 0.6093, \"y\": 0.6056}], \"face\": {\"h\": 0.3477, \"w\": 0.3462, \"x\": 0.4223, \"y\": 0.524}, \"mouth\": {\"h\": 0.0523, \"w\": 0.056, \"x\": 0.7133, \"y\": 0.7306}, \"pass\": 1, \"pbase\": null, \"raw\": 10, \"scores\": {\"eyes\": 0.421, \"face\": 0.282, \"mouth\": 0.053}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [
+   {
+    "x": 0.6093,
+    "y": 0.6056,
+    "w": 0.0813,
+    "h": 0.0618
+   }
+  ],
+  "mirrored": false,
+  "mouth": {
+   "x": 0.7133,
+   "y": 0.7306,
+   "w": 0.056,
+   "h": 0.0523
+  },
+  "mouthCurve": -0.456,
+  "rig": true,
+  "files": {
+   "base": "/life/598480-woo_one/base.webp",
+   "eyes": "/life/598480-woo_one/eyes.webp",
+   "mouth-0": "/life/598480-woo_one/mouth-0.webp",
+   "mouth-1": "/life/598480-woo_one/mouth-1.webp",
+   "mouth-2": "/life/598480-woo_one/mouth-2.webp"
+  },
+  "skin": "#aeaeae",
+  "cov": {
+   "eyes": [
+    0.76
+   ],
+   "mouth": 0.652
+  }
+ },
+ "598480-:woo_other:": {
+  "sig": "{\"eyes\": [{\"h\": 0.1316, \"w\": 0.1301, \"x\": 0.5911, \"y\": 0.4619}], \"face\": {\"h\": 0.6545, \"w\": 0.6404, \"x\": 0.2118, \"y\": 0.2006}, \"mouth\": {\"h\": 0.1277, \"w\": 0.0795, \"x\": 0.7657, \"y\": 0.5832}, \"pass\": 1, \"pbase\": null, \"raw\": 8, \"scores\": {\"eyes\": 0.141, \"face\": 0.33, \"mouth\": 0.055}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [
+   {
+    "x": 0.5911,
+    "y": 0.4619,
+    "w": 0.1301,
+    "h": 0.1316
+   }
+  ],
+  "mirrored": false,
+  "mouth": {
+   "x": 0.7657,
+   "y": 0.5832,
+   "w": 0.0795,
+   "h": 0.1277
+  },
+  "mouthCurve": -0.612,
+  "rig": true,
+  "files": {
+   "base": "/life/598480-woo_other/base.webp",
+   "eyes": "/life/598480-woo_other/eyes.webp",
+   "mouth-0": "/life/598480-woo_other/mouth-0.webp",
+   "mouth-1": "/life/598480-woo_other/mouth-1.webp",
+   "mouth-2": "/life/598480-woo_other/mouth-2.webp"
+  },
+  "skin": "#7b7d7d",
+  "cov": {
+   "eyes": [
+    0.997
+   ],
+   "mouth": 0.567
+  }
+ },
+ "931500-:aya:": {
+  "sig": "{\"eyes\": [], \"face\": {\"h\": 0.8719, \"w\": 0.9881, \"x\": 0.0084, \"y\": 0.0662}, \"mouth\": null, \"pass\": 1, \"pbase\": null, \"raw\": 5, \"scores\": {\"eyes\": 0.0, \"face\": 0.047, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [],
+  "mirrored": false,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": false,
+  "reason": "ingen øyne"
+ },
+ "931500-:flandre:": {
+  "sig": "{\"eyes\": [{\"h\": 0.0547, \"w\": 0.0773, \"x\": 0.0973, \"y\": 0.2946}, {\"h\": 0.0501, \"w\": 0.1198, \"x\": 0.4906, \"y\": 0.2619}], \"face\": {\"h\": 0.7043, \"w\": 0.7694, \"x\": 0.0045, \"y\": 0.1056}, \"mouth\": {\"h\": 0.1637, \"w\": 0.2635, \"x\": 0.2825, \"y\": 0.5297}, \"pass\": 1, \"pbase\": null, \"raw\": 14, \"scores\": {\"eyes\": 0.191, \"face\": 0.21, \"mouth\": 0.171}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [
+   {
+    "x": 0.0973,
+    "y": 0.2946,
+    "w": 0.0773,
+    "h": 0.0547
+   },
+   {
+    "x": 0.4906,
+    "y": 0.2619,
+    "w": 0.1198,
+    "h": 0.0501
+   }
+  ],
+  "mirrored": false,
+  "mouth": {
+   "x": 0.2825,
+   "y": 0.5297,
+   "w": 0.2635,
+   "h": 0.1637
+  },
+  "mouthCurve": 0.387,
+  "rig": true,
+  "files": {
+   "base": "/life/931500-flandre/base.webp",
+   "eyes": "/life/931500-flandre/eyes.webp",
+   "mouth-0": "/life/931500-flandre/mouth-0.webp",
+   "mouth-1": "/life/931500-flandre/mouth-1.webp",
+   "mouth-2": "/life/931500-flandre/mouth-2.webp"
+  },
+  "skin": "#feeddd",
+  "cov": {
+   "eyes": [
+    0.845,
+    0.781
+   ],
+   "mouth": 0.861
+  }
+ },
+ "931500-:mokou:": {
+  "sig": "{\"eyes\": [{\"h\": 0.1585, \"w\": 0.3132, \"x\": 0.352, \"y\": 0.6663}], \"face\": {\"h\": 0.6712, \"w\": 0.8841, \"x\": 0.0657, \"y\": 0.2632}, \"mouth\": null, \"pass\": 1, \"pbase\": null, \"raw\": 10, \"scores\": {\"eyes\": 0.066, \"face\": 0.235, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [
+   {
+    "x": 0.352,
+    "y": 0.6663,
+    "w": 0.3132,
+    "h": 0.1585
+   }
+  ],
+  "mirrored": false,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": true,
+  "files": {
+   "base": "/life/931500-mokou/base.webp",
+   "eyes": "/life/931500-mokou/eyes.webp",
+   "mouth-0": "/life/931500-mokou/mouth-0.webp",
+   "mouth-1": "/life/931500-mokou/mouth-1.webp",
+   "mouth-2": "/life/931500-mokou/mouth-2.webp"
+  },
+  "skin": "#f5e5da",
+  "cov": {
+   "eyes": [
+    0.263
+   ],
+   "mouth": null
+  }
+ },
+ "931500-:patchouli:": {
+  "sig": "{\"eyes\": [{\"h\": 0.086, \"w\": 0.1548, \"x\": 0.2955, \"y\": 0.6271}, {\"h\": 0.0851, \"w\": 0.1496, \"x\": 0.5699, \"y\": 0.6292}], \"face\": {\"h\": 0.7644, \"w\": 0.9166, \"x\": 0.0533, \"y\": 0.1183}, \"mouth\": {\"h\": 0.2102, \"w\": 0.4262, \"x\": 0.292, \"y\": 0.6199}, \"pass\": 1, \"pbase\": null, \"raw\": 8, \"scores\": {\"eyes\": 0.054, \"face\": 0.086, \"mouth\": 0.054}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [
+   {
+    "x": 0.2955,
+    "y": 0.6271,
+    "w": 0.1548,
+    "h": 0.086
+   },
+   {
+    "x": 0.5699,
+    "y": 0.6292,
+    "w": 0.1496,
+    "h": 0.0851
+   }
+  ],
+  "mirrored": false,
+  "mouth": {
+   "x": 0.292,
+   "y": 0.6199,
+   "w": 0.4262,
+   "h": 0.2102
+  },
+  "mouthCurve": null,
+  "rig": false,
+  "reason": "munn og øye overlapper"
+ },
+ "931500-:picon:": {
+  "sig": "{\"eyes\": [], \"face\": null, \"mouth\": null, \"pass\": 1, \"pbase\": null, \"raw\": 0, \"scores\": {\"eyes\": 0.0, \"face\": 0, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [],
+  "mirrored": false,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": false,
+  "reason": "ingen øyne"
+ },
+ "931500-:reisen:": {
+  "sig": "{\"eyes\": [{\"h\": 0.0806, \"w\": 0.1845, \"x\": 0.35, \"y\": 0.2762}], \"face\": {\"h\": 0.6564, \"w\": 0.9739, \"x\": 0.013, \"y\": 0.0192}, \"mouth\": {\"h\": 0.145, \"w\": 0.1651, \"x\": 0.5202, \"y\": 0.391}, \"pass\": 1, \"pbase\": null, \"raw\": 9, \"scores\": {\"eyes\": 0.139, \"face\": 0.193, \"mouth\": 0.127}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [
+   {
+    "x": 0.35,
+    "y": 0.2762,
+    "w": 0.1845,
+    "h": 0.0806
+   }
+  ],
+  "mirrored": false,
+  "mouth": {
+   "x": 0.5202,
+   "y": 0.391,
+   "w": 0.1651,
+   "h": 0.145
+  },
+  "mouthCurve": 0.302,
+  "rig": true,
+  "files": {
+   "base": "/life/931500-reisen/base.webp",
+   "eyes": "/life/931500-reisen/eyes.webp",
+   "mouth-0": "/life/931500-reisen/mouth-0.webp",
+   "mouth-1": "/life/931500-reisen/mouth-1.webp",
+   "mouth-2": "/life/931500-reisen/mouth-2.webp"
+  },
+  "skin": "#fde0d2",
+  "cov": {
+   "eyes": [
+    0.646
+   ],
+   "mouth": 0.792
+  }
+ },
+ "931500-:sanae:": {
+  "sig": "{\"eyes\": [{\"h\": 0.0637, \"w\": 0.0698, \"x\": 0.7006, \"y\": 0.2795}, {\"h\": 0.0536, \"w\": 0.0554, \"x\": 0.8473, \"y\": 0.2836}], \"face\": {\"h\": 0.9418, \"w\": 0.9024, \"x\": 0.0388, \"y\": 0.0397}, \"mouth\": {\"h\": 0.0523, \"w\": 0.125, \"x\": 0.7495, \"y\": 0.3963}, \"pass\": 1, \"pbase\": null, \"raw\": 12, \"scores\": {\"eyes\": 0.175, \"face\": 0.082, \"mouth\": 0.213}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [
+   {
+    "x": 0.7006,
+    "y": 0.2795,
+    "w": 0.0698,
+    "h": 0.0637
+   },
+   {
+    "x": 0.8473,
+    "y": 0.2836,
+    "w": 0.0554,
+    "h": 0.0536
+   }
+  ],
+  "mirrored": false,
+  "mouth": {
+   "x": 0.7495,
+   "y": 0.3963,
+   "w": 0.125,
+   "h": 0.0523
+  },
+  "mouthCurve": -0.762,
+  "rig": true,
+  "files": {
+   "base": "/life/931500-sanae/base.webp",
+   "eyes": "/life/931500-sanae/eyes.webp",
+   "mouth-0": "/life/931500-sanae/mouth-0.webp",
+   "mouth-1": "/life/931500-sanae/mouth-1.webp",
+   "mouth-2": "/life/931500-sanae/mouth-2.webp"
+  },
+  "skin": "#78b681",
+  "cov": {
+   "eyes": [
+    0.933,
+    0.792
+   ],
+   "mouth": 0.835
+  }
+ },
+ "931500-:tei:": {
+  "sig": "{\"eyes\": [{\"h\": 0.0305, \"w\": 0.1286, \"x\": 0.5541, \"y\": 0.6284}], \"face\": {\"h\": 0.2744, \"w\": 0.3703, \"x\": 0.3204, \"y\": 0.5114}, \"mouth\": {\"h\": 0.0578, \"w\": 0.0503, \"x\": 0.6281, \"y\": 0.6474}, \"pass\": 2, \"pbase\": null, \"raw\": 13, \"scores\": {\"eyes\": 0.157, \"face\": 0.173, \"mouth\": 0.055}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [
+   {
+    "x": 0.5541,
+    "y": 0.6284,
+    "w": 0.1286,
+    "h": 0.0305
+   }
+  ],
+  "mirrored": false,
+  "mouth": {
+   "x": 0.6281,
+   "y": 0.6474,
+   "w": 0.0503,
+   "h": 0.0578
+  },
+  "mouthCurve": null,
+  "rig": false,
+  "reason": "munnregion for liten"
+ },
+ "931500-:udonge:": {
+  "sig": "{\"eyes\": [], \"face\": {\"h\": 0.7438, \"w\": 0.7506, \"x\": 0.1294, \"y\": 0.2039}, \"mouth\": null, \"pass\": 1, \"pbase\": \"/life/931500-udonge/pbase.webp\", \"raw\": 6, \"scores\": {\"eyes\": 0.0, \"face\": 0.093, \"mouth\": 0.0}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [],
+  "mirrored": false,
+  "mouth": null,
+  "mouthCurve": null,
+  "rig": false,
+  "reason": "ingen øyne"
+ },
+ "931500-:yukkuri_m:": {
+  "sig": "{\"eyes\": [{\"h\": 0.133, \"w\": 0.0838, \"x\": 0.4381, \"y\": 0.5283}], \"face\": {\"h\": 0.3815, \"w\": 0.3512, \"x\": 0.2033, \"y\": 0.4705}, \"mouth\": {\"h\": 0.074, \"w\": 0.1133, \"x\": 0.3154, \"y\": 0.6782}, \"pass\": 1, \"pbase\": null, \"raw\": 14, \"scores\": {\"eyes\": 0.059, \"face\": 0.213, \"mouth\": 0.276}, \"source\": \"owl\"}",
+  "source": "owl",
+  "eyes": [
+   {
+    "x": 0.4381,
+    "y": 0.5283,
+    "w": 0.0838,
+    "h": 0.133
+   }
+  ],
+  "mirrored": false,
+  "mouth": {
+   "x": 0.3154,
+   "y": 0.6782,
+   "w": 0.1133,
+   "h": 0.074
+  },
+  "mouthCurve": 0.851,
+  "rig": true,
+  "files": {
+   "base": "/life/931500-yukkuri_m/base.webp",
+   "eyes": "/life/931500-yukkuri_m/eyes.webp",
+   "mouth-0": "/life/931500-yukkuri_m/mouth-0.webp",
+   "mouth-1": "/life/931500-yukkuri_m/mouth-1.webp",
+   "mouth-2": "/life/931500-yukkuri_m/mouth-2.webp"
+  },
+  "skin": "#f1cca3",
+  "cov": {
+   "eyes": [
+    0.701
+   ],
+   "mouth": 0.743
+  }
+ }
+}

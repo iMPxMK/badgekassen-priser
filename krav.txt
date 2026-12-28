@@ -1,0 +1,7 @@
+transformers>=5
+scipy
+pillow
+numpy
+opencv-python-headless<5
+mediapipe
+ncnn

@@ -1,0 +1,380 @@
+{
+ "425650-:hf1up:": {
+  "cls": "dyr",
+  "layers": [],
+  "reason": "fant ingen del"
+ },
+ "589850-:ButterflyBeydo:": {
+  "cls": "sommerfugl",
+  "layers": [
+   {
+    "kind": "wing",
+    "file": "/life/589850-ButterflyBeydo/part-wing-0.webp",
+    "pivot": [
+     0.4722,
+     0.6065
+    ],
+    "box": {
+     "x": 0.3719,
+     "y": 0.4637,
+     "w": 0.5552,
+     "h": 0.362
+    },
+    "score": 0.198,
+    "cut": "carved"
+   }
+  ],
+  "reason": null,
+  "pbase": "/life/589850-ButterflyBeydo/pbase.webp"
+ },
+ "598480-:woo_rose:": {
+  "cls": "blomst",
+  "layers": [
+   {
+    "kind": "whole",
+    "file": null,
+    "pivot": [
+     0.5326,
+     0.9954
+    ],
+    "box": {
+     "x": 0.0852,
+     "y": 0.1056,
+     "w": 0.8948,
+     "h": 0.8926
+    },
+    "anchor": "stem",
+    "score": 0.162
+   }
+  ],
+  "reason": null
+ },
+ "1061730-:smbbanana:": {
+  "cls": "dyr",
+  "layers": [],
+  "reason": "fant ingen del"
+ },
+ "1061730-:smbhammer:": {
+  "cls": "våpen",
+  "layers": [
+   {
+    "kind": "whole",
+    "file": null,
+    "pivot": [
+     0.4611,
+     0.495
+    ],
+    "box": null,
+    "anchor": "reserve"
+   }
+  ],
+  "reason": null
+ },
+ "1995880-:adminni:": {
+  "cls": "dyr",
+  "layers": [],
+  "reason": "fant ingen del"
+ },
+ "425650-:hfpumpkin:": {
+  "cls": "dyr",
+  "layers": [],
+  "reason": "fant ingen del"
+ },
+ "425650-:hfskeleton:": {
+  "cls": "dyr",
+  "layers": [],
+  "reason": "fant ingen del"
+ },
+ "440660-:odinfighter:": {
+  "cls": "vinger",
+  "layers": [
+   {
+    "kind": "wing",
+    "file": "/life/440660-odinfighter/part-wing-0.webp",
+    "pivot": [
+     0.4977,
+     0.5285
+    ],
+    "box": null,
+    "side": "L",
+    "cut": "carved",
+    "sym": 1.0
+   },
+   {
+    "kind": "wing",
+    "file": "/life/440660-odinfighter/part-wing-1.webp",
+    "pivot": [
+     0.4977,
+     0.5285
+    ],
+    "box": null,
+    "side": "R",
+    "cut": "carved",
+    "sym": 1.0
+   }
+  ],
+  "reason": null,
+  "pbase": "/life/440660-odinfighter/pbase.webp"
+ },
+ "440660-:skadifighter:": {
+  "cls": "vinger",
+  "layers": [
+   {
+    "kind": "wing",
+    "file": "/life/440660-skadifighter/part-wing-0.webp",
+    "pivot": [
+     0.4977,
+     0.5078
+    ],
+    "box": null,
+    "side": "L",
+    "cut": "carved",
+    "sym": 1.0
+   },
+   {
+    "kind": "wing",
+    "file": "/life/440660-skadifighter/part-wing-1.webp",
+    "pivot": [
+     0.4977,
+     0.5078
+    ],
+    "box": null,
+    "side": "R",
+    "cut": "carved",
+    "sym": 1.0
+   }
+  ],
+  "reason": null,
+  "pbase": "/life/440660-skadifighter/pbase.webp"
+ },
+ "440660-:surtfighter:": {
+  "cls": "våpen",
+  "layers": [
+   {
+    "kind": "whole",
+    "file": null,
+    "pivot": [
+     0.4977,
+     0.5539
+    ],
+    "box": null,
+    "anchor": "reserve"
+   }
+  ],
+  "reason": null
+ },
+ "440660-:tyrfighter:": {
+  "cls": "våpen",
+  "layers": [
+   {
+    "kind": "whole",
+    "file": null,
+    "pivot": [
+     0.4977,
+     0.5507
+    ],
+    "box": null,
+    "anchor": "reserve"
+   }
+  ],
+  "reason": null
+ },
+ "500590-:puppycuriouspup:": {
+  "cls": "dyr",
+  "layers": [],
+  "reason": "delene var under 8 % av bildet"
+ },
+ "500590-:puppypawfect:": {
+  "cls": "dyr",
+  "layers": [],
+  "reason": "fant ingen del"
+ },
+ "500590-:puppyprettypup:": {
+  "cls": "dyr",
+  "layers": [],
+  "reason": "delene var under 8 % av bildet"
+ },
+ "500590-:puppywalk:": {
+  "cls": "dyr",
+  "layers": [
+   {
+    "kind": "ear",
+    "file": "/life/500590-puppywalk/part-ear-0.webp",
+    "pivot": [
+     0.7224,
+     0.2976
+    ],
+    "box": {
+     "x": 0.6075,
+     "y": 0.0101,
+     "w": 0.2428,
+     "h": 0.5262
+    },
+    "score": 0.148,
+    "cut": "carved"
+   }
+  ],
+  "reason": null,
+  "pbase": "/life/500590-puppywalk/pbase.webp"
+ },
+ "585820-:arthog:": {
+  "cls": "våpen",
+  "layers": [
+   {
+    "kind": "whole",
+    "file": null,
+    "pivot": [
+     0.4836,
+     0.5794
+    ],
+    "box": null,
+    "anchor": "reserve"
+   }
+  ],
+  "reason": null
+ },
+ "585820-:gleamf:": {
+  "cls": "dyr",
+  "layers": [],
+  "reason": "fant ingen del"
+ },
+ "585820-:proudborne:": {
+  "cls": "våpen",
+  "layers": [
+   {
+    "kind": "whole",
+    "file": null,
+    "pivot": [
+     0.478,
+     0.5567
+    ],
+    "box": null,
+    "anchor": "reserve"
+   }
+  ],
+  "reason": null
+ },
+ "589850-:FishBeydo:": {
+  "cls": "dyr",
+  "layers": [],
+  "reason": "delene var under 8 % av bildet"
+ },
+ "589850-:LeafBeydo:": {
+  "cls": "blomst",
+  "layers": [
+   {
+    "kind": "whole",
+    "file": null,
+    "pivot": [
+     0.5438,
+     0.8247
+    ],
+    "box": {
+     "x": 0.2141,
+     "y": 0.1019,
+     "w": 0.6595,
+     "h": 0.7228
+    },
+    "anchor": "stem",
+    "score": 0.199
+   }
+  ],
+  "reason": null
+ },
+ "598480-:woo_candles:": {
+  "cls": "stjerne",
+  "layers": [
+   {
+    "kind": "sparkle",
+    "file": "/life/598480-woo_candles/part-sparkle-0.webp",
+    "pivot": [
+     0.3597,
+     0.539
+    ],
+    "box": {
+     "x": 0.0926,
+     "y": 0.0787,
+     "w": 0.5463,
+     "h": 0.8935
+    },
+    "cut": "island"
+   },
+   {
+    "kind": "sparkle",
+    "file": "/life/598480-woo_candles/part-sparkle-1.webp",
+    "pivot": [
+     0.7882,
+     0.5106
+    ],
+    "box": {
+     "x": 0.6667,
+     "y": 0.1991,
+     "w": 0.2593,
+     "h": 0.6991
+    },
+    "cut": "island"
+   }
+  ],
+  "reason": null,
+  "pbase": "/life/598480-woo_candles/pbase.webp"
+ },
+ "598480-:woo_crow:": {
+  "cls": "vinger",
+  "layers": [
+   {
+    "kind": "wing",
+    "file": "/life/598480-woo_crow/part-wing-0.webp",
+    "pivot": [
+     0.5,
+     0.5069
+    ],
+    "box": null,
+    "side": "L",
+    "cut": "carved",
+    "sym": 0.957
+   },
+   {
+    "kind": "wing",
+    "file": "/life/598480-woo_crow/part-wing-1.webp",
+    "pivot": [
+     0.5,
+     0.5069
+    ],
+    "box": null,
+    "side": "R",
+    "cut": "carved",
+    "sym": 0.957
+   }
+  ],
+  "reason": null,
+  "pbase": "/life/598480-woo_crow/pbase.webp"
+ },
+ "931500-:tei:": {
+  "cls": "dyr",
+  "layers": [],
+  "reason": "delene var under 8 % av bildet"
+ },
+ "931500-:udonge:": {
+  "cls": "dyr",
+  "layers": [
+   {
+    "kind": "tail",
+    "file": "/life/931500-udonge/part-tail-0.webp",
+    "pivot": [
+     0.1949,
+     0.3894
+    ],
+    "box": {
+     "x": 0.0068,
+     "y": 0.1366,
+     "w": 0.3525,
+     "h": 0.557
+    },
+    "score": 0.121,
+    "cut": "carved"
+   }
+  ],
+  "reason": null,
+  "pbase": "/life/931500-udonge/pbase.webp"
+ }
+}

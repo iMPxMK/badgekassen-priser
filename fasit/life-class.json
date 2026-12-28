@@ -1,0 +1,1857 @@
+{
+ "425650-:hf1up:": {
+  "cls": "dyr",
+  "score": 0.255,
+  "top": [
+   [
+    "dyr",
+    0.255
+   ],
+   [
+    "gjenstand",
+    0.185
+   ],
+   [
+    "stjerne",
+    0.122
+   ]
+  ],
+  "p": {
+   "ansikt": 0.096,
+   "dyr": 0.255,
+   "våpen": 0.046,
+   "hjerte": 0.003,
+   "blomst": 0.008,
+   "stjerne": 0.122,
+   "sommerfugl": 0.006,
+   "vinger": 0.002,
+   "hånd": 0.006,
+   "mat": 0.051,
+   "flagg": 0.052,
+   "tekst": 0.049,
+   "krystall": 0.118,
+   "gjenstand": 0.185
+  },
+  "v": 3
+ },
+ "589850-:ButterflyBeydo:": {
+  "cls": "sommerfugl",
+  "score": 0.991,
+  "top": [
+   [
+    "sommerfugl",
+    0.991
+   ],
+   [
+    "vinger",
+    0.008
+   ],
+   [
+    "krystall",
+    0.001
+   ]
+  ],
+  "p": {
+   "ansikt": 0.0,
+   "dyr": 0.0,
+   "våpen": 0.0,
+   "hjerte": 0.0,
+   "blomst": 0.0,
+   "stjerne": 0.0,
+   "sommerfugl": 0.991,
+   "vinger": 0.008,
+   "hånd": 0.0,
+   "mat": 0.0,
+   "flagg": 0.0,
+   "tekst": 0.0,
+   "krystall": 0.001,
+   "gjenstand": 0.0
+  },
+  "v": 3
+ },
+ "598480-:woo_rose:": {
+  "cls": "blomst",
+  "score": 0.43,
+  "top": [
+   [
+    "blomst",
+    0.43
+   ],
+   [
+    "gjenstand",
+    0.226
+   ],
+   [
+    "vinger",
+    0.171
+   ]
+  ],
+  "p": {
+   "ansikt": 0.002,
+   "dyr": 0.058,
+   "våpen": 0.03,
+   "hjerte": 0.003,
+   "blomst": 0.43,
+   "stjerne": 0.01,
+   "sommerfugl": 0.027,
+   "vinger": 0.171,
+   "hånd": 0.004,
+   "mat": 0.004,
+   "flagg": 0.005,
+   "tekst": 0.016,
+   "krystall": 0.014,
+   "gjenstand": 0.226
+  },
+  "v": 3
+ },
+ "1061730-:smbbanana:": {
+  "cls": "dyr",
+  "score": 0.316,
+  "top": [
+   [
+    "dyr",
+    0.316
+   ],
+   [
+    "vinger",
+    0.291
+   ],
+   [
+    "tekst",
+    0.087
+   ]
+  ],
+  "p": {
+   "ansikt": 0.008,
+   "dyr": 0.316,
+   "våpen": 0.078,
+   "hjerte": 0.003,
+   "blomst": 0.001,
+   "stjerne": 0.034,
+   "sommerfugl": 0.003,
+   "vinger": 0.291,
+   "hånd": 0.011,
+   "mat": 0.045,
+   "flagg": 0.003,
+   "tekst": 0.087,
+   "krystall": 0.048,
+   "gjenstand": 0.072
+  },
+  "v": 3
+ },
+ "1061730-:smbhammer:": {
+  "cls": "våpen",
+  "score": 0.863,
+  "top": [
+   [
+    "våpen",
+    0.863
+   ],
+   [
+    "gjenstand",
+    0.04
+   ],
+   [
+    "krystall",
+    0.025
+   ]
+  ],
+  "p": {
+   "ansikt": 0.001,
+   "dyr": 0.005,
+   "våpen": 0.863,
+   "hjerte": 0.003,
+   "blomst": 0.0,
+   "stjerne": 0.009,
+   "sommerfugl": 0.001,
+   "vinger": 0.01,
+   "hånd": 0.013,
+   "mat": 0.002,
+   "flagg": 0.011,
+   "tekst": 0.018,
+   "krystall": 0.025,
+   "gjenstand": 0.04
+  },
+  "v": 3
+ },
+ "1061730-:smbheart:": {
+  "cls": "hjerte",
+  "score": 0.968,
+  "top": [
+   [
+    "hjerte",
+    0.968
+   ],
+   [
+    "tekst",
+    0.008
+   ],
+   [
+    "krystall",
+    0.006
+   ]
+  ],
+  "p": {
+   "ansikt": 0.001,
+   "dyr": 0.002,
+   "våpen": 0.001,
+   "hjerte": 0.968,
+   "blomst": 0.003,
+   "stjerne": 0.001,
+   "sommerfugl": 0.0,
+   "vinger": 0.001,
+   "hånd": 0.0,
+   "mat": 0.001,
+   "flagg": 0.002,
+   "tekst": 0.008,
+   "krystall": 0.006,
+   "gjenstand": 0.005
+  },
+  "v": 3
+ },
+ "1061730-:smbmoon:": {
+  "cls": "gjenstand",
+  "score": 0.222,
+  "top": [
+   [
+    "gjenstand",
+    0.222
+   ],
+   [
+    "tekst",
+    0.189
+   ],
+   [
+    "dyr",
+    0.116
+   ]
+  ],
+  "p": {
+   "ansikt": 0.072,
+   "dyr": 0.116,
+   "våpen": 0.102,
+   "hjerte": 0.005,
+   "blomst": 0.006,
+   "stjerne": 0.103,
+   "sommerfugl": 0.002,
+   "vinger": 0.011,
+   "hånd": 0.021,
+   "mat": 0.041,
+   "flagg": 0.019,
+   "tekst": 0.189,
+   "krystall": 0.093,
+   "gjenstand": 0.222
+  },
+  "v": 3
+ },
+ "1061730-:smbskull:": {
+  "cls": "hjerte",
+  "score": 0.612,
+  "top": [
+   [
+    "hjerte",
+    0.612
+   ],
+   [
+    "tekst",
+    0.122
+   ],
+   [
+    "våpen",
+    0.076
+   ]
+  ],
+  "p": {
+   "ansikt": 0.003,
+   "dyr": 0.018,
+   "våpen": 0.076,
+   "hjerte": 0.612,
+   "blomst": 0.002,
+   "stjerne": 0.005,
+   "sommerfugl": 0.0,
+   "vinger": 0.001,
+   "hånd": 0.054,
+   "mat": 0.003,
+   "flagg": 0.037,
+   "tekst": 0.122,
+   "krystall": 0.018,
+   "gjenstand": 0.049
+  },
+  "v": 3
+ },
+ "1995880-:adbucket:": {
+  "cls": "gjenstand",
+  "score": 0.265,
+  "top": [
+   [
+    "gjenstand",
+    0.265
+   ],
+   [
+    "krystall",
+    0.22
+   ],
+   [
+    "dyr",
+    0.149
+   ]
+  ],
+  "p": {
+   "ansikt": 0.109,
+   "dyr": 0.149,
+   "våpen": 0.034,
+   "hjerte": 0.002,
+   "blomst": 0.013,
+   "stjerne": 0.032,
+   "sommerfugl": 0.003,
+   "vinger": 0.001,
+   "hånd": 0.024,
+   "mat": 0.074,
+   "flagg": 0.016,
+   "tekst": 0.056,
+   "krystall": 0.22,
+   "gjenstand": 0.265
+  },
+  "v": 3
+ },
+ "1995880-:addogbed:": {
+  "cls": "gjenstand",
+  "score": 0.585,
+  "top": [
+   [
+    "gjenstand",
+    0.585
+   ],
+   [
+    "mat",
+    0.297
+   ],
+   [
+    "våpen",
+    0.04
+   ]
+  ],
+  "p": {
+   "ansikt": 0.005,
+   "dyr": 0.018,
+   "våpen": 0.04,
+   "hjerte": 0.0,
+   "blomst": 0.003,
+   "stjerne": 0.0,
+   "sommerfugl": 0.0,
+   "vinger": 0.003,
+   "hånd": 0.01,
+   "mat": 0.297,
+   "flagg": 0.007,
+   "tekst": 0.006,
+   "krystall": 0.026,
+   "gjenstand": 0.585
+  },
+  "v": 3
+ },
+ "1995880-:adjen:": {
+  "cls": "krystall",
+  "score": 0.385,
+  "top": [
+   [
+    "krystall",
+    0.385
+   ],
+   [
+    "ansikt",
+    0.355
+   ],
+   [
+    "stjerne",
+    0.088
+   ]
+  ],
+  "p": {
+   "ansikt": 0.355,
+   "dyr": 0.037,
+   "våpen": 0.035,
+   "hjerte": 0.002,
+   "blomst": 0.03,
+   "stjerne": 0.088,
+   "sommerfugl": 0.006,
+   "vinger": 0.003,
+   "hånd": 0.01,
+   "mat": 0.002,
+   "flagg": 0.005,
+   "tekst": 0.019,
+   "krystall": 0.385,
+   "gjenstand": 0.023
+  },
+  "v": 3
+ },
+ "1995880-:adminni:": {
+  "cls": "dyr",
+  "score": 0.91,
+  "top": [
+   [
+    "dyr",
+    0.91
+   ],
+   [
+    "krystall",
+    0.019
+   ],
+   [
+    "gjenstand",
+    0.019
+   ]
+  ],
+  "p": {
+   "ansikt": 0.007,
+   "dyr": 0.91,
+   "våpen": 0.002,
+   "hjerte": 0.0,
+   "blomst": 0.003,
+   "stjerne": 0.006,
+   "sommerfugl": 0.0,
+   "vinger": 0.001,
+   "hånd": 0.001,
+   "mat": 0.001,
+   "flagg": 0.017,
+   "tekst": 0.015,
+   "krystall": 0.019,
+   "gjenstand": 0.019
+  },
+  "v": 3
+ },
+ "1995880-:adsave:": {
+  "cls": "gjenstand",
+  "score": 0.758,
+  "top": [
+   [
+    "gjenstand",
+    0.758
+   ],
+   [
+    "stjerne",
+    0.113
+   ],
+   [
+    "krystall",
+    0.046
+   ]
+  ],
+  "p": {
+   "ansikt": 0.005,
+   "dyr": 0.02,
+   "våpen": 0.002,
+   "hjerte": 0.025,
+   "blomst": 0.003,
+   "stjerne": 0.113,
+   "sommerfugl": 0.001,
+   "vinger": 0.001,
+   "hånd": 0.002,
+   "mat": 0.01,
+   "flagg": 0.0,
+   "tekst": 0.016,
+   "krystall": 0.046,
+   "gjenstand": 0.758
+  },
+  "v": 3
+ },
+ "425650-:hfbutternutbro:": {
+  "cls": "krystall",
+  "score": 0.32,
+  "top": [
+   [
+    "krystall",
+    0.32
+   ],
+   [
+    "dyr",
+    0.22
+   ],
+   [
+    "ansikt",
+    0.157
+   ]
+  ],
+  "p": {
+   "ansikt": 0.157,
+   "dyr": 0.22,
+   "våpen": 0.01,
+   "hjerte": 0.001,
+   "blomst": 0.011,
+   "stjerne": 0.079,
+   "sommerfugl": 0.002,
+   "vinger": 0.008,
+   "hånd": 0.003,
+   "mat": 0.023,
+   "flagg": 0.01,
+   "tekst": 0.009,
+   "krystall": 0.32,
+   "gjenstand": 0.146
+  },
+  "v": 3
+ },
+ "425650-:hfpumpkin:": {
+  "cls": "dyr",
+  "score": 0.336,
+  "top": [
+   [
+    "dyr",
+    0.336
+   ],
+   [
+    "krystall",
+    0.186
+   ],
+   [
+    "gjenstand",
+    0.106
+   ]
+  ],
+  "p": {
+   "ansikt": 0.098,
+   "dyr": 0.336,
+   "våpen": 0.036,
+   "hjerte": 0.002,
+   "blomst": 0.018,
+   "stjerne": 0.066,
+   "sommerfugl": 0.002,
+   "vinger": 0.005,
+   "hånd": 0.088,
+   "mat": 0.031,
+   "flagg": 0.007,
+   "tekst": 0.018,
+   "krystall": 0.186,
+   "gjenstand": 0.106
+  },
+  "v": 3
+ },
+ "425650-:hfskeleton:": {
+  "cls": "dyr",
+  "score": 0.542,
+  "top": [
+   [
+    "dyr",
+    0.542
+   ],
+   [
+    "ansikt",
+    0.179
+   ],
+   [
+    "krystall",
+    0.092
+   ]
+  ],
+  "p": {
+   "ansikt": 0.179,
+   "dyr": 0.542,
+   "våpen": 0.028,
+   "hjerte": 0.001,
+   "blomst": 0.006,
+   "stjerne": 0.012,
+   "sommerfugl": 0.001,
+   "vinger": 0.002,
+   "hånd": 0.069,
+   "mat": 0.011,
+   "flagg": 0.008,
+   "tekst": 0.012,
+   "krystall": 0.092,
+   "gjenstand": 0.037
+  },
+  "v": 3
+ },
+ "425650-:hfwitch:": {
+  "cls": "krystall",
+  "score": 0.329,
+  "top": [
+   [
+    "krystall",
+    0.329
+   ],
+   [
+    "stjerne",
+    0.134
+   ],
+   [
+    "dyr",
+    0.108
+   ]
+  ],
+  "p": {
+   "ansikt": 0.081,
+   "dyr": 0.108,
+   "våpen": 0.107,
+   "hjerte": 0.005,
+   "blomst": 0.018,
+   "stjerne": 0.134,
+   "sommerfugl": 0.006,
+   "vinger": 0.011,
+   "hånd": 0.003,
+   "mat": 0.02,
+   "flagg": 0.069,
+   "tekst": 0.045,
+   "krystall": 0.329,
+   "gjenstand": 0.063
+  },
+  "v": 3
+ },
+ "440660-:freyjafighter:": {
+  "cls": "gjenstand",
+  "score": 0.654,
+  "top": [
+   [
+    "gjenstand",
+    0.654
+   ],
+   [
+    "våpen",
+    0.13
+   ],
+   [
+    "krystall",
+    0.052
+   ]
+  ],
+  "p": {
+   "ansikt": 0.017,
+   "dyr": 0.031,
+   "våpen": 0.13,
+   "hjerte": 0.007,
+   "blomst": 0.007,
+   "stjerne": 0.006,
+   "sommerfugl": 0.019,
+   "vinger": 0.047,
+   "hånd": 0.004,
+   "mat": 0.005,
+   "flagg": 0.004,
+   "tekst": 0.015,
+   "krystall": 0.052,
+   "gjenstand": 0.654
+  },
+  "v": 3
+ },
+ "440660-:odinfighter:": {
+  "cls": "vinger",
+  "score": 0.406,
+  "top": [
+   [
+    "vinger",
+    0.406
+   ],
+   [
+    "våpen",
+    0.34
+   ],
+   [
+    "gjenstand",
+    0.114
+   ]
+  ],
+  "p": {
+   "ansikt": 0.013,
+   "dyr": 0.044,
+   "våpen": 0.34,
+   "hjerte": 0.005,
+   "blomst": 0.007,
+   "stjerne": 0.007,
+   "sommerfugl": 0.019,
+   "vinger": 0.406,
+   "hånd": 0.004,
+   "mat": 0.002,
+   "flagg": 0.003,
+   "tekst": 0.008,
+   "krystall": 0.029,
+   "gjenstand": 0.114
+  },
+  "v": 3
+ },
+ "440660-:skadifighter:": {
+  "cls": "vinger",
+  "score": 0.572,
+  "top": [
+   [
+    "vinger",
+    0.572
+   ],
+   [
+    "sommerfugl",
+    0.155
+   ],
+   [
+    "dyr",
+    0.13
+   ]
+  ],
+  "p": {
+   "ansikt": 0.006,
+   "dyr": 0.13,
+   "våpen": 0.055,
+   "hjerte": 0.002,
+   "blomst": 0.002,
+   "stjerne": 0.002,
+   "sommerfugl": 0.155,
+   "vinger": 0.572,
+   "hånd": 0.002,
+   "mat": 0.001,
+   "flagg": 0.002,
+   "tekst": 0.002,
+   "krystall": 0.021,
+   "gjenstand": 0.047
+  },
+  "v": 3
+ },
+ "440660-:surtfighter:": {
+  "cls": "våpen",
+  "score": 0.442,
+  "top": [
+   [
+    "våpen",
+    0.442
+   ],
+   [
+    "vinger",
+    0.229
+   ],
+   [
+    "gjenstand",
+    0.188
+   ]
+  ],
+  "p": {
+   "ansikt": 0.006,
+   "dyr": 0.022,
+   "våpen": 0.442,
+   "hjerte": 0.001,
+   "blomst": 0.005,
+   "stjerne": 0.013,
+   "sommerfugl": 0.068,
+   "vinger": 0.229,
+   "hånd": 0.002,
+   "mat": 0.002,
+   "flagg": 0.004,
+   "tekst": 0.005,
+   "krystall": 0.014,
+   "gjenstand": 0.188
+  },
+  "v": 3
+ },
+ "440660-:tyrfighter:": {
+  "cls": "våpen",
+  "score": 0.3,
+  "top": [
+   [
+    "våpen",
+    0.3
+   ],
+   [
+    "gjenstand",
+    0.298
+   ],
+   [
+    "vinger",
+    0.265
+   ]
+  ],
+  "p": {
+   "ansikt": 0.013,
+   "dyr": 0.024,
+   "våpen": 0.3,
+   "hjerte": 0.001,
+   "blomst": 0.004,
+   "stjerne": 0.02,
+   "sommerfugl": 0.019,
+   "vinger": 0.265,
+   "hånd": 0.003,
+   "mat": 0.003,
+   "flagg": 0.006,
+   "tekst": 0.006,
+   "krystall": 0.037,
+   "gjenstand": 0.298
+  },
+  "v": 3
+ },
+ "500590-:puppycuriouspup:": {
+  "cls": "dyr",
+  "score": 0.748,
+  "top": [
+   [
+    "dyr",
+    0.748
+   ],
+   [
+    "stjerne",
+    0.086
+   ],
+   [
+    "ansikt",
+    0.072
+   ]
+  ],
+  "p": {
+   "ansikt": 0.072,
+   "dyr": 0.748,
+   "våpen": 0.011,
+   "hjerte": 0.003,
+   "blomst": 0.005,
+   "stjerne": 0.086,
+   "sommerfugl": 0.001,
+   "vinger": 0.001,
+   "hånd": 0.001,
+   "mat": 0.007,
+   "flagg": 0.004,
+   "tekst": 0.02,
+   "krystall": 0.016,
+   "gjenstand": 0.026
+  },
+  "v": 3
+ },
+ "500590-:puppypawfect:": {
+  "cls": "dyr",
+  "score": 0.902,
+  "top": [
+   [
+    "dyr",
+    0.902
+   ],
+   [
+    "stjerne",
+    0.031
+   ],
+   [
+    "tekst",
+    0.028
+   ]
+  ],
+  "p": {
+   "ansikt": 0.001,
+   "dyr": 0.902,
+   "våpen": 0.001,
+   "hjerte": 0.004,
+   "blomst": 0.0,
+   "stjerne": 0.031,
+   "sommerfugl": 0.0,
+   "vinger": 0.0,
+   "hånd": 0.012,
+   "mat": 0.001,
+   "flagg": 0.004,
+   "tekst": 0.028,
+   "krystall": 0.007,
+   "gjenstand": 0.007
+  },
+  "v": 3
+ },
+ "500590-:puppypiece:": {
+  "cls": "stjerne",
+  "score": 0.229,
+  "top": [
+   [
+    "stjerne",
+    0.229
+   ],
+   [
+    "våpen",
+    0.172
+   ],
+   [
+    "gjenstand",
+    0.171
+   ]
+  ],
+  "p": {
+   "ansikt": 0.049,
+   "dyr": 0.047,
+   "våpen": 0.172,
+   "hjerte": 0.012,
+   "blomst": 0.008,
+   "stjerne": 0.229,
+   "sommerfugl": 0.003,
+   "vinger": 0.031,
+   "hånd": 0.03,
+   "mat": 0.013,
+   "flagg": 0.003,
+   "tekst": 0.118,
+   "krystall": 0.114,
+   "gjenstand": 0.171
+  },
+  "v": 3
+ },
+ "500590-:puppyprettypup:": {
+  "cls": "dyr",
+  "score": 0.62,
+  "top": [
+   [
+    "dyr",
+    0.62
+   ],
+   [
+    "stjerne",
+    0.116
+   ],
+   [
+    "ansikt",
+    0.084
+   ]
+  ],
+  "p": {
+   "ansikt": 0.084,
+   "dyr": 0.62,
+   "våpen": 0.016,
+   "hjerte": 0.004,
+   "blomst": 0.006,
+   "stjerne": 0.116,
+   "sommerfugl": 0.002,
+   "vinger": 0.002,
+   "hånd": 0.003,
+   "mat": 0.013,
+   "flagg": 0.019,
+   "tekst": 0.021,
+   "krystall": 0.051,
+   "gjenstand": 0.044
+  },
+  "v": 3
+ },
+ "500590-:puppywalk:": {
+  "cls": "dyr",
+  "score": 0.824,
+  "top": [
+   [
+    "dyr",
+    0.824
+   ],
+   [
+    "stjerne",
+    0.042
+   ],
+   [
+    "ansikt",
+    0.03
+   ]
+  ],
+  "p": {
+   "ansikt": 0.03,
+   "dyr": 0.824,
+   "våpen": 0.01,
+   "hjerte": 0.003,
+   "blomst": 0.004,
+   "stjerne": 0.042,
+   "sommerfugl": 0.0,
+   "vinger": 0.001,
+   "hånd": 0.002,
+   "mat": 0.017,
+   "flagg": 0.005,
+   "tekst": 0.028,
+   "krystall": 0.013,
+   "gjenstand": 0.021
+  },
+  "v": 3
+ },
+ "585820-:arthog:": {
+  "cls": "våpen",
+  "score": 0.279,
+  "top": [
+   [
+    "våpen",
+    0.279
+   ],
+   [
+    "ansikt",
+    0.127
+   ],
+   [
+    "krystall",
+    0.123
+   ]
+  ],
+  "p": {
+   "ansikt": 0.127,
+   "dyr": 0.075,
+   "våpen": 0.279,
+   "hjerte": 0.003,
+   "blomst": 0.006,
+   "stjerne": 0.034,
+   "sommerfugl": 0.003,
+   "vinger": 0.006,
+   "hånd": 0.072,
+   "mat": 0.036,
+   "flagg": 0.045,
+   "tekst": 0.067,
+   "krystall": 0.123,
+   "gjenstand": 0.122
+  },
+  "v": 3
+ },
+ "585820-:eighteen:": {
+  "cls": "dyr",
+  "score": 0.229,
+  "top": [
+   [
+    "dyr",
+    0.229
+   ],
+   [
+    "krystall",
+    0.207
+   ],
+   [
+    "blomst",
+    0.177
+   ]
+  ],
+  "p": {
+   "ansikt": 0.157,
+   "dyr": 0.229,
+   "våpen": 0.024,
+   "hjerte": 0.008,
+   "blomst": 0.177,
+   "stjerne": 0.03,
+   "sommerfugl": 0.004,
+   "vinger": 0.007,
+   "hånd": 0.012,
+   "mat": 0.009,
+   "flagg": 0.008,
+   "tekst": 0.019,
+   "krystall": 0.207,
+   "gjenstand": 0.109
+  },
+  "v": 3
+ },
+ "585820-:gleamf:": {
+  "cls": "dyr",
+  "score": 0.587,
+  "top": [
+   [
+    "dyr",
+    0.587
+   ],
+   [
+    "ansikt",
+    0.089
+   ],
+   [
+    "gjenstand",
+    0.083
+   ]
+  ],
+  "p": {
+   "ansikt": 0.089,
+   "dyr": 0.587,
+   "våpen": 0.019,
+   "hjerte": 0.002,
+   "blomst": 0.007,
+   "stjerne": 0.018,
+   "sommerfugl": 0.038,
+   "vinger": 0.009,
+   "hånd": 0.035,
+   "mat": 0.008,
+   "flagg": 0.005,
+   "tekst": 0.024,
+   "krystall": 0.074,
+   "gjenstand": 0.083
+  },
+  "v": 3
+ },
+ "585820-:proudborne:": {
+  "cls": "våpen",
+  "score": 0.321,
+  "top": [
+   [
+    "våpen",
+    0.321
+   ],
+   [
+    "gjenstand",
+    0.183
+   ],
+   [
+    "krystall",
+    0.166
+   ]
+  ],
+  "p": {
+   "ansikt": 0.093,
+   "dyr": 0.086,
+   "våpen": 0.321,
+   "hjerte": 0.002,
+   "blomst": 0.004,
+   "stjerne": 0.017,
+   "sommerfugl": 0.001,
+   "vinger": 0.006,
+   "hånd": 0.021,
+   "mat": 0.016,
+   "flagg": 0.019,
+   "tekst": 0.065,
+   "krystall": 0.166,
+   "gjenstand": 0.183
+  },
+  "v": 3
+ },
+ "585820-:regulus:": {
+  "cls": "krystall",
+  "score": 0.366,
+  "top": [
+   [
+    "krystall",
+    0.366
+   ],
+   [
+    "gjenstand",
+    0.185
+   ],
+   [
+    "ansikt",
+    0.131
+   ]
+  ],
+  "p": {
+   "ansikt": 0.131,
+   "dyr": 0.013,
+   "våpen": 0.062,
+   "hjerte": 0.002,
+   "blomst": 0.008,
+   "stjerne": 0.097,
+   "sommerfugl": 0.002,
+   "vinger": 0.01,
+   "hånd": 0.008,
+   "mat": 0.021,
+   "flagg": 0.027,
+   "tekst": 0.07,
+   "krystall": 0.366,
+   "gjenstand": 0.185
+  },
+  "v": 3
+ },
+ "585820-:silthar:": {
+  "cls": "ansikt",
+  "score": 0.402,
+  "top": [
+   [
+    "ansikt",
+    0.402
+   ],
+   [
+    "krystall",
+    0.181
+   ],
+   [
+    "blomst",
+    0.174
+   ]
+  ],
+  "p": {
+   "ansikt": 0.402,
+   "dyr": 0.018,
+   "våpen": 0.04,
+   "hjerte": 0.001,
+   "blomst": 0.174,
+   "stjerne": 0.061,
+   "sommerfugl": 0.036,
+   "vinger": 0.016,
+   "hånd": 0.001,
+   "mat": 0.015,
+   "flagg": 0.001,
+   "tekst": 0.008,
+   "krystall": 0.181,
+   "gjenstand": 0.046
+  },
+  "v": 3
+ },
+ "585820-:threb:": {
+  "cls": "krystall",
+  "score": 0.31,
+  "top": [
+   [
+    "krystall",
+    0.31
+   ],
+   [
+    "gjenstand",
+    0.163
+   ],
+   [
+    "dyr",
+    0.127
+   ]
+  ],
+  "p": {
+   "ansikt": 0.115,
+   "dyr": 0.127,
+   "våpen": 0.039,
+   "hjerte": 0.021,
+   "blomst": 0.099,
+   "stjerne": 0.047,
+   "sommerfugl": 0.005,
+   "vinger": 0.012,
+   "hånd": 0.014,
+   "mat": 0.013,
+   "flagg": 0.009,
+   "tekst": 0.023,
+   "krystall": 0.31,
+   "gjenstand": 0.163
+  },
+  "v": 3
+ },
+ "589850-:FishBeydo:": {
+  "cls": "dyr",
+  "score": 0.901,
+  "top": [
+   [
+    "dyr",
+    0.901
+   ],
+   [
+    "krystall",
+    0.043
+   ],
+   [
+    "flagg",
+    0.016
+   ]
+  ],
+  "p": {
+   "ansikt": 0.004,
+   "dyr": 0.901,
+   "våpen": 0.002,
+   "hjerte": 0.001,
+   "blomst": 0.0,
+   "stjerne": 0.012,
+   "sommerfugl": 0.001,
+   "vinger": 0.006,
+   "hånd": 0.001,
+   "mat": 0.001,
+   "flagg": 0.016,
+   "tekst": 0.006,
+   "krystall": 0.043,
+   "gjenstand": 0.006
+  },
+  "v": 3
+ },
+ "589850-:HappyBeydo:": {
+  "cls": "hjerte",
+  "score": 0.935,
+  "top": [
+   [
+    "hjerte",
+    0.935
+   ],
+   [
+    "krystall",
+    0.036
+   ],
+   [
+    "blomst",
+    0.006
+   ]
+  ],
+  "p": {
+   "ansikt": 0.001,
+   "dyr": 0.002,
+   "våpen": 0.001,
+   "hjerte": 0.935,
+   "blomst": 0.006,
+   "stjerne": 0.003,
+   "sommerfugl": 0.0,
+   "vinger": 0.002,
+   "hånd": 0.0,
+   "mat": 0.001,
+   "flagg": 0.003,
+   "tekst": 0.005,
+   "krystall": 0.036,
+   "gjenstand": 0.004
+  },
+  "v": 3
+ },
+ "589850-:LeafBeydo:": {
+  "cls": "blomst",
+  "score": 0.987,
+  "top": [
+   [
+    "blomst",
+    0.987
+   ],
+   [
+    "gjenstand",
+    0.003
+   ],
+   [
+    "vinger",
+    0.002
+   ]
+  ],
+  "p": {
+   "ansikt": 0.0,
+   "dyr": 0.001,
+   "våpen": 0.0,
+   "hjerte": 0.0,
+   "blomst": 0.987,
+   "stjerne": 0.0,
+   "sommerfugl": 0.001,
+   "vinger": 0.002,
+   "hånd": 0.001,
+   "mat": 0.001,
+   "flagg": 0.0,
+   "tekst": 0.001,
+   "krystall": 0.002,
+   "gjenstand": 0.003
+  },
+  "v": 3
+ },
+ "589850-:SadBeydo:": {
+  "cls": "hjerte",
+  "score": 0.637,
+  "top": [
+   [
+    "hjerte",
+    0.637
+   ],
+   [
+    "krystall",
+    0.328
+   ],
+   [
+    "stjerne",
+    0.008
+   ]
+  ],
+  "p": {
+   "ansikt": 0.0,
+   "dyr": 0.002,
+   "våpen": 0.002,
+   "hjerte": 0.637,
+   "blomst": 0.003,
+   "stjerne": 0.008,
+   "sommerfugl": 0.001,
+   "vinger": 0.006,
+   "hånd": 0.0,
+   "mat": 0.001,
+   "flagg": 0.004,
+   "tekst": 0.005,
+   "krystall": 0.328,
+   "gjenstand": 0.005
+  },
+  "v": 3
+ },
+ "598480-:woo_candles:": {
+  "cls": "stjerne",
+  "score": 0.606,
+  "top": [
+   [
+    "stjerne",
+    0.606
+   ],
+   [
+    "gjenstand",
+    0.108
+   ],
+   [
+    "vinger",
+    0.08
+   ]
+  ],
+  "p": {
+   "ansikt": 0.005,
+   "dyr": 0.029,
+   "våpen": 0.013,
+   "hjerte": 0.01,
+   "blomst": 0.003,
+   "stjerne": 0.606,
+   "sommerfugl": 0.015,
+   "vinger": 0.08,
+   "hånd": 0.009,
+   "mat": 0.005,
+   "flagg": 0.01,
+   "tekst": 0.053,
+   "krystall": 0.055,
+   "gjenstand": 0.108
+  },
+  "v": 3
+ },
+ "598480-:woo_crow:": {
+  "cls": "vinger",
+  "score": 0.286,
+  "top": [
+   [
+    "vinger",
+    0.286
+   ],
+   [
+    "dyr",
+    0.216
+   ],
+   [
+    "tekst",
+    0.208
+   ]
+  ],
+  "p": {
+   "ansikt": 0.045,
+   "dyr": 0.216,
+   "våpen": 0.021,
+   "hjerte": 0.001,
+   "blomst": 0.003,
+   "stjerne": 0.006,
+   "sommerfugl": 0.0,
+   "vinger": 0.286,
+   "hånd": 0.004,
+   "mat": 0.016,
+   "flagg": 0.003,
+   "tekst": 0.208,
+   "krystall": 0.154,
+   "gjenstand": 0.037
+  },
+  "v": 3
+ },
+ "598480-:woo_lighthouse:": {
+  "cls": "gjenstand",
+  "score": 0.197,
+  "top": [
+   [
+    "gjenstand",
+    0.197
+   ],
+   [
+    "våpen",
+    0.181
+   ],
+   [
+    "krystall",
+    0.151
+   ]
+  ],
+  "p": {
+   "ansikt": 0.019,
+   "dyr": 0.069,
+   "våpen": 0.181,
+   "hjerte": 0.001,
+   "blomst": 0.026,
+   "stjerne": 0.087,
+   "sommerfugl": 0.039,
+   "vinger": 0.041,
+   "hånd": 0.027,
+   "mat": 0.063,
+   "flagg": 0.066,
+   "tekst": 0.034,
+   "krystall": 0.151,
+   "gjenstand": 0.197
+  },
+  "v": 3
+ },
+ "598480-:woo_one:": {
+  "cls": "dyr",
+  "score": 0.221,
+  "top": [
+   [
+    "dyr",
+    0.221
+   ],
+   [
+    "ansikt",
+    0.168
+   ],
+   [
+    "vinger",
+    0.167
+   ]
+  ],
+  "p": {
+   "ansikt": 0.168,
+   "dyr": 0.221,
+   "våpen": 0.03,
+   "hjerte": 0.006,
+   "blomst": 0.032,
+   "stjerne": 0.067,
+   "sommerfugl": 0.016,
+   "vinger": 0.167,
+   "hånd": 0.015,
+   "mat": 0.008,
+   "flagg": 0.022,
+   "tekst": 0.098,
+   "krystall": 0.059,
+   "gjenstand": 0.091
+  },
+  "v": 3
+ },
+ "598480-:woo_other:": {
+  "cls": "ansikt",
+  "score": 0.48,
+  "top": [
+   [
+    "ansikt",
+    0.48
+   ],
+   [
+    "stjerne",
+    0.29
+   ],
+   [
+    "gjenstand",
+    0.06
+   ]
+  ],
+  "p": {
+   "ansikt": 0.48,
+   "dyr": 0.022,
+   "våpen": 0.01,
+   "hjerte": 0.001,
+   "blomst": 0.005,
+   "stjerne": 0.29,
+   "sommerfugl": 0.001,
+   "vinger": 0.001,
+   "hånd": 0.004,
+   "mat": 0.039,
+   "flagg": 0.002,
+   "tekst": 0.033,
+   "krystall": 0.052,
+   "gjenstand": 0.06
+  },
+  "v": 3
+ },
+ "931500-:aya:": {
+  "cls": "krystall",
+  "score": 0.742,
+  "top": [
+   [
+    "krystall",
+    0.742
+   ],
+   [
+    "ansikt",
+    0.131
+   ],
+   [
+    "gjenstand",
+    0.034
+   ]
+  ],
+  "p": {
+   "ansikt": 0.131,
+   "dyr": 0.019,
+   "våpen": 0.01,
+   "hjerte": 0.025,
+   "blomst": 0.011,
+   "stjerne": 0.01,
+   "sommerfugl": 0.004,
+   "vinger": 0.001,
+   "hånd": 0.001,
+   "mat": 0.006,
+   "flagg": 0.0,
+   "tekst": 0.004,
+   "krystall": 0.742,
+   "gjenstand": 0.034
+  },
+  "v": 3
+ },
+ "931500-:flandre:": {
+  "cls": "ansikt",
+  "score": 0.465,
+  "top": [
+   [
+    "ansikt",
+    0.465
+   ],
+   [
+    "dyr",
+    0.145
+   ],
+   [
+    "gjenstand",
+    0.099
+   ]
+  ],
+  "p": {
+   "ansikt": 0.465,
+   "dyr": 0.145,
+   "våpen": 0.048,
+   "hjerte": 0.078,
+   "blomst": 0.007,
+   "stjerne": 0.031,
+   "sommerfugl": 0.005,
+   "vinger": 0.004,
+   "hånd": 0.007,
+   "mat": 0.014,
+   "flagg": 0.002,
+   "tekst": 0.026,
+   "krystall": 0.068,
+   "gjenstand": 0.099
+  },
+  "v": 3
+ },
+ "931500-:mokou:": {
+  "cls": "ansikt",
+  "score": 0.403,
+  "top": [
+   [
+    "ansikt",
+    0.403
+   ],
+   [
+    "krystall",
+    0.128
+   ],
+   [
+    "hjerte",
+    0.116
+   ]
+  ],
+  "p": {
+   "ansikt": 0.403,
+   "dyr": 0.058,
+   "våpen": 0.07,
+   "hjerte": 0.116,
+   "blomst": 0.03,
+   "stjerne": 0.036,
+   "sommerfugl": 0.03,
+   "vinger": 0.021,
+   "hånd": 0.008,
+   "mat": 0.008,
+   "flagg": 0.002,
+   "tekst": 0.021,
+   "krystall": 0.128,
+   "gjenstand": 0.069
+  },
+  "v": 3
+ },
+ "931500-:patchouli:": {
+  "cls": "ansikt",
+  "score": 0.356,
+  "top": [
+   [
+    "ansikt",
+    0.356
+   ],
+   [
+    "dyr",
+    0.18
+   ],
+   [
+    "sommerfugl",
+    0.109
+   ]
+  ],
+  "p": {
+   "ansikt": 0.356,
+   "dyr": 0.18,
+   "våpen": 0.054,
+   "hjerte": 0.022,
+   "blomst": 0.022,
+   "stjerne": 0.062,
+   "sommerfugl": 0.109,
+   "vinger": 0.002,
+   "hånd": 0.006,
+   "mat": 0.014,
+   "flagg": 0.001,
+   "tekst": 0.026,
+   "krystall": 0.093,
+   "gjenstand": 0.055
+  },
+  "v": 3
+ },
+ "931500-:picon:": {
+  "cls": "gjenstand",
+  "score": 0.433,
+  "top": [
+   [
+    "gjenstand",
+    0.433
+   ],
+   [
+    "tekst",
+    0.237
+   ],
+   [
+    "dyr",
+    0.074
+   ]
+  ],
+  "p": {
+   "ansikt": 0.024,
+   "dyr": 0.074,
+   "våpen": 0.067,
+   "hjerte": 0.006,
+   "blomst": 0.021,
+   "stjerne": 0.008,
+   "sommerfugl": 0.009,
+   "vinger": 0.015,
+   "hånd": 0.017,
+   "mat": 0.024,
+   "flagg": 0.045,
+   "tekst": 0.237,
+   "krystall": 0.021,
+   "gjenstand": 0.433
+  },
+  "v": 3
+ },
+ "931500-:reisen:": {
+  "cls": "ansikt",
+  "score": 0.751,
+  "top": [
+   [
+    "ansikt",
+    0.751
+   ],
+   [
+    "dyr",
+    0.154
+   ],
+   [
+    "våpen",
+    0.026
+   ]
+  ],
+  "p": {
+   "ansikt": 0.751,
+   "dyr": 0.154,
+   "våpen": 0.026,
+   "hjerte": 0.004,
+   "blomst": 0.005,
+   "stjerne": 0.003,
+   "sommerfugl": 0.004,
+   "vinger": 0.002,
+   "hånd": 0.004,
+   "mat": 0.005,
+   "flagg": 0.001,
+   "tekst": 0.018,
+   "krystall": 0.013,
+   "gjenstand": 0.011
+  },
+  "v": 3
+ },
+ "931500-:sanae:": {
+  "cls": "ansikt",
+  "score": 0.26,
+  "top": [
+   [
+    "ansikt",
+    0.26
+   ],
+   [
+    "dyr",
+    0.191
+   ],
+   [
+    "blomst",
+    0.19
+   ]
+  ],
+  "p": {
+   "ansikt": 0.26,
+   "dyr": 0.191,
+   "våpen": 0.05,
+   "hjerte": 0.003,
+   "blomst": 0.19,
+   "stjerne": 0.009,
+   "sommerfugl": 0.016,
+   "vinger": 0.002,
+   "hånd": 0.034,
+   "mat": 0.025,
+   "flagg": 0.001,
+   "tekst": 0.01,
+   "krystall": 0.105,
+   "gjenstand": 0.103
+  },
+  "v": 3
+ },
+ "931500-:tei:": {
+  "cls": "dyr",
+  "score": 0.918,
+  "top": [
+   [
+    "dyr",
+    0.918
+   ],
+   [
+    "ansikt",
+    0.052
+   ],
+   [
+    "gjenstand",
+    0.008
+   ]
+  ],
+  "p": {
+   "ansikt": 0.052,
+   "dyr": 0.918,
+   "våpen": 0.005,
+   "hjerte": 0.001,
+   "blomst": 0.001,
+   "stjerne": 0.001,
+   "sommerfugl": 0.005,
+   "vinger": 0.0,
+   "hånd": 0.001,
+   "mat": 0.002,
+   "flagg": 0.0,
+   "tekst": 0.003,
+   "krystall": 0.003,
+   "gjenstand": 0.008
+  },
+  "v": 3
+ },
+ "931500-:udonge:": {
+  "cls": "dyr",
+  "score": 0.898,
+  "top": [
+   [
+    "dyr",
+    0.898
+   ],
+   [
+    "ansikt",
+    0.062
+   ],
+   [
+    "krystall",
+    0.011
+   ]
+  ],
+  "p": {
+   "ansikt": 0.062,
+   "dyr": 0.898,
+   "våpen": 0.007,
+   "hjerte": 0.001,
+   "blomst": 0.002,
+   "stjerne": 0.003,
+   "sommerfugl": 0.003,
+   "vinger": 0.002,
+   "hånd": 0.0,
+   "mat": 0.001,
+   "flagg": 0.0,
+   "tekst": 0.002,
+   "krystall": 0.011,
+   "gjenstand": 0.007
+  },
+  "v": 3
+ },
+ "931500-:yukkuri_m:": {
+  "cls": "ansikt",
+  "score": 0.36,
+  "top": [
+   [
+    "ansikt",
+    0.36
+   ],
+   [
+    "stjerne",
+    0.183
+   ],
+   [
+    "krystall",
+    0.14
+   ]
+  ],
+  "p": {
+   "ansikt": 0.36,
+   "dyr": 0.034,
+   "våpen": 0.049,
+   "hjerte": 0.014,
+   "blomst": 0.01,
+   "stjerne": 0.183,
+   "sommerfugl": 0.021,
+   "vinger": 0.029,
+   "hånd": 0.004,
+   "mat": 0.012,
+   "flagg": 0.017,
+   "tekst": 0.088,
+   "krystall": 0.14,
+   "gjenstand": 0.039
+  },
+  "v": 3
+ }
+}

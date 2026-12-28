@@ -1,0 +1,6117 @@
+{
+ "items": {
+  "1995880-From the Blackness": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMHfA2QW6I-oQAxjh0EnyzYaJ-6Q_CX8j_x-dhdH6Hcs-ij2563rnZV2c0kPo8ddIbp-eqiosz3xbU",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:38:45.859Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    null,
+    null
+   ],
+   "brightness": 0.008,
+   "saturation": 0,
+   "contrast": 0.02,
+   "colors": 1,
+   "coverage": 1,
+   "visible": 1,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.0296,
+    "p99": 0.161,
+    "skyStd": 0.044,
+    "skyMean": 0.019,
+    "skyHue": 0,
+    "skySat": 0,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Tomhet",
+   "recipe": "Tomhet",
+   "recipeVersion": 8,
+   "mouthCurve": null
+  },
+  "2413050-Sunset 1985": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMEcQWWU68-oQc2g0sEyn6OaMi9T6iRpG6q-tsGH_LdsuejgJLl_CVR3cN3ZoQfLYbp-eqiHwzEm2w",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:38:46.804Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#8a1e42",
+    "#010000"
+   ],
+   "brightness": 0.226,
+   "saturation": 0.538,
+   "contrast": 0.506,
+   "colors": 7,
+   "coverage": 1,
+   "visible": 1,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.1934,
+    "p99": 0.659,
+    "skyStd": 0.214,
+    "skyMean": 0.312,
+    "skyHue": 267,
+    "skySat": 0.469,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "neon",
+    "seed": 2413050,
+    "tint": "rgba(255,77,198,0.6)",
+    "tag": "Action",
+    "round": 2
+   },
+   "mouthCurve": null
+  },
+  "425650-:hf1up:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMCdwGTVqohvlRv3x1Vn33aaJq5TqGb_TL6_dVRFqTas7X1iMOy-XAB2pZ8OdgeJcu3_f1EaWukcw",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:38:48.692Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#ff9613",
+    "#010200"
+   ],
+   "brightness": 0.46,
+   "saturation": 0.832,
+   "contrast": 0.584,
+   "colors": 4,
+   "coverage": 0.359,
+   "visible": 0.3986,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0.4
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": {
+    "eyes": {
+     "x": 0.33,
+     "y": 0.551,
+     "w": 0.229,
+     "h": 0.117
+    },
+    "mouth": {
+     "x": 0.2777,
+     "y": 0.6575,
+     "w": 0.5081,
+     "h": 0.1782
+    },
+    "ears": null
+   },
+   "x4": true,
+   "cls": "dyr",
+   "clsTop": [
+    [
+     "dyr",
+     0.255
+    ],
+    [
+     "gjenstand",
+     0.185
+    ],
+    [
+     "stjerne",
+     0.122
+    ]
+   ],
+   "face": true,
+   "recipeAuto": "Dyr: blunker",
+   "recipe": "Dyr: blunker",
+   "recipeVersion": 8,
+   "mouthCurve": 1.375,
+   "eyeBoxes": [
+    {
+     "x": 0.3299,
+     "y": 0.5513,
+     "w": 0.118,
+     "h": 0.061
+    },
+    {
+     "x": 0.4972,
+     "y": 0.6048,
+     "w": 0.0618,
+     "h": 0.0631
+    }
+   ],
+   "rig": {
+    "files": {
+     "base": "/life/425650-hf1up/base.webp",
+     "eyes": "/life/425650-hf1up/eyes.webp",
+     "mouth-0": "/life/425650-hf1up/mouth-0.webp",
+     "mouth-1": "/life/425650-hf1up/mouth-1.webp",
+     "mouth-2": "/life/425650-hf1up/mouth-2.webp"
+    },
+    "skin": "#ff9321"
+   }
+  },
+  "440660-Nebula": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMCcQSTVaoh7Qc2gktXzXLYOMvtQPWb9W_98tsDRaPcs7Wnj8XgqSNX3ZAgaIsYIcut4_0F_WG0-Q",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:38:49.529Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#010001",
+    "#010001"
+   ],
+   "brightness": 0.055,
+   "saturation": 0.147,
+   "contrast": 0.206,
+   "colors": 4,
+   "coverage": 0.896,
+   "visible": 0.9063,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.096,
+    "p99": 0.424,
+    "skyStd": 0.127,
+    "skyMean": 0.09,
+    "skyHue": 233,
+    "skySat": 0.187,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "stars",
+    "seed": 440660,
+    "tint": "rgba(255,255,255,.95)",
+    "tag": "Space",
+    "round": 2
+   },
+   "mouthCurve": null
+  },
+  "500590-Wolfie": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMDdQSQWqohugRlgxkDzn3fa8_uEfSS9mrxr49RQKSN4Oby3JHmrXlQ38J3bo0UcMut4_0Pu4FLDw",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:38:51.388Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#2d2a16",
+    "#020303"
+   ],
+   "brightness": 0.183,
+   "saturation": 0.112,
+   "contrast": 0.308,
+   "colors": 3,
+   "coverage": 0.896,
+   "visible": 0.9063,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.1102,
+    "p99": 0.329,
+    "skyStd": 0.135,
+    "skyMean": 0.211,
+    "skyHue": 211,
+    "skySat": 0.098,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "bubble",
+    "seed": 500590,
+    "tint": "rgba(200,232,255,.6)",
+    "tag": "Casual",
+    "round": 2
+   },
+   "mouthCurve": null
+  },
+  "585820-The Portal": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMDfQGdUaoh6FE22xwGnCjYY8zsEfWapDP4-I8GEKOLtbOh35ex_3kAhMx1OowbLMut4_1JQid1gA",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:38:52.280Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    null,
+    null
+   ],
+   "brightness": 0.147,
+   "saturation": 0,
+   "contrast": 0.263,
+   "colors": 3,
+   "coverage": 1,
+   "visible": 1,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.1027,
+    "p99": 0.431,
+    "skyStd": 0.101,
+    "skyMean": 0.156,
+    "skyHue": 0,
+    "skySat": 0,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "bg": {
+    "sig": "rays",
+    "seed": 585820,
+    "tint": "rgba(255,236,200,.22)",
+    "tag": "PvP",
+    "round": 2
+   }
+  },
+  "589850-:ButterflyBeydo:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMDfQ2dVqohuABhg08HnCyFbZ69T6HB9TKq_9tXQ_3b4OOngZO3rHZX2cV3bN8aIsu3_f3VM--XJg",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:38:52.542Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#01d2ff",
+    "#0e0f0d"
+   ],
+   "brightness": 0.342,
+   "saturation": 0.705,
+   "contrast": 0.614,
+   "colors": 5,
+   "coverage": 0.401,
+   "visible": 0.4413,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": true,
+   "cls": "sommerfugl",
+   "clsTop": [
+    [
+     "sommerfugl",
+     0.991
+    ],
+    [
+     "vinger",
+     0.008
+    ],
+    [
+     "krystall",
+     0.001
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Sommerfugl: flakser",
+   "recipe": "Sommerfugl: flakser",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "rig": false,
+   "rigReason": "ingen øyne",
+   "parts": [
+    {
+     "kind": "wing",
+     "file": "/life/589850-ButterflyBeydo/part-wing-0.webp",
+     "pivot": [
+      0.4722,
+      0.6065
+     ],
+     "cut": "carved"
+    }
+   ],
+   "pivot": null,
+   "pivotAnchor": null,
+   "pbase": "/life/589850-ButterflyBeydo/pbase.webp"
+  },
+  "598480-:woo_rose:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMDfAyRW6ohtlkxjxZWmHqKOMXqQaia8zqqropWQ_Hb5-eg2JHlrnNSicckaN0Zccu3_f3JXRjdhA",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:38:52.548Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#a39a81",
+    "#030401"
+   ],
+   "brightness": 0.379,
+   "saturation": 0.129,
+   "contrast": 0.833,
+   "colors": 7,
+   "coverage": 0.355,
+   "visible": 0.8049,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": true,
+   "cls": "blomst",
+   "clsTop": [
+    [
+     "blomst",
+     0.43
+    ],
+    [
+     "gjenstand",
+     0.226
+    ],
+    [
+     "vinger",
+     0.171
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Blomst: svaier",
+   "recipe": "Blomst: svaier",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "rig": false,
+   "rigReason": "ingen øyne",
+   "parts": [],
+   "pivot": [
+    0.5326,
+    0.9954
+   ],
+   "pivotAnchor": "stem",
+   "pbase": null
+  },
+  "931500-Flandre Scarlet": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMPdgWQU6ohvAVh3kwDnn_aY87sQqGRpmr--dtTEPXctOf2jsa3qyIHjpEgO4RII8ut4_0IeKB3XA",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:38:53.256Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#7e333e",
+    "#010000"
+   ],
+   "brightness": 0.126,
+   "saturation": 0.584,
+   "contrast": 0.42,
+   "colors": 3,
+   "coverage": 1,
+   "visible": 1,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0.167,
+    "stdAll": 0.1826,
+    "p99": 0.749,
+    "skyStd": 0.184,
+    "skyMean": 0.12,
+    "skyHue": 352,
+    "skySat": 0.683,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": {
+    "eyes": null,
+    "mouth": null,
+    "ears": null
+   },
+   "x4": false,
+   "recipeAuto": "Portrett",
+   "recipe": "Portrett",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "petal",
+    "seed": 931500,
+    "tint": "rgba(235,173,182,0.95)",
+    "tag": "Anime",
+    "round": 2,
+    "variant": "sakura-rose"
+   },
+   "mouthCurve": null
+  },
+  "1061730-Blue Doctor": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMHdQKUVKk-oVFvjUxQyHvdPpq6EqOVoWjx_NUEF_2Ms-LxiZe38XJQipNzbYpMJNHp-eqimu7ROmY",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:38:54.403Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#63899d",
+    "#000101"
+   ],
+   "brightness": 0.095,
+   "saturation": 0.248,
+   "contrast": 0.339,
+   "colors": 3,
+   "coverage": 0.896,
+   "visible": 0.9063,
+   "features": {
+    "sky": true,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.1413,
+    "p99": 0.569,
+    "skyStd": 0.151,
+    "skyMean": 0.097,
+    "skyHue": 203,
+    "skySat": 0.238,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Mørk + drivbånd",
+   "recipe": "Mørk + drivbånd",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "bubble",
+    "seed": 1061730,
+    "tint": "rgba(230,180,179,0.6)",
+    "tag": "Action",
+    "round": 2
+   },
+   "mouthCurve": null
+  },
+  "1061730-Green Baby": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMHdQKUVKk-oVE0jU0MninZacTiFKXB9Wn4-9RSQvzR4OOniZDm_yIHiMRzb4lIc9Pp-eqi4FwfHL8",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:38:56.136Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#609671",
+    "#010001"
+   ],
+   "brightness": 0.086,
+   "saturation": 0.215,
+   "contrast": 0.316,
+   "colors": 2,
+   "coverage": 0.896,
+   "visible": 0.9063,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.1291,
+    "p99": 0.522,
+    "skyStd": 0.137,
+    "skyMean": 0.09,
+    "skyHue": 132,
+    "skySat": 0.208,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "bubble",
+    "seed": 1061730,
+    "tint": "rgba(230,180,179,0.6)",
+    "tag": "Action",
+    "round": 2
+   },
+   "mouthCurve": null
+  },
+  "1061730-Orange GonGon": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMHdQKUVKk-oQBm3xpQzinYbJ-_E6bHoDz-rdsGEPzft7KkjJfn8HBXiMZ0Z4UYItTp-eqiC3-l0us",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:38:57.743Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#9f772b",
+    "#010100"
+   ],
+   "brightness": 0.078,
+   "saturation": 0.434,
+   "contrast": 0.29,
+   "colors": 3,
+   "coverage": 0.896,
+   "visible": 0.9063,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.1119,
+    "p99": 0.439,
+    "skyStd": 0.12,
+    "skyMean": 0.08,
+    "skyHue": 39,
+    "skySat": 0.395,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "bubble",
+    "seed": 1061730,
+    "tint": "rgba(230,180,179,0.6)",
+    "tag": "Action",
+    "round": 2
+   },
+   "mouthCurve": null
+  },
+  "1061730-Purple MeeMee": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMHdQKUVKk-oVhgjUpQm3yJbcS_TveW9mj-8tsHRfPYuLT3jZO08CcEic12PYhPIYTp-eqiGcVdJDA",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:38:59.429Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#724c88",
+    "#010001"
+   ],
+   "brightness": 0.089,
+   "saturation": 0.24,
+   "contrast": 0.327,
+   "colors": 4,
+   "coverage": 0.896,
+   "visible": 0.9063,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.1358,
+    "p99": 0.553,
+    "skyStd": 0.156,
+    "skyMean": 0.101,
+    "skyHue": 282,
+    "skySat": 0.229,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "bubble",
+    "seed": 1061730,
+    "tint": "rgba(230,180,179,0.6)",
+    "tag": "Action",
+    "round": 2
+   },
+   "mouthCurve": null
+  },
+  "1061730-:smbbanana:": {
+   "icon": null,
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:38:59.692Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#fdd401",
+    "#000002"
+   ],
+   "brightness": 0.513,
+   "saturation": 0.38,
+   "contrast": 0.822,
+   "colors": 6,
+   "coverage": 0.462,
+   "visible": 0.5043,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": true,
+   "cls": "dyr",
+   "clsTop": [
+    [
+     "dyr",
+     0.316
+    ],
+    [
+     "vinger",
+     0.291
+    ],
+    [
+     "tekst",
+     0.087
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Dyr: nikker",
+   "recipe": "Dyr: nikker",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "rig": false,
+   "rigReason": "ingen øyne"
+  },
+  "1061730-:smbhammer:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMHdQKUVKk-oVVvikhWnXmPaMnsQPKS9Tmv-9lTH6SKtrD9i8S9rnkBiMN8PosZc9fp4_SiofSmnlQ",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:38:59.699Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#db13ff",
+    "#010200"
+   ],
+   "brightness": 0.466,
+   "saturation": 0.424,
+   "contrast": 0.91,
+   "colors": 8,
+   "coverage": 0.444,
+   "visible": 0.4794,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": true,
+   "cls": "våpen",
+   "clsTop": [
+    [
+     "våpen",
+     0.863
+    ],
+    [
+     "gjenstand",
+     0.04
+    ],
+    [
+     "krystall",
+     0.025
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Våpen: svinges",
+   "recipe": "Våpen: svinges",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "rig": false,
+   "rigReason": "ingen øyne",
+   "parts": [],
+   "pivot": [
+    0.4611,
+    0.495
+   ],
+   "pivotAnchor": "reserve",
+   "pbase": null
+  },
+  "1061730-:smbheart:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMHdQKUVKk-oVJvjBcMmnnaPp7iRqSW8z_4r9kGR_aLt-f9jZe98XhUhJN0Oo1OItXp4_Sikkb86bM",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:38:59.707Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#de413d",
+    "#040200"
+   ],
+   "brightness": 0.6,
+   "saturation": 0.266,
+   "contrast": 0.837,
+   "colors": 9,
+   "coverage": 0.512,
+   "visible": 0.5428,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": true,
+   "cls": "hjerte",
+   "clsTop": [
+    [
+     "hjerte",
+     0.968
+    ],
+    [
+     "tekst",
+     0.008
+    ],
+    [
+     "krystall",
+     0.006
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Hjerte: slår",
+   "recipe": "Hjerte: slår",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "rig": false,
+   "rigReason": "ingen øyne"
+  },
+  "1061730-:smbmoon:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMHdQKUVKk-oQNgjhoGnn6Ebsq4FKeR923_8ooHQKfYseWjjpO88SRahZZ9PIlJdoHp4_SiP5_mJOE",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:38:59.714Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#0df1fd",
+    "#000002"
+   ],
+   "brightness": 0.516,
+   "saturation": 0.359,
+   "contrast": 0.831,
+   "colors": 5,
+   "coverage": 0.364,
+   "visible": 0.401,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": true,
+   "cls": "gjenstand",
+   "review": true,
+   "clsTop": [
+    [
+     "gjenstand",
+     0.222
+    ],
+    [
+     "tekst",
+     0.189
+    ],
+    [
+     "dyr",
+     0.116
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Gjenstand: hviler og ristes",
+   "recipe": "Gjenstand: hviler og ristes",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "rig": false,
+   "rigReason": "ingen øyne"
+  },
+  "1061730-:smbskull:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMHdQKUVKk-oQVmj08HyS-Pa8XsE6GU9zP-qNlTEaCOs7L1isXg_Xda2MIkZopPdNTp4_SiXe2dpDE",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:38:59.723Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#e63bae",
+    "#040202"
+   ],
+   "brightness": 0.517,
+   "saturation": 0.35,
+   "contrast": 0.843,
+   "colors": 8,
+   "coverage": 0.552,
+   "visible": 0.5975,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0.4
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": {
+    "eyes": {
+     "x": 0.248,
+     "y": 0.326,
+     "w": 0.548,
+     "h": 0.273
+    },
+    "mouth": {
+     "x": 0.1084,
+     "y": 0.607,
+     "w": 0.4366,
+     "h": 0.3208
+    },
+    "ears": null
+   },
+   "x4": true,
+   "cls": "hjerte",
+   "clsTop": [
+    [
+     "hjerte",
+     0.612
+    ],
+    [
+     "tekst",
+     0.122
+    ],
+    [
+     "våpen",
+     0.076
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Hjerte: slår",
+   "recipe": "Hjerte: slår",
+   "recipeVersion": 8,
+   "mouthCurve": -0.158,
+   "eyeBoxes": [
+    {
+     "x": 0.2482,
+     "y": 0.3257,
+     "w": 0.2412,
+     "h": 0.2704
+    },
+    {
+     "x": 0.5574,
+     "y": 0.3318,
+     "w": 0.2386,
+     "h": 0.2667
+    }
+   ],
+   "rig": false,
+   "rigReason": "ingen tydelig ansikt i en hjerte (OWL 0.13)"
+  },
+  "1995880-Camera": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMHfA2QW6I-oQJk3xhSmy7fbpjoEffA9mit8tVTQvXYt-mmjcPl-XFRhZQna4gYdt3p-eqihKG5uTI",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:00.181Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    null,
+    null
+   ],
+   "brightness": 0.017,
+   "saturation": 0,
+   "contrast": 0.055,
+   "colors": 1,
+   "coverage": 1,
+   "visible": 1,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0.156,
+    "stdAll": 0.0406,
+    "p99": 0.22,
+    "skyStd": 0.045,
+    "skyMean": 0.015,
+    "skyHue": 0,
+    "skySat": 0,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": {
+    "eyes": null,
+    "mouth": null,
+    "ears": null
+   },
+   "x4": false,
+   "recipeAuto": "Portrett",
+   "recipe": "Portrett",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "bg": {
+    "sig": "fog",
+    "seed": 1995880,
+    "tint": "rgba(200,210,225,.28)",
+    "tag": "Horror",
+    "round": 1
+   }
+  },
+  "1995880-Jennifer": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMHfA2QW6I-oVlujx8EyC_ZbcjvFfWUoW3w_9tWFPeK5LDxgZ_g_XgE3cJ3PYtJIdHp-eqi48YgQaI",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:01.104Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    null,
+    null
+   ],
+   "brightness": 0.023,
+   "saturation": 0,
+   "contrast": 0.082,
+   "colors": 2,
+   "coverage": 1,
+   "visible": 1,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0.055,
+    "stdAll": 0.0588,
+    "p99": 0.275,
+    "skyStd": 0.064,
+    "skyMean": 0.026,
+    "skyHue": 0,
+    "skySat": 0,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": {
+    "eyes": {
+     "x": 0.147,
+     "y": 0.377,
+     "w": 0.195,
+     "h": 0.026
+    },
+    "mouth": {
+     "x": 0.199,
+     "y": 0.487,
+     "w": 0.089,
+     "h": 0.041
+    },
+    "ears": null
+   },
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "mouthCurve": 0.532,
+   "bg": {
+    "sig": "fog",
+    "seed": 1995880,
+    "tint": "rgba(200,210,225,.28)",
+    "tag": "Horror",
+    "round": 1
+   }
+  },
+  "1995880-Suit Up": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMHfA2QW6I-oQNijhkEmn2Fa8njRqmS_DL9rt0GEf3dubSgi8K1q3lW2JdwaYkVLNzp-eqiXdquYOI",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:02.660Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#00191b",
+    "#010100"
+   ],
+   "brightness": 0.046,
+   "saturation": 0.505,
+   "contrast": 0.165,
+   "colors": 2,
+   "coverage": 1,
+   "visible": 1,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0.032,
+    "stdAll": 0.0748,
+    "p99": 0.314,
+    "skyStd": 0.106,
+    "skyMean": 0.082,
+    "skyHue": 62,
+    "skySat": 0.417,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": {
+    "eyes": null,
+    "mouth": null,
+    "ears": null
+   },
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "bg": {
+    "sig": "fog",
+    "seed": 1995880,
+    "tint": "rgba(200,210,225,.28)",
+    "tag": "Horror",
+    "round": 1
+   }
+  },
+  "1995880-:adbucket:": {
+   "icon": null,
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:02.930Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#eba400",
+    "#010200"
+   ],
+   "brightness": 0.335,
+   "saturation": 0.946,
+   "contrast": 0.473,
+   "colors": 4,
+   "coverage": 0.532,
+   "visible": 0.5682,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": true,
+   "cls": "gjenstand",
+   "clsTop": [
+    [
+     "gjenstand",
+     0.265
+    ],
+    [
+     "krystall",
+     0.22
+    ],
+    [
+     "dyr",
+     0.149
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Gjenstand: hviler og ristes",
+   "recipe": "Gjenstand: hviler og ristes",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "rig": false,
+   "rigReason": "ingen øyne"
+  },
+  "1995880-:addogbed:": {
+   "icon": null,
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:02.938Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#d0a471",
+    "#131017"
+   ],
+   "brightness": 0.467,
+   "saturation": 0.38,
+   "contrast": 0.871,
+   "colors": 7,
+   "coverage": 0.465,
+   "visible": 0.4895,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0.4
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": {
+    "eyes": {
+     "x": 0.098,
+     "y": 0.372,
+     "w": 0.84,
+     "h": 0.08
+    },
+    "mouth": null,
+    "ears": null
+   },
+   "x4": true,
+   "cls": "gjenstand",
+   "clsTop": [
+    [
+     "gjenstand",
+     0.585
+    ],
+    [
+     "mat",
+     0.297
+    ],
+    [
+     "våpen",
+     0.04
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Gjenstand: hviler og ristes",
+   "recipe": "Gjenstand: hviler og ristes",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "eyeBoxes": [
+    {
+     "x": 0.0979,
+     "y": 0.3889,
+     "w": 0.0869,
+     "h": 0.0629
+    },
+    {
+     "x": 0.8384,
+     "y": 0.3722,
+     "w": 0.0996,
+     "h": 0.0777
+    }
+   ],
+   "rig": false,
+   "rigReason": "ingen tydelig ansikt i en gjenstand (OWL 0.00)"
+  },
+  "1995880-:adjen:": {
+   "icon": null,
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:02.953Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#1b6e76",
+    "#001b22"
+   ],
+   "brightness": 0.33,
+   "saturation": 0.676,
+   "contrast": 0.659,
+   "colors": 9,
+   "coverage": 0.671,
+   "visible": 0.7192,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0.4
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": {
+    "eyes": {
+     "x": 0.246,
+     "y": 0.463,
+     "w": 0.485,
+     "h": 0.136
+    },
+    "mouth": {
+     "x": 0.398,
+     "y": 0.7963,
+     "w": 0.1819,
+     "h": 0.0863
+    },
+    "ears": null
+   },
+   "x4": true,
+   "cls": "krystall",
+   "clsTop": [
+    [
+     "krystall",
+     0.385
+    ],
+    [
+     "ansikt",
+     0.355
+    ],
+    [
+     "stjerne",
+     0.088
+    ]
+   ],
+   "face": true,
+   "recipeAuto": "Krystall: fanger lys",
+   "recipe": "Krystall: fanger lys",
+   "recipeVersion": 8,
+   "mouthCurve": 1.232,
+   "eyeBoxes": [
+    {
+     "x": 0.2456,
+     "y": 0.4701,
+     "w": 0.1988,
+     "h": 0.1286
+    },
+    {
+     "x": 0.5359,
+     "y": 0.463,
+     "w": 0.1948,
+     "h": 0.1338
+    }
+   ],
+   "rig": {
+    "files": {
+     "base": "/life/1995880-adjen/base.webp",
+     "eyes": "/life/1995880-adjen/eyes.webp",
+     "mouth-0": "/life/1995880-adjen/mouth-0.webp",
+     "mouth-1": "/life/1995880-adjen/mouth-1.webp",
+     "mouth-2": "/life/1995880-adjen/mouth-2.webp"
+    },
+    "skin": "#cfab87"
+   }
+  },
+  "1995880-:adminni:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMHfA2QW6I-oQNkjhZRzyvfaZ_uRaKUpDKq-dRVF_zRsbT03JWz_yBWi8cmbd4ZdNLp4_Sil0TVl8w",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:02.964Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#837064",
+    "#110f0e"
+   ],
+   "brightness": 0.572,
+   "saturation": 0.253,
+   "contrast": 0.857,
+   "colors": 7,
+   "coverage": 0.435,
+   "visible": 0.4834,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": true,
+   "cls": "dyr",
+   "clsTop": [
+    [
+     "dyr",
+     0.91
+    ],
+    [
+     "krystall",
+     0.019
+    ],
+    [
+     "gjenstand",
+     0.019
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Dyr: nikker",
+   "recipe": "Dyr: nikker",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "rig": false,
+   "rigReason": "ingen øyne"
+  },
+  "1995880-:adsave:": {
+   "icon": null,
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:02.977Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#ffca06",
+    "#161211"
+   ],
+   "brightness": 0.403,
+   "saturation": 0.739,
+   "contrast": 0.276,
+   "colors": 11,
+   "coverage": 0.785,
+   "visible": 0.8158,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": true,
+   "cls": "gjenstand",
+   "clsTop": [
+    [
+     "gjenstand",
+     0.758
+    ],
+    [
+     "stjerne",
+     0.113
+    ],
+    [
+     "krystall",
+     0.046
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Gjenstand: hviler og ristes",
+   "recipe": "Gjenstand: hviler og ristes",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "rig": false,
+   "rigReason": "ingen øyne"
+  },
+  "2413050-Cassette": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMEcQWWU68-oQdniUsGk3yEap26QKab9jP5r9QAFvbd5bfwjpKzrnUHi8x9bN1LcYbp-eqi3YFOhGs",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:03.627Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#77461e",
+    "#000001"
+   ],
+   "brightness": 0.097,
+   "saturation": 0.502,
+   "contrast": 0.298,
+   "colors": 3,
+   "coverage": 1,
+   "visible": 1,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.1265,
+    "p99": 0.431,
+    "skyStd": 0.129,
+    "skyMean": 0.105,
+    "skyHue": 0,
+    "skySat": 0.499,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "neon",
+    "seed": 2413050,
+    "tint": "rgba(255,77,198,0.6)",
+    "tag": "Action",
+    "round": 2
+   },
+   "mouthCurve": null
+  },
+  "2413050-Gas Girls": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMEcQWWU68-oQBjjB5WmSzfOJ_iQffB9Ditqo5QQPHf5Omj3Z63-3VQ2sJ2Z9hMJIDp-eqiPBxKSww",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:05.025Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#0419d8",
+    "#010001"
+   ],
+   "brightness": 0.144,
+   "saturation": 0.671,
+   "contrast": 0.425,
+   "colors": 2,
+   "coverage": 1,
+   "visible": 1,
+   "features": {
+    "sky": false,
+    "lights": [
+     [
+      0.911,
+      0.403
+     ]
+    ],
+    "face": 0,
+    "stdAll": 0.1864,
+    "p99": 0.608,
+    "skyStd": 0.176,
+    "skyMean": 0.157,
+    "skyHue": 247,
+    "skySat": 0.706,
+    "lightCount": 1
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "neon",
+    "seed": 2413050,
+    "tint": "rgba(255,77,198,0.6)",
+    "tag": "Action",
+    "round": 2
+   },
+   "mouthCurve": null
+  },
+  "2413050-Miami Carpet": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMEcQWWU68-oVA03EoBnivdbJ7qR6mU9jn6qN9VRPHfsOb82MS9_HEGipd9aYgUJNDp-eqipXb9eg0",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:06.459Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#0d2d16",
+    "#000001"
+   ],
+   "brightness": 0.063,
+   "saturation": 0.257,
+   "contrast": 0.222,
+   "colors": 1,
+   "coverage": 1,
+   "visible": 1,
+   "features": {
+    "sky": true,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.1235,
+    "p99": 0.584,
+    "skyStd": 0.121,
+    "skyMean": 0.066,
+    "skyHue": 226,
+    "skySat": 0.264,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Mørk + drivbånd",
+   "recipe": "Mørk + drivbånd",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "neon",
+    "seed": 2413050,
+    "tint": "rgba(255,77,198,0.6)",
+    "tag": "Action",
+    "round": 2
+   },
+   "mouthCurve": null
+  },
+  "2413050-Neo-Noir": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMEcQWWU68-oVNhiB8FnX2LOJriQPPE8j3-84lVF6be5ef9gJXi8XIDicR3bYsfIdbp-eqiIMFln40",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:07.346Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#514f7e",
+    "#000002"
+   ],
+   "brightness": 0.068,
+   "saturation": 0.651,
+   "contrast": 0.175,
+   "colors": 2,
+   "coverage": 1,
+   "visible": 1,
+   "features": {
+    "sky": true,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.1368,
+    "p99": 0.71,
+    "skyStd": 0.153,
+    "skyMean": 0.08,
+    "skyHue": 246,
+    "skySat": 0.666,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Mørk + drivbånd",
+   "recipe": "Mørk + drivbånd",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "neon",
+    "seed": 2413050,
+    "tint": "rgba(255,77,198,0.6)",
+    "tag": "Action",
+    "round": 2
+   },
+   "mouthCurve": null
+  },
+  "2413050-Neon Gas": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMEcQWWU68-oQdv2UhVmnuNY5jtE6eXoGr7qNlVEPzR5Of235Kyq3db381yPdoYJ9Pp-eqiipEpRmk",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:08.083Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#b418ce",
+    "#000001"
+   ],
+   "brightness": 0.153,
+   "saturation": 0.8,
+   "contrast": 0.345,
+   "colors": 5,
+   "coverage": 1,
+   "visible": 1,
+   "features": {
+    "sky": true,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.1399,
+    "p99": 0.549,
+    "skyStd": 0.154,
+    "skyMean": 0.233,
+    "skyHue": 245,
+    "skySat": 0.9,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "neon",
+    "seed": 2413050,
+    "tint": "rgba(255,77,198,0.6)",
+    "tag": "Action",
+    "round": 2
+   },
+   "mouthCurve": null
+  },
+  "2413050-Retro Diner": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMEcQWWU68-oQdj3B9QmHuJY5jtFaeT_Tivr48HR_Td4Oj8iMWy-HMEhccmb94ecIfp-eqi5IaOLAQ",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:08.990Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#a3536b",
+    "#010000"
+   ],
+   "brightness": 0.26,
+   "saturation": 0.325,
+   "contrast": 0.529,
+   "colors": 7,
+   "coverage": 1,
+   "visible": 1,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.2031,
+    "p99": 0.725,
+    "skyStd": 0.191,
+    "skyMean": 0.379,
+    "skyHue": 358,
+    "skySat": 0.327,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "neon",
+    "seed": 2413050,
+    "tint": "rgba(255,77,198,0.6)",
+    "tag": "Action",
+    "round": 2
+   },
+   "mouthCurve": null
+  },
+  "2413050-Retrowave 1986": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMEcQWWU68-oVQxgx4Bz3yPaZrjFaKR9Tj4_NgDRPPZseihgJ7mrHUEjsR3bI5MLNTp-eqifza00Es",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:10.434Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#3ed0d1",
+    "#000001"
+   ],
+   "brightness": 0.41,
+   "saturation": 0.548,
+   "contrast": 0.602,
+   "colors": 6,
+   "coverage": 1,
+   "visible": 1,
+   "features": {
+    "sky": false,
+    "lights": [
+     [
+      0.773,
+      0.648
+     ]
+    ],
+    "face": 0,
+    "stdAll": 0.2172,
+    "p99": 0.722,
+    "skyStd": 0.201,
+    "skyMean": 0.418,
+    "skyHue": 317,
+    "skySat": 0.618,
+    "lightCount": 1
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "neon",
+    "seed": 2413050,
+    "tint": "rgba(255,77,198,0.6)",
+    "tag": "Action",
+    "round": 2
+   },
+   "mouthCurve": null
+  },
+  "2413050-Sovietwave": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMEcQWWU68-oVgz2B8AyHqFOJ3vQvLG_T3-849SR_GJ5bD9j8XnqidVi5B0PIROI4Tp-eqi4hY1cZU",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:11.395Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#b34d08",
+    "#010100"
+   ],
+   "brightness": 0.189,
+   "saturation": 0.533,
+   "contrast": 0.551,
+   "colors": 4,
+   "coverage": 1,
+   "visible": 1,
+   "features": {
+    "sky": false,
+    "lights": [
+     [
+      0.76,
+      0.352
+     ],
+     [
+      0.68,
+      0.398
+     ]
+    ],
+    "face": 0,
+    "stdAll": 0.2228,
+    "p99": 0.812,
+    "skyStd": 0.172,
+    "skyMean": 0.138,
+    "skyHue": 266,
+    "skySat": 0.63,
+    "lightCount": 2
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "neon",
+    "seed": 2413050,
+    "tint": "rgba(255,77,198,0.6)",
+    "tag": "Action",
+    "round": 2
+   },
+   "mouthCurve": null
+  },
+  "2413050-VHS Carpet": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMEcQWWU68-oVlkih4Dkn3ZPJ2_EvfA_Wn8-dhdQ_eJ4rX82JO0-3gGjcQnZt4cINHp-eqivEpxq6o",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:12.297Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#4c1568",
+    "#010000"
+   ],
+   "brightness": 0.096,
+   "saturation": 0.305,
+   "contrast": 0.353,
+   "colors": 2,
+   "coverage": 1,
+   "visible": 1,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.1618,
+    "p99": 0.678,
+    "skyStd": 0.169,
+    "skyMean": 0.104,
+    "skyHue": 286,
+    "skySat": 0.304,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "neon",
+    "seed": 2413050,
+    "tint": "rgba(255,77,198,0.6)",
+    "tag": "Action",
+    "round": 2
+   },
+   "mouthCurve": null
+  },
+  "425650-Frog King": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMCdwGTVqohvwdmjRdRyX7YOM65FqfE9zz_-IpcFaHZteingJ_n_3NX2sF1aoQVccut4_0pENL-kw",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:13.664Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#589441",
+    "#010100"
+   ],
+   "brightness": 0.024,
+   "saturation": 0.157,
+   "contrast": 0.088,
+   "colors": 2,
+   "coverage": 1,
+   "visible": 1,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.0675,
+    "p99": 0.325,
+    "skyStd": 0.091,
+    "skyMean": 0.034,
+    "skyHue": 59,
+    "skySat": 0.221,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "pixel",
+    "seed": 425650,
+    "tint": "rgba(237,168,95,0.9)",
+    "tag": "2D",
+    "round": 2
+   },
+   "mouthCurve": null
+  },
+  "425650-The Necroking": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMCdwGTVqohtgQzj0sDniyOPs24EqnGoDOv_9xdF_yNseGj35_h_icG3sF1Zo1JcMut4_0bPKpIBA",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:15.000Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#90325f",
+    "#010000"
+   ],
+   "brightness": 0.024,
+   "saturation": 0.181,
+   "contrast": 0.076,
+   "colors": 2,
+   "coverage": 1,
+   "visible": 1,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.0678,
+    "p99": 0.369,
+    "skyStd": 0.055,
+    "skyMean": 0.022,
+    "skyHue": 321,
+    "skySat": 0.201,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "pixel",
+    "seed": 425650,
+    "tint": "rgba(237,168,95,0.9)",
+    "tag": "2D",
+    "round": 2
+   },
+   "mouthCurve": null
+  },
+  "425650-The Necromancer (Profile Background)": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMCdwGTVqohuwU0iB1QmSmPOMm-Q_CS8Tj-_tRQR6TYt7D93JTgqiJUjsRwaooYIsut4_3k_l4Bbg",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:16.249Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#085812",
+    "#000001"
+   ],
+   "brightness": 0.016,
+   "saturation": 0.157,
+   "contrast": 0.033,
+   "colors": 1,
+   "coverage": 1,
+   "visible": 1,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.0544,
+    "p99": 0.306,
+    "skyStd": 0.035,
+    "skyMean": 0.008,
+    "skyHue": 168,
+    "skySat": 0.204,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "pixel",
+    "seed": 425650,
+    "tint": "rgba(237,168,95,0.9)",
+    "tag": "2D",
+    "round": 2
+   },
+   "mouthCurve": null
+  },
+  "425650-:hfbutternutbro:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMCdwGTVqohuVNv301RyXrdbczpR6iX823x_d4AHvPZsOb92pHl_XRUjMcgbNlIc8u3_f2CjMqmZw",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:16.521Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#edb16f",
+    "#010200"
+   ],
+   "brightness": 0.688,
+   "saturation": 0.449,
+   "contrast": 0.765,
+   "colors": 3,
+   "coverage": 0.422,
+   "visible": 0.4472,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0.4
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": {
+    "eyes": {
+     "x": 0.3816,
+     "y": 0.661,
+     "w": 0.0658,
+     "h": 0.0643
+    },
+    "mouth": {
+     "x": 0.271,
+     "y": 0.83,
+     "w": 0.5321,
+     "h": 0.1166
+    },
+    "ears": null
+   },
+   "x4": true,
+   "cls": "krystall",
+   "clsTop": [
+    [
+     "krystall",
+     0.32
+    ],
+    [
+     "dyr",
+     0.22
+    ],
+    [
+     "ansikt",
+     0.157
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Krystall: fanger lys",
+   "recipe": "Krystall: fanger lys",
+   "recipeVersion": 8,
+   "mouthCurve": 0.437,
+   "eyeBoxes": [
+    {
+     "x": 0.3816,
+     "y": 0.661,
+     "w": 0.0658,
+     "h": 0.0643
+    }
+   ],
+   "rig": false,
+   "rigReason": "ingen tydelig ansikt i en krystall (OWL 0.09)"
+  },
+  "425650-:hfpumpkin:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMCdwGTVqoh6AVlj0gMmnmLbZm_RafD8D2srdxSRabes-Dwgcaw_yVVj8wmaokdJsu3_f0vRR7ZXg",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:16.527Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#ff8b0c",
+    "#000200"
+   ],
+   "brightness": 0.355,
+   "saturation": 0.661,
+   "contrast": 0.58,
+   "colors": 3,
+   "coverage": 0.354,
+   "visible": 0.3796,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": true,
+   "cls": "dyr",
+   "clsTop": [
+    [
+     "dyr",
+     0.336
+    ],
+    [
+     "krystall",
+     0.186
+    ],
+    [
+     "gjenstand",
+     0.106
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Dyr: nikker",
+   "recipe": "Dyr: nikker",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "rig": false,
+   "rigReason": "ingen øyne"
+  },
+  "425650-:hfskeleton:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMCdwGTVqoh6FZijRsGnSiKOc2-FqeR9j_w8t1dQKDYt-j0jcXnqycBiZMmb4keLMu3_f17am1ZGw",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:16.537Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#3a8857",
+    "#010200"
+   ],
+   "brightness": 0.464,
+   "saturation": 0.435,
+   "contrast": 0.778,
+   "colors": 3,
+   "coverage": 0.364,
+   "visible": 0.3871,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": true,
+   "cls": "dyr",
+   "clsTop": [
+    [
+     "dyr",
+     0.542
+    ],
+    [
+     "ansikt",
+     0.179
+    ],
+    [
+     "krystall",
+     0.092
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Dyr: nikker",
+   "recipe": "Dyr: nikker",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "rig": false,
+   "rigReason": "ingen øyne"
+  },
+  "425650-:hfwitch:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMCdwGTVqohv1RlgxhXznzeY5-4TqSW9D_9rY5RQP2M4LTy25Sw-HVQhZN3ZohLd8u3_f0PXcs5NA",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:16.548Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#67ff1f",
+    "#010103"
+   ],
+   "brightness": 0.342,
+   "saturation": 0.783,
+   "contrast": 0.353,
+   "colors": 7,
+   "coverage": 0.537,
+   "visible": 0.5697,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": true,
+   "cls": "krystall",
+   "clsTop": [
+    [
+     "krystall",
+     0.329
+    ],
+    [
+     "stjerne",
+     0.134
+    ],
+    [
+     "dyr",
+     0.108
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Krystall: fanger lys",
+   "recipe": "Krystall: fanger lys",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "rig": false,
+   "rigReason": "ingen øyne"
+  },
+  "440660-Asteroids": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMCcQSTVaoh71c22RoHnivdacviT6jD9zzwqI1cHqbR4uHxjZ6y_XME3cQgaNlLJsut4_1NODpb0g",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:17.615Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#440b27",
+    "#000100"
+   ],
+   "brightness": 0.061,
+   "saturation": 0.42,
+   "contrast": 0.155,
+   "colors": 3,
+   "coverage": 0.896,
+   "visible": 0.9063,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.0685,
+    "p99": 0.314,
+    "skyStd": 0.081,
+    "skyMean": 0.06,
+    "skyHue": 90,
+    "skySat": 0.317,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "stars",
+    "seed": 440660,
+    "tint": "rgba(255,255,255,.95)",
+    "tag": "Space",
+    "round": 2
+   },
+   "mouthCurve": null
+  },
+  "440660-Distant Galaxy": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMCcQSTVaohuwVhixwGyizaPJm-RKOT9zn6_o4DEKPYsOnygJHi8XgE2ZN0b95MdMut4_2n2XMOlw",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:18.565Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#3c001e",
+    "#010001"
+   ],
+   "brightness": 0.013,
+   "saturation": 0.315,
+   "contrast": 0.055,
+   "colors": 2,
+   "coverage": 0.896,
+   "visible": 0.9063,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.0288,
+    "p99": 0.106,
+    "skyStd": 0.022,
+    "skyMean": 0.009,
+    "skyHue": 319,
+    "skySat": 0.258,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "stars",
+    "seed": 440660,
+    "tint": "rgba(255,255,255,.95)",
+    "tag": "Space",
+    "round": 2
+   },
+   "mouthCurve": null
+  },
+  "440660-Epsilon 4": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMCcQSTVaoh6lI130oAm3Leasy9FffAoDys-Y1RRfSLueahipaw-CBTicd8b4seJ8ut4_1z3Llq4w",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:19.777Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#391547",
+    "#010000"
+   ],
+   "brightness": 0.044,
+   "saturation": 0.175,
+   "contrast": 0.163,
+   "colors": 2,
+   "coverage": 0.896,
+   "visible": 0.9063,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.0818,
+    "p99": 0.361,
+    "skyStd": 0.059,
+    "skyMean": 0.024,
+    "skyHue": 303,
+    "skySat": 0.127,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "stars",
+    "seed": 440660,
+    "tint": "rgba(255,255,255,.95)",
+    "tag": "Space",
+    "round": 2
+   },
+   "mouthCurve": null
+  },
+  "440660-Navigation Hazards": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMCcQSTVaohtlVijhgNmHqJPJjpFKPA9Dyq-N0AFPbYs-PxjJC08XFS38Zxa90UIsut4_2TY7uJFQ",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:21.086Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#811b0b",
+    "#000100"
+   ],
+   "brightness": 0.052,
+   "saturation": 0.507,
+   "contrast": 0.139,
+   "colors": 4,
+   "coverage": 0.896,
+   "visible": 0.9063,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.0635,
+    "p99": 0.267,
+    "skyStd": 0.075,
+    "skyMean": 0.068,
+    "skyHue": 9,
+    "skySat": 0.533,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "stars",
+    "seed": 440660,
+    "tint": "rgba(255,255,255,.95)",
+    "tag": "Space",
+    "round": 2
+   },
+   "mouthCurve": null
+  },
+  "440660-:freyjafighter:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMCcQSTVaohtlFviE9RmHnfacy5T6KXpj_5_d0AFfLdtOig3cKwrnBVj5AmbI1LJ8u3_f1agTrDiA",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:21.350Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#900408",
+    "#100201"
+   ],
+   "brightness": 0.217,
+   "saturation": 0.288,
+   "contrast": 0.318,
+   "colors": 6,
+   "coverage": 0.522,
+   "visible": 0.5569,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": true,
+   "cls": "gjenstand",
+   "clsTop": [
+    [
+     "gjenstand",
+     0.654
+    ],
+    [
+     "våpen",
+     0.13
+    ],
+    [
+     "krystall",
+     0.052
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Gjenstand: hviler og ristes",
+   "recipe": "Gjenstand: hviler og ristes",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "rig": false,
+   "rigReason": "ingen øyne"
+  },
+  "440660-:odinfighter:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMCcQSTVaohvgRg2EsHyHyKacvpR6PBoG6o899SEfTbt-KjjZWx-yAAisUhPIkbLMu3_f1uuh4jbQ",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:21.356Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#9a0a0f",
+    "#09090e"
+   ],
+   "brightness": 0.221,
+   "saturation": 0.472,
+   "contrast": 0.308,
+   "colors": 10,
+   "coverage": 0.273,
+   "visible": 0.3013,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": true,
+   "cls": "vinger",
+   "clsTop": [
+    [
+     "vinger",
+     0.406
+    ],
+    [
+     "våpen",
+     0.34
+    ],
+    [
+     "gjenstand",
+     0.114
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Vinger: slår",
+   "recipe": "Vinger: slår",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "rig": false,
+   "rigReason": "ingen øyne",
+   "parts": [
+    {
+     "kind": "wing",
+     "file": "/life/440660-odinfighter/part-wing-0.webp",
+     "pivot": [
+      0.4977,
+      0.5285
+     ],
+     "side": "L",
+     "cut": "carved"
+    },
+    {
+     "kind": "wing",
+     "file": "/life/440660-odinfighter/part-wing-1.webp",
+     "pivot": [
+      0.4977,
+      0.5285
+     ],
+     "side": "R",
+     "cut": "carved"
+    }
+   ],
+   "pivot": null,
+   "pivotAnchor": null,
+   "pbase": "/life/440660-odinfighter/pbase.webp"
+  },
+  "440660-:skadifighter:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMCcQSTVaohuAUzjhgEySuLb8XsEvDB9Gn4rohTQ6ON5eOniZOw8XZUjpcmZohJLMu3_f2SL2w9Dw",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:21.364Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#81121a",
+    "#070000"
+   ],
+   "brightness": 0.204,
+   "saturation": 0.36,
+   "contrast": 0.237,
+   "colors": 6,
+   "coverage": 0.457,
+   "visible": 0.4898,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": true,
+   "cls": "vinger",
+   "clsTop": [
+    [
+     "vinger",
+     0.572
+    ],
+    [
+     "sommerfugl",
+     0.155
+    ],
+    [
+     "dyr",
+     0.13
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Vinger: slår",
+   "recipe": "Vinger: slår",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "rig": false,
+   "rigReason": "ingen øyne",
+   "parts": [
+    {
+     "kind": "wing",
+     "file": "/life/440660-skadifighter/part-wing-0.webp",
+     "pivot": [
+      0.4977,
+      0.5078
+     ],
+     "side": "L",
+     "cut": "carved"
+    },
+    {
+     "kind": "wing",
+     "file": "/life/440660-skadifighter/part-wing-1.webp",
+     "pivot": [
+      0.4977,
+      0.5078
+     ],
+     "side": "R",
+     "cut": "carved"
+    }
+   ],
+   "pivot": null,
+   "pivotAnchor": null,
+   "pbase": "/life/440660-skadifighter/pbase.webp"
+  },
+  "440660-:surtfighter:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMCcQSTVaohu1Y23hsDyXKMO83sT6iW8Tv-qNsAEKbb5eLw2pDnrSADicVzaN8aJ8u3_f0mGxxXxQ",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:21.371Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#6f2803",
+    "#0a0509"
+   ],
+   "brightness": 0.188,
+   "saturation": 0.406,
+   "contrast": 0.202,
+   "colors": 7,
+   "coverage": 0.324,
+   "visible": 0.356,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": true,
+   "cls": "våpen",
+   "clsTop": [
+    [
+     "våpen",
+     0.442
+    ],
+    [
+     "vinger",
+     0.229
+    ],
+    [
+     "gjenstand",
+     0.188
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Våpen: svinges",
+   "recipe": "Våpen: svinges",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "rig": false,
+   "rigReason": "ingen øyne",
+   "parts": [],
+   "pivot": [
+    0.4977,
+    0.5539
+   ],
+   "pivotAnchor": "reserve",
+   "pbase": null
+  },
+  "440660-:tyrfighter:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMCcQSTVaohvFNl30hRk3LeYpjjQ6Cb9G2trYpQE6PftOf82MTl_HUAjZchOt4adMu3_f2OMl8-7g",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:21.378Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#0b1642",
+    "#000002"
+   ],
+   "brightness": 0.232,
+   "saturation": 0.331,
+   "contrast": 0.325,
+   "colors": 6,
+   "coverage": 0.488,
+   "visible": 0.5265,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": true,
+   "cls": "våpen",
+   "clsTop": [
+    [
+     "våpen",
+     0.3
+    ],
+    [
+     "gjenstand",
+     0.298
+    ],
+    [
+     "vinger",
+     0.265
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Våpen: svinges",
+   "recipe": "Våpen: svinges",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "rig": false,
+   "rigReason": "ingen øyne",
+   "parts": [],
+   "pivot": [
+    0.4977,
+    0.5507
+   ],
+   "pivotAnchor": "reserve",
+   "pbase": null
+  },
+  "500590-Missing Pieces": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMDdQSQWqohulhvjxxVyCuKPJjiEfCS9jyr8o0BHqCL5-Pxi5Dg_iUH2cEgaY4cd8ut4_1817eVYw",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:22.293Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#4b1711",
+    "#020201"
+   ],
+   "brightness": 0.134,
+   "saturation": 0.35,
+   "contrast": 0.22,
+   "colors": 4,
+   "coverage": 0.896,
+   "visible": 0.9063,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0.043,
+    "stdAll": 0.0869,
+    "p99": 0.325,
+    "skyStd": 0.079,
+    "skyMean": 0.082,
+    "skyHue": 42,
+    "skySat": 0.231,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": {
+    "eyes": {
+     "x": 0.535,
+     "y": 0.295,
+     "w": 0.17,
+     "h": 0.029
+    },
+    "mouth": {
+     "x": 0.57,
+     "y": 0.376,
+     "w": 0.096,
+     "h": 0.033
+    },
+    "ears": null
+   },
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "bubble",
+    "seed": 500590,
+    "tint": "rgba(200,232,255,.6)",
+    "tag": "Casual",
+    "round": 2
+   },
+   "mouthCurve": -1.109
+  },
+  "500590-Puppie Fun": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMDdQSQWqoh7FhijhdXyHOJPJroTqWX8G-s-o4DQ_PYsunz28LiqnJQ3pBybNgaIsut4_3cd79BNw",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:23.592Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#27341c",
+    "#010201"
+   ],
+   "brightness": 0.13,
+   "saturation": 0.291,
+   "contrast": 0.245,
+   "colors": 7,
+   "coverage": 0.896,
+   "visible": 0.9063,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0.037,
+    "stdAll": 0.0872,
+    "p99": 0.306,
+    "skyStd": 0.086,
+    "skyMean": 0.119,
+    "skyHue": 97,
+    "skySat": 0.24,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": {
+    "eyes": {
+     "x": 0.41,
+     "y": 0.489,
+     "w": 0.157,
+     "h": 0.021
+    },
+    "mouth": {
+     "x": 0.456,
+     "y": 0.582,
+     "w": 0.059,
+     "h": 0.023
+    },
+    "ears": null
+   },
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "bubble",
+    "seed": 500590,
+    "tint": "rgba(200,232,255,.6)",
+    "tag": "Casual",
+    "round": 2
+   },
+   "mouthCurve": 1.076
+  },
+  "500590-Romance On Paws": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMDdQSQWqohuAczi0pWm3ONY57oRKiWoTOq84pdFaPas-fw2sSwqiJb2JN2bIsfJsut4_39mvk4Hw",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:25.004Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#42191f",
+    "#020201"
+   ],
+   "brightness": 0.121,
+   "saturation": 0.265,
+   "contrast": 0.229,
+   "colors": 6,
+   "coverage": 0.896,
+   "visible": 0.9063,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.0845,
+    "p99": 0.302,
+    "skyStd": 0.093,
+    "skyMean": 0.124,
+    "skyHue": 32,
+    "skySat": 0.232,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "bubble",
+    "seed": 500590,
+    "tint": "rgba(200,232,255,.6)",
+    "tag": "Casual",
+    "round": 2
+   },
+   "mouthCurve": null
+  },
+  "500590-Spotty": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMDdQSQWqoh7Vc0ix4CzXPaa564TvPEpjL589UAQKaO4-T2j8bh8CNajpB0Po4VIMut4_0oRAXZKQ",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:26.380Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#584d11",
+    "#010100"
+   ],
+   "brightness": 0.137,
+   "saturation": 0.543,
+   "contrast": 0.21,
+   "colors": 7,
+   "coverage": 0.896,
+   "visible": 0.9063,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.0822,
+    "p99": 0.318,
+    "skyStd": 0.074,
+    "skyMean": 0.104,
+    "skyHue": 38,
+    "skySat": 0.514,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "bubble",
+    "seed": 500590,
+    "tint": "rgba(200,232,255,.6)",
+    "tag": "Casual",
+    "round": 2
+   },
+   "mouthCurve": null
+  },
+  "500590-:puppycuriouspup:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMDdQSQWqohvQRl3kwAzSyMPsi5TqTDoz-tqY9cE_aMsej3gJ7g_CNT35chOd9OJ8u3_f30hgAHfQ",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:26.643Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#f38e22",
+    "#1e1e13"
+   ],
+   "brightness": 0.602,
+   "saturation": 0.657,
+   "contrast": 0.333,
+   "colors": 7,
+   "coverage": 0.61,
+   "visible": 0.6494,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0.4
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": {
+    "eyes": {
+     "x": 0.272,
+     "y": 0.51,
+     "w": 0.642,
+     "h": 0.266
+    },
+    "mouth": {
+     "x": 0.6425,
+     "y": 0.81,
+     "w": 0.1247,
+     "h": 0.0759
+    },
+    "ears": null
+   },
+   "x4": true,
+   "cls": "dyr",
+   "clsTop": [
+    [
+     "dyr",
+     0.748
+    ],
+    [
+     "stjerne",
+     0.086
+    ],
+    [
+     "ansikt",
+     0.072
+    ]
+   ],
+   "face": true,
+   "recipeAuto": "Dyr: blunker",
+   "recipe": "Dyr: blunker",
+   "recipeVersion": 8,
+   "mouthCurve": 0.888,
+   "eyeBoxes": [
+    {
+     "x": 0.2715,
+     "y": 0.5223,
+     "w": 0.2631,
+     "h": 0.2545
+    },
+    {
+     "x": 0.7068,
+     "y": 0.5104,
+     "w": 0.2064,
+     "h": 0.2451
+    }
+   ],
+   "rig": {
+    "files": {
+     "base": "/life/500590-puppycuriouspup/base.webp",
+     "eyes": "/life/500590-puppycuriouspup/eyes.webp",
+     "mouth-0": "/life/500590-puppycuriouspup/mouth-0.webp",
+     "mouth-1": "/life/500590-puppycuriouspup/mouth-1.webp",
+     "mouth-2": "/life/500590-puppycuriouspup/mouth-2.webp"
+    },
+    "skin": "#f9ac35"
+   }
+  },
+  "500590-:puppypawfect:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMDdQSQWqoh6lM12BtQmX7Yb57sR_TE9T6srY9SQvXR57Lx3ZC8riJT3sUjbdgddsu3_f30gkduTg",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:26.652Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#cc9234",
+    "#693400"
+   ],
+   "brightness": 0.631,
+   "saturation": 0.634,
+   "contrast": 0.51,
+   "colors": 6,
+   "coverage": 0.378,
+   "visible": 0.4338,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0.088
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": {
+    "eyes": null,
+    "mouth": null,
+    "ears": null
+   },
+   "x4": true,
+   "cls": "dyr",
+   "clsTop": [
+    [
+     "dyr",
+     0.902
+    ],
+    [
+     "stjerne",
+     0.031
+    ],
+    [
+     "tekst",
+     0.028
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Dyr: nikker",
+   "recipe": "Dyr: nikker",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "rig": false,
+   "rigReason": "ingen øyne"
+  },
+  "500590-:puppypiece:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMDdQSQWqoh6FIyjBlWnSiJPs_uFqXDo2n4_9hdFKSOuLCk2MPi8SID2JNwbY1OI8u3_f3KbioWfA",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:26.663Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#ce8d33",
+    "#653400"
+   ],
+   "brightness": 0.669,
+   "saturation": 0.59,
+   "contrast": 0.429,
+   "colors": 3,
+   "coverage": 0.549,
+   "visible": 0.5957,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": true,
+   "cls": "gjenstand",
+   "review": true,
+   "clsTop": [
+    [
+     "stjerne",
+     0.229
+    ],
+    [
+     "våpen",
+     0.172
+    ],
+    [
+     "gjenstand",
+     0.171
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Gjenstand: hviler og ristes",
+   "recipe": "Gjenstand: hviler og ristes",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "rig": false,
+   "rigReason": "ingen øyne"
+  },
+  "500590-:puppyprettypup:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMDdQSQWqohvFgzihoEynPebci4QPeSpm34_tQBQKDb47P0iZLi_nQGiMFzOdoVIMu3_f1l49WEDA",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:26.673Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#f89625",
+    "#272316"
+   ],
+   "brightness": 0.621,
+   "saturation": 0.637,
+   "contrast": 0.339,
+   "colors": 6,
+   "coverage": 0.391,
+   "visible": 0.424,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0.4
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": {
+    "eyes": {
+     "x": 0.333,
+     "y": 0.484,
+     "w": 0.392,
+     "h": 0.082
+    },
+    "mouth": {
+     "x": 0.4968,
+     "y": 0.8104,
+     "w": 0.1432,
+     "h": 0.0712
+    },
+    "ears": null
+   },
+   "x4": true,
+   "cls": "dyr",
+   "clsTop": [
+    [
+     "dyr",
+     0.62
+    ],
+    [
+     "stjerne",
+     0.116
+    ],
+    [
+     "ansikt",
+     0.084
+    ]
+   ],
+   "face": true,
+   "recipeAuto": "Dyr: blunker",
+   "recipe": "Dyr: blunker",
+   "recipeVersion": 8,
+   "mouthCurve": 0.734,
+   "eyeBoxes": [
+    {
+     "x": 0.3325,
+     "y": 0.526,
+     "w": 0.0936,
+     "h": 0.0401
+    },
+    {
+     "x": 0.6398,
+     "y": 0.4841,
+     "w": 0.0847,
+     "h": 0.0571
+    }
+   ],
+   "rig": {
+    "files": {
+     "base": "/life/500590-puppyprettypup/base.webp",
+     "eyes": "/life/500590-puppyprettypup/eyes.webp",
+     "mouth-0": "/life/500590-puppyprettypup/mouth-0.webp",
+     "mouth-1": "/life/500590-puppyprettypup/mouth-1.webp",
+     "mouth-2": "/life/500590-puppyprettypup/mouth-2.webp"
+    },
+    "skin": "#faab33"
+   }
+  },
+  "500590-:puppywalk:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMDdQSQWqohugdl3xYCnXLabp26TqnEpjn9rdtXQv3e4OOmisLlqSBQi5cga4xPI8u3_f0wgXpaMg",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:26.681Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#f7a924",
+    "#202010"
+   ],
+   "brightness": 0.604,
+   "saturation": 0.694,
+   "contrast": 0.388,
+   "colors": 5,
+   "coverage": 0.607,
+   "visible": 0.6457,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0.4
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": {
+    "eyes": {
+     "x": 0.3056,
+     "y": 0.5398,
+     "w": 0.2132,
+     "h": 0.2505
+    },
+    "mouth": {
+     "x": 0.306,
+     "y": 0.7444,
+     "w": 0.1289,
+     "h": 0.1088
+    },
+    "ears": null
+   },
+   "x4": true,
+   "cls": "dyr",
+   "clsTop": [
+    [
+     "dyr",
+     0.824
+    ],
+    [
+     "stjerne",
+     0.042
+    ],
+    [
+     "ansikt",
+     0.03
+    ]
+   ],
+   "face": true,
+   "recipeAuto": "Dyr: ørene vipper",
+   "recipe": "Dyr: ørene vipper",
+   "recipeVersion": 8,
+   "mouthCurve": 0.517,
+   "eyeBoxes": [
+    {
+     "x": 0.3056,
+     "y": 0.5398,
+     "w": 0.2132,
+     "h": 0.2505
+    }
+   ],
+   "rig": {
+    "files": {
+     "base": "/life/500590-puppywalk/base.webp",
+     "eyes": "/life/500590-puppywalk/eyes.webp",
+     "mouth-0": "/life/500590-puppywalk/mouth-0.webp",
+     "mouth-1": "/life/500590-puppywalk/mouth-1.webp",
+     "mouth-2": "/life/500590-puppywalk/mouth-2.webp"
+    },
+    "skin": "#f8ad31"
+   },
+   "parts": [
+    {
+     "kind": "ear",
+     "file": "/life/500590-puppywalk/part-ear-0.webp",
+     "pivot": [
+      0.7224,
+      0.2976
+     ],
+     "cut": "carved"
+    }
+   ],
+   "pivot": null,
+   "pivotAnchor": null,
+   "pbase": "/life/500590-puppywalk/pbase.webp"
+  },
+  "585820-The Library": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMDfQGdUaoht1Mx2BxSznPeOcy_Eaeap26r-9xXFfaO4rKgjsG9rXEE2pR0ZoROc8ut4_09DJ6mow",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:27.887Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    null,
+    null
+   ],
+   "brightness": 0.154,
+   "saturation": 0,
+   "contrast": 0.271,
+   "colors": 4,
+   "coverage": 1,
+   "visible": 1,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.1088,
+    "p99": 0.49,
+    "skyStd": 0.126,
+    "skyMean": 0.144,
+    "skyHue": 111,
+    "skySat": 0.001,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "bg": {
+    "sig": "rays",
+    "seed": 585820,
+    "tint": "rgba(255,236,200,.22)",
+    "tag": "PvP",
+    "round": 2
+   }
+  },
+  "585820-The Realm": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMDfQGdUaohuAJljxoFmX7faM3oQKWW9m79ro0GF_PauOf3icGy_SMHhc19ZoVPJMut4_3vx4ZC6w",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:28.804Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    null,
+    null
+   ],
+   "brightness": 0.221,
+   "saturation": 0,
+   "contrast": 0.459,
+   "colors": 5,
+   "coverage": 1,
+   "visible": 1,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.1673,
+    "p99": 0.6,
+    "skyStd": 0.168,
+    "skyMean": 0.24,
+    "skyHue": 0,
+    "skySat": 0,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "bg": {
+    "sig": "rays",
+    "seed": 585820,
+    "tint": "rgba(255,236,200,.22)",
+    "tag": "PvP",
+    "round": 2
+   }
+  },
+  "585820-:arthog:": {
+   "icon": null,
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:29.076Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#e37e05",
+    "#974f04"
+   ],
+   "brightness": 0.594,
+   "saturation": 0.323,
+   "contrast": 0.422,
+   "colors": 8,
+   "coverage": 0.606,
+   "visible": 0.636,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": true,
+   "cls": "våpen",
+   "clsTop": [
+    [
+     "våpen",
+     0.279
+    ],
+    [
+     "ansikt",
+     0.127
+    ],
+    [
+     "krystall",
+     0.123
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Våpen: svinges",
+   "recipe": "Våpen: svinges",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "rig": false,
+   "rigReason": "ingen øyne",
+   "parts": [],
+   "pivot": [
+    0.4836,
+    0.5794
+   ],
+   "pivotAnchor": "reserve",
+   "pbase": null
+  },
+  "585820-:eighteen:": {
+   "icon": null,
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:29.081Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#f14516",
+    "#3b2f14"
+   ],
+   "brightness": 0.418,
+   "saturation": 0.667,
+   "contrast": 0.471,
+   "colors": 8,
+   "coverage": 0.459,
+   "visible": 0.4857,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0.4
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": {
+    "eyes": {
+     "x": 0.506,
+     "y": 0.277,
+     "w": 0.218,
+     "h": 0.055
+    },
+    "mouth": null,
+    "ears": null
+   },
+   "x4": true,
+   "cls": "gjenstand",
+   "review": true,
+   "clsTop": [
+    [
+     "dyr",
+     0.229
+    ],
+    [
+     "krystall",
+     0.207
+    ],
+    [
+     "blomst",
+     0.177
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Gjenstand: hviler og ristes",
+   "recipe": "Gjenstand: hviler og ristes",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "eyeBoxes": [
+    {
+     "x": 0.5064,
+     "y": 0.2774,
+     "w": 0.0432,
+     "h": 0.055
+    },
+    {
+     "x": 0.6697,
+     "y": 0.283,
+     "w": 0.055,
+     "h": 0.0396
+    }
+   ],
+   "rig": false,
+   "rigReason": "ingen tydelig ansikt i en gjenstand (OWL 0.07)"
+  },
+  "585820-:gleamf:": {
+   "icon": null,
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:29.091Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#1ae9ca",
+    "#02224b"
+   ],
+   "brightness": 0.312,
+   "saturation": 0.925,
+   "contrast": 0.333,
+   "colors": 5,
+   "coverage": 0.712,
+   "visible": 0.7465,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": true,
+   "cls": "dyr",
+   "clsTop": [
+    [
+     "dyr",
+     0.587
+    ],
+    [
+     "ansikt",
+     0.089
+    ],
+    [
+     "gjenstand",
+     0.083
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Dyr: nikker",
+   "recipe": "Dyr: nikker",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "rig": false,
+   "rigReason": "ingen øyne"
+  },
+  "585820-:proudborne:": {
+   "icon": null,
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:29.098Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#cba356",
+    "#090b02"
+   ],
+   "brightness": 0.318,
+   "saturation": 0.355,
+   "contrast": 0.473,
+   "colors": 11,
+   "coverage": 0.397,
+   "visible": 0.4295,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": true,
+   "cls": "våpen",
+   "clsTop": [
+    [
+     "våpen",
+     0.321
+    ],
+    [
+     "gjenstand",
+     0.183
+    ],
+    [
+     "krystall",
+     0.166
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Våpen: svinges",
+   "recipe": "Våpen: svinges",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "rig": false,
+   "rigReason": "ingen øyne",
+   "parts": [],
+   "pivot": [
+    0.478,
+    0.5567
+   ],
+   "pivotAnchor": "reserve",
+   "pbase": null
+  },
+  "585820-:regulus:": {
+   "icon": null,
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:29.104Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#e99f02",
+    "#100d0e"
+   ],
+   "brightness": 0.23,
+   "saturation": 0.659,
+   "contrast": 0.561,
+   "colors": 4,
+   "coverage": 0.557,
+   "visible": 0.5887,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0.4
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": {
+    "eyes": {
+     "x": 0.5597,
+     "y": 0.229,
+     "w": 0.0576,
+     "h": 0.0406
+    },
+    "mouth": {
+     "x": 0.3902,
+     "y": 0.4466,
+     "w": 0.1822,
+     "h": 0.1064
+    },
+    "ears": null
+   },
+   "x4": true,
+   "cls": "krystall",
+   "clsTop": [
+    [
+     "krystall",
+     0.366
+    ],
+    [
+     "gjenstand",
+     0.185
+    ],
+    [
+     "ansikt",
+     0.131
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Krystall: fanger lys",
+   "recipe": "Krystall: fanger lys",
+   "recipeVersion": 8,
+   "mouthCurve": 0.999,
+   "eyeBoxes": [
+    {
+     "x": 0.5597,
+     "y": 0.229,
+     "w": 0.0576,
+     "h": 0.0406
+    }
+   ],
+   "rig": false,
+   "rigReason": "ingen tydelig ansikt i en krystall (OWL 0.10)"
+  },
+  "585820-:silthar:": {
+   "icon": null,
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:29.111Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#cf5b59",
+    "#050503"
+   ],
+   "brightness": 0.233,
+   "saturation": 0.698,
+   "contrast": 0.602,
+   "colors": 7,
+   "coverage": 0.551,
+   "visible": 0.5818,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0.4
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": {
+    "eyes": {
+     "x": 0.356,
+     "y": 0.329,
+     "w": 0.257,
+     "h": 0.068
+    },
+    "mouth": {
+     "x": 0.3789,
+     "y": 0.5585,
+     "w": 0.179,
+     "h": 0.0517
+    },
+    "ears": null
+   },
+   "x4": true,
+   "cls": "ansikt",
+   "clsTop": [
+    [
+     "ansikt",
+     0.402
+    ],
+    [
+     "krystall",
+     0.181
+    ],
+    [
+     "blomst",
+     0.174
+    ]
+   ],
+   "face": true,
+   "recipeAuto": "Ansikt: blunker og snakker",
+   "recipe": "Ansikt: blunker og snakker",
+   "recipeVersion": 8,
+   "mouthCurve": 0.066,
+   "eyeBoxes": [
+    {
+     "x": 0.3559,
+     "y": 0.3289,
+     "w": 0.0908,
+     "h": 0.0635
+    },
+    {
+     "x": 0.5151,
+     "y": 0.3298,
+     "w": 0.0979,
+     "h": 0.0668
+    }
+   ],
+   "rig": {
+    "files": {
+     "base": "/life/585820-silthar/base.webp",
+     "eyes": "/life/585820-silthar/eyes.webp",
+     "mouth-0": "/life/585820-silthar/mouth-0.webp",
+     "mouth-1": "/life/585820-silthar/mouth-1.webp",
+     "mouth-2": "/life/585820-silthar/mouth-2.webp"
+    },
+    "skin": "#da7270"
+   }
+  },
+  "585820-:threb:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMDfQGdUaohvFk13xsHm3qNapq4TvSbpz2o-4hURfDb4uik3MKxqyVTjcR3OY8bdsu3_f2rtwdmqg",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:29.118Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#4ee626",
+    "#280c09"
+   ],
+   "brightness": 0.272,
+   "saturation": 0.826,
+   "contrast": 0.3,
+   "colors": 9,
+   "coverage": 0.595,
+   "visible": 0.6387,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0.4
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": {
+    "eyes": {
+     "x": 0.724,
+     "y": 0.385,
+     "w": 0.111,
+     "h": 0.054
+    },
+    "mouth": {
+     "x": 0.7184,
+     "y": 0.6081,
+     "w": 0.1292,
+     "h": 0.043
+    },
+    "ears": null
+   },
+   "x4": true,
+   "cls": "krystall",
+   "clsTop": [
+    [
+     "krystall",
+     0.31
+    ],
+    [
+     "gjenstand",
+     0.163
+    ],
+    [
+     "dyr",
+     0.127
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Krystall: fanger lys",
+   "recipe": "Krystall: fanger lys",
+   "recipeVersion": 8,
+   "mouthCurve": 0,
+   "eyeBoxes": [
+    {
+     "x": 0.7244,
+     "y": 0.3972,
+     "w": 0.0614,
+     "h": 0.0376
+    },
+    {
+     "x": 0.7754,
+     "y": 0.3854,
+     "w": 0.0596,
+     "h": 0.0545
+    }
+   ],
+   "rig": false,
+   "rigReason": "ingen tydelig ansikt i en krystall (OWL 0.11)"
+  },
+  "589850-Leashed Soul Immerse": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMDfQ2dVqoh6gQ22EwCyHKPOZ7oFfKW8z2v-4oEFv2OtbCggZKx_nVW38EkOdgeJcut4_2cdDiTZQ",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:29.844Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#494a11",
+    "#010100"
+   ],
+   "brightness": 0.06,
+   "saturation": 0.238,
+   "contrast": 0.227,
+   "colors": 4,
+   "coverage": 0.896,
+   "visible": 0.9063,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.0874,
+    "p99": 0.29,
+    "skyStd": 0.09,
+    "skyMean": 0.058,
+    "skyHue": 156,
+    "skySat": 0.22,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "bubble",
+    "seed": 589850,
+    "tint": "rgba(153,238,255,0.6)",
+    "tag": "Action",
+    "round": 2
+   },
+   "mouthCurve": null
+  },
+  "589850-Leashed Soul Memories": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMDfQ2dVqohvlNu3h8Az36Kb5rpQfWapG2t-9gDEvXe5OmjiMG0rSNQicR8aoQcc8ut4_1kc3OSyQ",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:31.097Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#555b13",
+    "#000001"
+   ],
+   "brightness": 0.078,
+   "saturation": 0.38,
+   "contrast": 0.2,
+   "colors": 5,
+   "coverage": 0.896,
+   "visible": 0.9063,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.0822,
+    "p99": 0.329,
+    "skyStd": 0.068,
+    "skyMean": 0.057,
+    "skyHue": 335,
+    "skySat": 0.366,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "bubble",
+    "seed": 589850,
+    "tint": "rgba(153,238,255,0.6)",
+    "tag": "Action",
+    "round": 2
+   },
+   "mouthCurve": null
+  },
+  "589850-Leashed Soul Original": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMDfQ2dVqoh6wJi3xkHnnKKY5ruQ6PG_DmsqNpQQ6aLsuWni57h-XAH2pYkaNkVcMut4_1cLqLSsg",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:32.787Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#0f5a62",
+    "#000001"
+   ],
+   "brightness": 0.139,
+   "saturation": 0.435,
+   "contrast": 0.316,
+   "colors": 9,
+   "coverage": 0.896,
+   "visible": 0.9063,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.1249,
+    "p99": 0.388,
+    "skyStd": 0.112,
+    "skyMean": 0.103,
+    "skyHue": 173,
+    "skySat": 0.424,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "bubble",
+    "seed": 589850,
+    "tint": "rgba(153,238,255,0.6)",
+    "tag": "Action",
+    "round": 2
+   },
+   "mouthCurve": null
+  },
+  "589850-:FishBeydo:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMDfQ2dVqoh7FZjjBlSyX6NasjoTvSToWn5-9sHEfTatuf238bh-nQBipB9OoRJd8u3_f1EfrYo8A",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:33.047Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#ffa700",
+    "#864a05"
+   ],
+   "brightness": 0.533,
+   "saturation": 0.81,
+   "contrast": 0.396,
+   "colors": 8,
+   "coverage": 0.277,
+   "visible": 0.3083,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0.4
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": {
+    "eyes": {
+     "x": 0.1086,
+     "y": 0.4549,
+     "w": 0.0494,
+     "h": 0.0436
+    },
+    "mouth": {
+     "x": 0.0155,
+     "y": 0.5239,
+     "w": 0.1134,
+     "h": 0.0877
+    },
+    "ears": null
+   },
+   "x4": true,
+   "cls": "dyr",
+   "clsTop": [
+    [
+     "dyr",
+     0.901
+    ],
+    [
+     "krystall",
+     0.043
+    ],
+    [
+     "flagg",
+     0.016
+    ]
+   ],
+   "face": true,
+   "recipeAuto": "Dyr: blunker",
+   "recipe": "Dyr: blunker",
+   "recipeVersion": 8,
+   "mouthCurve": 0.415,
+   "eyeBoxes": [
+    {
+     "x": 0.1086,
+     "y": 0.4549,
+     "w": 0.0494,
+     "h": 0.0436
+    }
+   ],
+   "rig": {
+    "files": {
+     "base": "/life/589850-FishBeydo/base.webp",
+     "eyes": "/life/589850-FishBeydo/eyes.webp",
+     "mouth-0": "/life/589850-FishBeydo/mouth-0.webp",
+     "mouth-1": "/life/589850-FishBeydo/mouth-1.webp",
+     "mouth-2": "/life/589850-FishBeydo/mouth-2.webp"
+    },
+    "skin": "#fc4502"
+   }
+  },
+  "589850-:HappyBeydo:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMDfQ2dVqohu1Vl2R1RyX-JO8ntQfDGoz_-qo1XHvCJ4Lehi5Pn-HNXjc13ZowZcMu3_f1UxwJlVA",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:33.055Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#ff0c00",
+    "#5b374d"
+   ],
+   "brightness": 0.536,
+   "saturation": 0.85,
+   "contrast": 0.261,
+   "colors": 7,
+   "coverage": 0.55,
+   "visible": 0.6403,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": true,
+   "cls": "hjerte",
+   "clsTop": [
+    [
+     "hjerte",
+     0.935
+    ],
+    [
+     "krystall",
+     0.036
+    ],
+    [
+     "blomst",
+     0.006
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Hjerte: slår",
+   "recipe": "Hjerte: slår",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "rig": false,
+   "rigReason": "ingen øyne"
+  },
+  "589850-:LeafBeydo:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMDfQ2dVqohuwc2ihoFmX-PbJ7qQqCQ9jKr_o9QEPTRueXy2pfm_nEEj8V0Zo8UIsu3_f0Q8FmKVQ",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:33.063Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#dbf000",
+    "#757a07"
+   ],
+   "brightness": 0.407,
+   "saturation": 0.923,
+   "contrast": 0.163,
+   "colors": 6,
+   "coverage": 0.54,
+   "visible": 0.5787,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": true,
+   "cls": "blomst",
+   "clsTop": [
+    [
+     "blomst",
+     0.987
+    ],
+    [
+     "gjenstand",
+     0.003
+    ],
+    [
+     "vinger",
+     0.002
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Blomst: svaier",
+   "recipe": "Blomst: svaier",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "rig": false,
+   "rigReason": "ingen øyne",
+   "parts": [],
+   "pivot": [
+    0.5438,
+    0.8247
+   ],
+   "pivotAnchor": "stem",
+   "pbase": null
+  },
+  "589850-:SadBeydo:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMDfQ2dVqohvwdmixlVmS_aaMy5EqnH9Dz4_NpUQPzas7Wgi8Li_3QHipN9Ot4cd8u3_f2BFUPVeQ",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:33.071Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    null,
+    "#2d3333"
+   ],
+   "brightness": 0.444,
+   "saturation": 0.145,
+   "contrast": 0.39,
+   "colors": 7,
+   "coverage": 0.55,
+   "visible": 0.6403,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": true,
+   "cls": "hjerte",
+   "clsTop": [
+    [
+     "hjerte",
+     0.637
+    ],
+    [
+     "krystall",
+     0.328
+    ],
+    [
+     "stjerne",
+     0.008
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Hjerte: slår",
+   "recipe": "Hjerte: slår",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "rig": false,
+   "rigReason": "ingen øyne"
+  },
+  "598480-World of One: Home": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMDfAyRW6oht1Jg3EoMn3mFbMrsRqHD_W76_4pTQvbf5OSm357mrXAA2sJ1b4lOJcut4_0wX8N73A",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:33.797Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#000100",
+    "#000100"
+   ],
+   "brightness": 0.018,
+   "saturation": 0.062,
+   "contrast": 0.078,
+   "colors": 2,
+   "coverage": 0.896,
+   "visible": 0.9063,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.0368,
+    "p99": 0.161,
+    "skyStd": 0.048,
+    "skyMean": 0.034,
+    "skyHue": 221,
+    "skySat": 0.092,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "fog",
+    "seed": 598480,
+    "tint": "rgba(200,210,225,.28)",
+    "tag": "Horror",
+    "round": 1
+   },
+   "mouthCurve": null
+  },
+  "598480-World of One: Lighthouse": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMDfAyRW6ohu1hgg0xVmH2FO8rqQqWW9z79_tkAEfeN5bPz25Sx-HYGicN9OYRJJMut4_2YjFnS1w",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:35.286Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    null,
+    "#020201"
+   ],
+   "brightness": 0.029,
+   "saturation": 0.044,
+   "contrast": 0.106,
+   "colors": 2,
+   "coverage": 0.896,
+   "visible": 0.9063,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.0735,
+    "p99": 0.345,
+    "skyStd": 0.108,
+    "skyMean": 0.055,
+    "skyHue": 61,
+    "skySat": 0.058,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "fog",
+    "seed": 598480,
+    "tint": "rgba(200,210,225,.28)",
+    "tag": "Horror",
+    "round": 1
+   },
+   "mouthCurve": null
+  },
+  "598480-World of One: Lighthouse 2": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMDfAyRW6ohvFE2gkwCnXiEOZ-6EfKV8z6rrthXRaeJ4OX2gJe2rHlS3cJyOYQaJ8ut4_0Hu8wRGA",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:36.214Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#000100",
+    "#000100"
+   ],
+   "brightness": 0.028,
+   "saturation": 0.041,
+   "contrast": 0.086,
+   "colors": 2,
+   "coverage": 0.896,
+   "visible": 0.9063,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0.122,
+    "stdAll": 0.0717,
+    "p99": 0.337,
+    "skyStd": 0.111,
+    "skyMean": 0.061,
+    "skyHue": 61,
+    "skySat": 0.054,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": {
+    "eyes": null,
+    "mouth": null,
+    "ears": null
+   },
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "fog",
+    "seed": 598480,
+    "tint": "rgba(200,210,225,.28)",
+    "tag": "Horror",
+    "round": 1
+   },
+   "mouthCurve": null
+  },
+  "598480-:woo_candles:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMDfAyRW6oh7Vg22E9VmyiLb569E6Ka_Dyt_N4BRPHasLf0gJbn-nQHjsF9aY1PdMu3_f3AEWilIA",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:36.479Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    null,
+    "#c5c294"
+   ],
+   "brightness": 0.835,
+   "saturation": 0.193,
+   "contrast": 0.161,
+   "colors": 4,
+   "coverage": 0.297,
+   "visible": 0.572,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": true,
+   "cls": "stjerne",
+   "clsTop": [
+    [
+     "stjerne",
+     0.606
+    ],
+    [
+     "gjenstand",
+     0.108
+    ],
+    [
+     "vinger",
+     0.08
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Glitter: blinker",
+   "recipe": "Glitter: blinker",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "rig": false,
+   "rigReason": "for få dekkende piksler",
+   "parts": [
+    {
+     "kind": "sparkle",
+     "file": "/life/598480-woo_candles/part-sparkle-0.webp",
+     "pivot": [
+      0.3597,
+      0.539
+     ],
+     "cut": "island"
+    },
+    {
+     "kind": "sparkle",
+     "file": "/life/598480-woo_candles/part-sparkle-1.webp",
+     "pivot": [
+      0.7882,
+      0.5106
+     ],
+     "cut": "island"
+    }
+   ],
+   "pivot": null,
+   "pivotAnchor": null,
+   "pbase": "/life/598480-woo_candles/pbase.webp"
+  },
+  "598480-:woo_crow:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMDfAyRW6ohuFhliU1Qzn-IbJi4T_eRpjP5-IhXQqeOsOegipewqSUGiJF8O9kfJMu3_f3LsFtdmQ",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:36.486Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    null,
+    "#0e0e0c"
+   ],
+   "brightness": 0.155,
+   "saturation": 0.106,
+   "contrast": 0.196,
+   "colors": 4,
+   "coverage": 0.671,
+   "visible": 0.7038,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": true,
+   "cls": "vinger",
+   "clsTop": [
+    [
+     "vinger",
+     0.286
+    ],
+    [
+     "dyr",
+     0.216
+    ],
+    [
+     "tekst",
+     0.208
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Vinger: slår",
+   "recipe": "Vinger: slår",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "rig": false,
+   "rigReason": "ingen øyne",
+   "parts": [
+    {
+     "kind": "wing",
+     "file": "/life/598480-woo_crow/part-wing-0.webp",
+     "pivot": [
+      0.5,
+      0.5069
+     ],
+     "side": "L",
+     "cut": "carved"
+    },
+    {
+     "kind": "wing",
+     "file": "/life/598480-woo_crow/part-wing-1.webp",
+     "pivot": [
+      0.5,
+      0.5069
+     ],
+     "side": "R",
+     "cut": "carved"
+    }
+   ],
+   "pivot": null,
+   "pivotAnchor": null,
+   "pbase": "/life/598480-woo_crow/pbase.webp"
+  },
+  "598480-:woo_lighthouse:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMDfAyRW6oh7VM1gh5WnnuJP8nvFPeQ_TL4qNsBQqfY5enygJ7mqXZT2M1xaYxIdsu3_f2zKRtTTw",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:36.493Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    null,
+    null
+   ],
+   "brightness": 0.359,
+   "saturation": 0.003,
+   "contrast": 0.651,
+   "colors": 7,
+   "coverage": 0.447,
+   "visible": 0.6843,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0.4
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": {
+    "eyes": {
+     "x": 0.018,
+     "y": 0.413,
+     "w": 0.591,
+     "h": 0.202
+    },
+    "mouth": null,
+    "ears": null
+   },
+   "x4": true,
+   "cls": "ansikt",
+   "clsTop": [
+    [
+     "gjenstand",
+     0.197
+    ],
+    [
+     "våpen",
+     0.181
+    ],
+    [
+     "krystall",
+     0.151
+    ]
+   ],
+   "face": true,
+   "recipeAuto": "Ansikt: blunker og snakker",
+   "recipe": "Ansikt: blunker og snakker",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "eyeBoxes": [
+    {
+     "x": 0.0185,
+     "y": 0.4213,
+     "w": 0.1719,
+     "h": 0.1936
+    },
+    {
+     "x": 0.4374,
+     "y": 0.4127,
+     "w": 0.1719,
+     "h": 0.1936
+    }
+   ],
+   "rig": {
+    "files": {
+     "base": "/life/598480-woo_lighthouse/base.webp",
+     "eyes": "/life/598480-woo_lighthouse/eyes.webp",
+     "mouth-0": "/life/598480-woo_lighthouse/mouth-0.webp",
+     "mouth-1": "/life/598480-woo_lighthouse/mouth-1.webp",
+     "mouth-2": "/life/598480-woo_lighthouse/mouth-2.webp"
+    },
+    "skin": "#696a69"
+   },
+   "clsFrom": "ansiktsrigg"
+  },
+  "598480-:woo_one:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMDfAyRW6oh6lUyjRlWmymKYsm5RvSX8Tj6-o1SEvGKs7P02MG9_HAH3pNwbNoVIMu3_f0BezzQCw",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:36.498Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    null,
+    "#0a0d0c"
+   ],
+   "brightness": 0.248,
+   "saturation": 0.038,
+   "contrast": 0.667,
+   "colors": 3,
+   "coverage": 0.246,
+   "visible": 0.3327,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0.4
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": {
+    "eyes": {
+     "x": 0.6093,
+     "y": 0.6056,
+     "w": 0.0813,
+     "h": 0.0618
+    },
+    "mouth": {
+     "x": 0.7133,
+     "y": 0.7306,
+     "w": 0.056,
+     "h": 0.0523
+    },
+    "ears": null
+   },
+   "x4": true,
+   "cls": "ansikt",
+   "clsTop": [
+    [
+     "dyr",
+     0.221
+    ],
+    [
+     "ansikt",
+     0.168
+    ],
+    [
+     "vinger",
+     0.167
+    ]
+   ],
+   "face": true,
+   "recipeAuto": "Ansikt: blunker og snakker",
+   "recipe": "Ansikt: blunker og snakker",
+   "recipeVersion": 8,
+   "mouthCurve": -0.456,
+   "eyeBoxes": [
+    {
+     "x": 0.6093,
+     "y": 0.6056,
+     "w": 0.0813,
+     "h": 0.0618
+    }
+   ],
+   "rig": {
+    "files": {
+     "base": "/life/598480-woo_one/base.webp",
+     "eyes": "/life/598480-woo_one/eyes.webp",
+     "mouth-0": "/life/598480-woo_one/mouth-0.webp",
+     "mouth-1": "/life/598480-woo_one/mouth-1.webp",
+     "mouth-2": "/life/598480-woo_one/mouth-2.webp"
+    },
+    "skin": "#aeaeae"
+   },
+   "clsFrom": "ansiktsrigg"
+  },
+  "598480-:woo_other:": {
+   "icon": null,
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:36.503Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    null,
+    "#0a0d0c"
+   ],
+   "brightness": 0.187,
+   "saturation": 0.035,
+   "contrast": 0.633,
+   "colors": 7,
+   "coverage": 0.286,
+   "visible": 0.3243,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0.4
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": {
+    "eyes": {
+     "x": 0.5911,
+     "y": 0.4619,
+     "w": 0.1301,
+     "h": 0.1316
+    },
+    "mouth": {
+     "x": 0.7657,
+     "y": 0.5832,
+     "w": 0.0795,
+     "h": 0.1277
+    },
+    "ears": null
+   },
+   "x4": true,
+   "cls": "ansikt",
+   "clsTop": [
+    [
+     "ansikt",
+     0.48
+    ],
+    [
+     "stjerne",
+     0.29
+    ],
+    [
+     "gjenstand",
+     0.06
+    ]
+   ],
+   "face": true,
+   "recipeAuto": "Ansikt: blunker og snakker",
+   "recipe": "Ansikt: blunker og snakker",
+   "recipeVersion": 8,
+   "mouthCurve": -0.612,
+   "eyeBoxes": [
+    {
+     "x": 0.5911,
+     "y": 0.4619,
+     "w": 0.1301,
+     "h": 0.1316
+    }
+   ],
+   "rig": {
+    "files": {
+     "base": "/life/598480-woo_other/base.webp",
+     "eyes": "/life/598480-woo_other/eyes.webp",
+     "mouth-0": "/life/598480-woo_other/mouth-0.webp",
+     "mouth-1": "/life/598480-woo_other/mouth-1.webp",
+     "mouth-2": "/life/598480-woo_other/mouth-2.webp"
+    },
+    "skin": "#7b7d7d"
+   }
+  },
+  "679990-A.I.": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMAcg2cWqohvldliRsEknqKaM-6QPSW8j_xrd8BQ_PZs-Cj35Ll-3ABjpFxPdgUIMut4_3Ln9joHg",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:37.008Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    null,
+    "#030302"
+   ],
+   "brightness": 0.012,
+   "saturation": 0.005,
+   "contrast": 0.016,
+   "colors": 2,
+   "coverage": 0.896,
+   "visible": 0.9063,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.0412,
+    "p99": 0.22,
+    "skyStd": 0.055,
+    "skyMean": 0.019,
+    "skyHue": 19,
+    "skySat": 0.008,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "neon",
+    "seed": 679990,
+    "tint": "rgba(253,226,78,0.6)",
+    "tag": "Action",
+    "round": 2
+   },
+   "mouthCurve": null
+  },
+  "679990-On Patrol": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMAcg2cWqohvFgy3hdSzi6Kb5_qRvTAo2n--okHH6PYtemj38KzrSUG381wa4pLJMut4_1PPT1sqA",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:37.996Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#010000",
+    "#010000"
+   ],
+   "brightness": 0.011,
+   "saturation": 0.027,
+   "contrast": 0.033,
+   "colors": 1,
+   "coverage": 0.896,
+   "visible": 0.9063,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.0339,
+    "p99": 0.173,
+    "skyStd": 0.033,
+    "skyMean": 0.009,
+    "skyHue": 31,
+    "skySat": 0.031,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Tomhet",
+   "recipe": "Tomhet",
+   "recipeVersion": 8,
+   "mouthCurve": null
+  },
+  "679990-The Ascent": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMAcg2cWqohuVg1jB9Szn6FOcrpFKKT_Wr4-dRUQPbeueWngJa8_HcB2sAnPY0bdsut4_2SfQgwew",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:38.914Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    null,
+    null
+   ],
+   "brightness": 0.045,
+   "saturation": 0,
+   "contrast": 0.153,
+   "colors": 3,
+   "coverage": 0.896,
+   "visible": 0.9063,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0.047,
+    "stdAll": 0.0833,
+    "p99": 0.357,
+    "skyStd": 0.093,
+    "skyMean": 0.043,
+    "skyHue": 60,
+    "skySat": 0,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": {
+    "eyes": null,
+    "mouth": null,
+    "ears": null
+   },
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "neon",
+    "seed": 679990,
+    "tint": "rgba(253,226,78,0.6)",
+    "tag": "Action",
+    "round": 2
+   },
+   "mouthCurve": null
+  },
+  "931500-Alice Margatroid": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMPdgWQU6oht1k23EpVzSmIOc_pFaLH9TL8qo5TEqaJuOf028XirCIHipMkaY1LI8ut4_0ZU6MHSg",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:40.448Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#2c6c7d",
+    "#000001"
+   ],
+   "brightness": 0.145,
+   "saturation": 0.484,
+   "contrast": 0.435,
+   "colors": 4,
+   "coverage": 1,
+   "visible": 1,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0.074,
+    "stdAll": 0.1803,
+    "p99": 0.722,
+    "skyStd": 0.196,
+    "skyMean": 0.159,
+    "skyHue": 120,
+    "skySat": 0.569,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": {
+    "eyes": null,
+    "mouth": null,
+    "ears": null
+   },
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "petal",
+    "seed": 931500,
+    "tint": "rgba(235,173,182,0.95)",
+    "tag": "Anime",
+    "round": 2,
+    "variant": "sakura-rose"
+   },
+   "mouthCurve": null
+  },
+  "931500-Aya Shameimaru": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMPdgWQU6ohvgA0jEsEn3nZP8XsT6CSoT77_N9WQPfa5OP3i8KxqiJV2MF1Z4sec8ut4_3BskTAGw",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:41.559Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#a23c0d",
+    "#000100"
+   ],
+   "brightness": 0.136,
+   "saturation": 0.327,
+   "contrast": 0.302,
+   "colors": 3,
+   "coverage": 1,
+   "visible": 1,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.1652,
+    "p99": 0.741,
+    "skyStd": 0.091,
+    "skyMean": 0.128,
+    "skyHue": 13,
+    "skySat": 0.322,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "petal",
+    "seed": 931500,
+    "tint": "rgba(235,173,182,0.95)",
+    "tag": "Anime",
+    "round": 2,
+    "variant": "sakura-rose"
+   },
+   "mouthCurve": null
+  },
+  "931500-Cirno": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMPdgWQU6oh7AJj2BwBmiyPOZ7rTqmT8TP_rd1cH_DQtOOj25Cx_3Va3sd1Pt5PJMut4_2tn8iU9g",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:42.465Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#3383c2",
+    "#000001"
+   ],
+   "brightness": 0.2,
+   "saturation": 0.464,
+   "contrast": 0.449,
+   "colors": 5,
+   "coverage": 1,
+   "visible": 1,
+   "features": {
+    "sky": true,
+    "lights": [],
+    "face": 0.09,
+    "stdAll": 0.1773,
+    "p99": 0.737,
+    "skyStd": 0.15,
+    "skyMean": 0.204,
+    "skyHue": 207,
+    "skySat": 0.561,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": {
+    "eyes": {
+     "x": 0.739,
+     "y": 0.45,
+     "w": 0.067,
+     "h": 0.067
+    },
+    "mouth": null,
+    "ears": null
+   },
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "petal",
+    "seed": 931500,
+    "tint": "rgba(235,173,182,0.95)",
+    "tag": "Anime",
+    "round": 2,
+    "variant": "sakura-rose"
+   },
+   "mouthCurve": null
+  },
+  "931500-Marisa Kirisame": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMPdgWQU6ohv1kxg0wDyivebMq9E6XAp2j7899RRKCO5OTx3cS9_iRU2pQhZtpMdsut4_163IozYg",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:43.415Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#9f5d0c",
+    "#000001"
+   ],
+   "brightness": 0.148,
+   "saturation": 0.325,
+   "contrast": 0.396,
+   "colors": 4,
+   "coverage": 1,
+   "visible": 1,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.1712,
+    "p99": 0.722,
+    "skyStd": 0.181,
+    "skyMean": 0.196,
+    "skyHue": 28,
+    "skySat": 0.243,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "petal",
+    "seed": 931500,
+    "tint": "rgba(235,173,182,0.95)",
+    "tag": "Anime",
+    "round": 2,
+    "variant": "sakura-rose"
+   },
+   "mouthCurve": null
+  },
+  "931500-Momiji Inubashiri": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMPdgWQU6ohtgBk2BtVn3Pfacq_E6HD92j6-t0BQP2L5OOj2JW3rCBa2pYmZt9PcMut4_2buY11OA",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:44.316Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#980b3a",
+    "#010000"
+   ],
+   "brightness": 0.153,
+   "saturation": 0.513,
+   "contrast": 0.527,
+   "colors": 4,
+   "coverage": 1,
+   "visible": 1,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0.068,
+    "stdAll": 0.1998,
+    "p99": 0.737,
+    "skyStd": 0.173,
+    "skyMean": 0.171,
+    "skyHue": 17,
+    "skySat": 0.606,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": {
+    "eyes": null,
+    "mouth": null,
+    "ears": null
+   },
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "petal",
+    "seed": 931500,
+    "tint": "rgba(235,173,182,0.95)",
+    "tag": "Anime",
+    "round": 2,
+    "variant": "sakura-rose"
+   },
+   "mouthCurve": null
+  },
+  "931500-Nitori Kawashiro": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMPdgWQU6ohtwRl2BsCznnfbJ7oR_TA8mn5qd8DEfLZubf0jZflrSUG3sN2OYkcLcut4_25r93k9g",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:45.295Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#087d9a",
+    "#000001"
+   ],
+   "brightness": 0.171,
+   "saturation": 0.328,
+   "contrast": 0.396,
+   "colors": 6,
+   "coverage": 1,
+   "visible": 1,
+   "features": {
+    "sky": true,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.1537,
+    "p99": 0.675,
+    "skyStd": 0.128,
+    "skyMean": 0.191,
+    "skyHue": 189,
+    "skySat": 0.347,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "petal",
+    "seed": 931500,
+    "tint": "rgba(235,173,182,0.95)",
+    "tag": "Anime",
+    "round": 2,
+    "variant": "sakura-rose"
+   },
+   "mouthCurve": null
+  },
+  "931500-Rei'sen": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMPdgWQU6ohvVNgg0hXnXmEaprjFqDE8G-tr45cEvTas7WhjZ68-yAG2MVxaN1Pccut4_0JR89FTQ",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:46.807Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#1a3b56",
+    "#000100"
+   ],
+   "brightness": 0.185,
+   "saturation": 0.319,
+   "contrast": 0.265,
+   "colors": 9,
+   "coverage": 1,
+   "visible": 1,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.1508,
+    "p99": 0.733,
+    "skyStd": 0.187,
+    "skyMean": 0.246,
+    "skyHue": 195,
+    "skySat": 0.41,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "petal",
+    "seed": 931500,
+    "tint": "rgba(235,173,182,0.95)",
+    "tag": "Anime",
+    "round": 2,
+    "variant": "sakura-rose"
+   },
+   "mouthCurve": null
+  },
+  "931500-Reimu Hakurei": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMPdgWQU6oh7FY2jksHzyiPOZjvT_CR9Gn_-tpRHvTQueWngcazrSBXi8UnZowaIMut4_3c5MQRHg",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:47.699Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#9c0d08",
+    "#010000"
+   ],
+   "brightness": 0.153,
+   "saturation": 0.328,
+   "contrast": 0.3,
+   "colors": 5,
+   "coverage": 1,
+   "visible": 1,
+   "features": {
+    "sky": true,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.1422,
+    "p99": 0.725,
+    "skyStd": 0.103,
+    "skyMean": 0.188,
+    "skyHue": 337,
+    "skySat": 0.389,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "petal",
+    "seed": 931500,
+    "tint": "rgba(235,173,182,0.95)",
+    "tag": "Anime",
+    "round": 2,
+    "variant": "sakura-rose"
+   },
+   "mouthCurve": null
+  },
+  "931500-Sanae Kochiya": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMPdgWQU6oh6FFhjB4DzX3aP8ztFvXBp2iq_NxcQPSO4-j9i5-z-CBRhcd2bYoadMut4_2ngLzGJg",
+   "sourceKind": "bg640",
+   "type": "Bakgrunn",
+   "measured": "2026-12-28T08:39:49.101Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#038e65",
+    "#000100"
+   ],
+   "brightness": 0.199,
+   "saturation": 0.384,
+   "contrast": 0.484,
+   "colors": 8,
+   "coverage": 1,
+   "visible": 1,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0,
+    "stdAll": 0.1768,
+    "p99": 0.737,
+    "skyStd": 0.16,
+    "skyMean": 0.209,
+    "skyHue": 179,
+    "skySat": 0.538,
+    "lightCount": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": false,
+   "recipeAuto": "Ro",
+   "recipe": "Ro",
+   "recipeVersion": 8,
+   "bg": {
+    "sig": "petal",
+    "seed": 931500,
+    "tint": "rgba(235,173,182,0.95)",
+    "tag": "Anime",
+    "round": 2,
+    "variant": "sakura-rose"
+   },
+   "mouthCurve": null
+  },
+  "931500-:aya:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMPdgWQU6oh6lRnikgByHLdb83qQaiS8jn9-okBQ_fR4uChgJfg_yNViZNwb4sZJ8u3_f2Pcr83tg",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:49.367Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#b86366",
+    "#1e0f10"
+   ],
+   "brightness": 0.413,
+   "saturation": 0.09,
+   "contrast": 0.79,
+   "colors": 6,
+   "coverage": 0.62,
+   "visible": 0.6553,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": true,
+   "cls": "krystall",
+   "clsTop": [
+    [
+     "krystall",
+     0.742
+    ],
+    [
+     "ansikt",
+     0.131
+    ],
+    [
+     "gjenstand",
+     0.034
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Krystall: fanger lys",
+   "recipe": "Krystall: fanger lys",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "rig": false,
+   "rigReason": "ingen øyne"
+  },
+  "931500-:flandre:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMPdgWQU6oh71MzihYNnX2Lb8S5FqCR8zn5qI4GHqCO5Of2jMPm8SRQj8QgO41JIMu3_f09NQhnSw",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:49.375Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#da4d3f",
+    "#0e0b0a"
+   ],
+   "brightness": 0.654,
+   "saturation": 0.382,
+   "contrast": 0.963,
+   "colors": 8,
+   "coverage": 0.607,
+   "visible": 0.6508,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0.4
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": {
+    "eyes": {
+     "x": 0.097,
+     "y": 0.262,
+     "w": 0.513,
+     "h": 0.087
+    },
+    "mouth": {
+     "x": 0.2825,
+     "y": 0.5297,
+     "w": 0.2635,
+     "h": 0.1637
+    },
+    "ears": null
+   },
+   "x4": true,
+   "cls": "ansikt",
+   "clsTop": [
+    [
+     "ansikt",
+     0.465
+    ],
+    [
+     "dyr",
+     0.145
+    ],
+    [
+     "gjenstand",
+     0.099
+    ]
+   ],
+   "face": true,
+   "recipeAuto": "Ansikt: blunker og snakker",
+   "recipe": "Ansikt: blunker og snakker",
+   "recipeVersion": 8,
+   "mouthCurve": 0.387,
+   "eyeBoxes": [
+    {
+     "x": 0.0973,
+     "y": 0.2946,
+     "w": 0.0773,
+     "h": 0.0547
+    },
+    {
+     "x": 0.4906,
+     "y": 0.2619,
+     "w": 0.1198,
+     "h": 0.0501
+    }
+   ],
+   "rig": {
+    "files": {
+     "base": "/life/931500-flandre/base.webp",
+     "eyes": "/life/931500-flandre/eyes.webp",
+     "mouth-0": "/life/931500-flandre/mouth-0.webp",
+     "mouth-1": "/life/931500-flandre/mouth-1.webp",
+     "mouth-2": "/life/931500-flandre/mouth-2.webp"
+    },
+    "skin": "#feeddd"
+   }
+  },
+  "931500-:mokou:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMPdgWQU6ohugRl20wMz37dbs_vQ6nHo2n_-IhWRKHb5eij35ayrSMB2ZZwOY9Occu3_f3tP_rqFg",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:49.383Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#aa3b3a",
+    "#391112"
+   ],
+   "brightness": 0.764,
+   "saturation": 0.198,
+   "contrast": 0.918,
+   "colors": 3,
+   "coverage": 0.698,
+   "visible": 0.7368,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0.4
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": {
+    "eyes": {
+     "x": 0.352,
+     "y": 0.6663,
+     "w": 0.3132,
+     "h": 0.1585
+    },
+    "mouth": null,
+    "ears": null
+   },
+   "x4": true,
+   "cls": "ansikt",
+   "clsTop": [
+    [
+     "ansikt",
+     0.403
+    ],
+    [
+     "krystall",
+     0.128
+    ],
+    [
+     "hjerte",
+     0.116
+    ]
+   ],
+   "face": true,
+   "recipeAuto": "Ansikt: blunker og snakker",
+   "recipe": "Ansikt: blunker og snakker",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "eyeBoxes": [
+    {
+     "x": 0.352,
+     "y": 0.6663,
+     "w": 0.3132,
+     "h": 0.1585
+    }
+   ],
+   "rig": {
+    "files": {
+     "base": "/life/931500-mokou/base.webp",
+     "eyes": "/life/931500-mokou/eyes.webp",
+     "mouth-0": "/life/931500-mokou/mouth-0.webp",
+     "mouth-1": "/life/931500-mokou/mouth-1.webp",
+     "mouth-2": "/life/931500-mokou/mouth-2.webp"
+    },
+    "skin": "#f5e5da"
+   }
+  },
+  "931500-:patchouli:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMPdgWQU6oh61hg3xxWnHjaYsm_EfLE9TitqNhSRfHf4LTxjMXn8CIE2JNwOogcJsu3_f15PfzVug",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:49.390Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#bb4e58",
+    "#0d0d0e"
+   ],
+   "brightness": 0.721,
+   "saturation": 0.257,
+   "contrast": 0.935,
+   "colors": 4,
+   "coverage": 0.605,
+   "visible": 0.6376,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": true,
+   "cls": "ansikt",
+   "clsTop": [
+    [
+     "ansikt",
+     0.356
+    ],
+    [
+     "dyr",
+     0.18
+    ],
+    [
+     "sommerfugl",
+     0.109
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Ansikt: puster",
+   "recipe": "Ansikt: puster",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "rig": false,
+   "rigReason": "munn og øye overlapper"
+  },
+  "931500-:picon:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMPdgWQU6ohtlZljBlSknLabp_tRKObpmr5_t1TFfLQs-OkiJe8_HZV38wmPotOccu3_f10jhcXGQ",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:49.398Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#d73535",
+    "#630505"
+   ],
+   "brightness": 0.595,
+   "saturation": 0.578,
+   "contrast": 0.659,
+   "colors": 7,
+   "coverage": 0.823,
+   "visible": 0.861,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": true,
+   "cls": "gjenstand",
+   "clsTop": [
+    [
+     "gjenstand",
+     0.433
+    ],
+    [
+     "tekst",
+     0.237
+    ],
+    [
+     "dyr",
+     0.074
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Gjenstand: hviler og ristes",
+   "recipe": "Gjenstand: hviler og ristes",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "rig": false,
+   "rigReason": "ingen øyne"
+  },
+  "931500-:reisen:": {
+   "icon": null,
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:49.406Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#914546",
+    "#211e27"
+   ],
+   "brightness": 0.646,
+   "saturation": 0.253,
+   "contrast": 0.71,
+   "colors": 8,
+   "coverage": 0.625,
+   "visible": 0.6821,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0.4
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": {
+    "eyes": {
+     "x": 0.35,
+     "y": 0.2762,
+     "w": 0.1845,
+     "h": 0.0806
+    },
+    "mouth": {
+     "x": 0.5202,
+     "y": 0.391,
+     "w": 0.1651,
+     "h": 0.145
+    },
+    "ears": null
+   },
+   "x4": true,
+   "cls": "ansikt",
+   "clsTop": [
+    [
+     "ansikt",
+     0.751
+    ],
+    [
+     "dyr",
+     0.154
+    ],
+    [
+     "våpen",
+     0.026
+    ]
+   ],
+   "face": true,
+   "recipeAuto": "Ansikt: blunker og snakker",
+   "recipe": "Ansikt: blunker og snakker",
+   "recipeVersion": 8,
+   "mouthCurve": 0.302,
+   "eyeBoxes": [
+    {
+     "x": 0.35,
+     "y": 0.2762,
+     "w": 0.1845,
+     "h": 0.0806
+    }
+   ],
+   "rig": {
+    "files": {
+     "base": "/life/931500-reisen/base.webp",
+     "eyes": "/life/931500-reisen/eyes.webp",
+     "mouth-0": "/life/931500-reisen/mouth-0.webp",
+     "mouth-1": "/life/931500-reisen/mouth-1.webp",
+     "mouth-2": "/life/931500-reisen/mouth-2.webp"
+    },
+    "skin": "#fde0d2"
+   }
+  },
+  "931500-:sanae:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMPdgWQU6oht1Y1j0xQmC_eOMTiRaOb8jr__I9URfXa4-PxjsO1rHEH38QnaIRLJ8u3_f0ZGpZNgA",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:49.414Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#5eb691",
+    "#09100e"
+   ],
+   "brightness": 0.6,
+   "saturation": 0.378,
+   "contrast": 0.855,
+   "colors": 5,
+   "coverage": 0.708,
+   "visible": 0.7496,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0.4
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": {
+    "eyes": {
+     "x": 0.701,
+     "y": 0.28,
+     "w": 0.202,
+     "h": 0.064
+    },
+    "mouth": {
+     "x": 0.7495,
+     "y": 0.3963,
+     "w": 0.125,
+     "h": 0.0523
+    },
+    "ears": null
+   },
+   "x4": true,
+   "cls": "ansikt",
+   "clsTop": [
+    [
+     "ansikt",
+     0.26
+    ],
+    [
+     "dyr",
+     0.191
+    ],
+    [
+     "blomst",
+     0.19
+    ]
+   ],
+   "face": true,
+   "recipeAuto": "Ansikt: blunker og snakker",
+   "recipe": "Ansikt: blunker og snakker",
+   "recipeVersion": 8,
+   "mouthCurve": -0.762,
+   "eyeBoxes": [
+    {
+     "x": 0.7006,
+     "y": 0.2795,
+     "w": 0.0698,
+     "h": 0.0637
+    },
+    {
+     "x": 0.8473,
+     "y": 0.2836,
+     "w": 0.0554,
+     "h": 0.0536
+    }
+   ],
+   "rig": {
+    "files": {
+     "base": "/life/931500-sanae/base.webp",
+     "eyes": "/life/931500-sanae/eyes.webp",
+     "mouth-0": "/life/931500-sanae/mouth-0.webp",
+     "mouth-1": "/life/931500-sanae/mouth-1.webp",
+     "mouth-2": "/life/931500-sanae/mouth-2.webp"
+    },
+    "skin": "#78b681"
+   }
+  },
+  "931500-:tei:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMPdgWQU6ohvlVm3hcHmH7YaZnpR6aRp27-8t4HFPTftOenjMKy8HFS2sQnb4kVccu3_f3qYONi8w",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:49.420Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    null,
+    "#080a0b"
+   ],
+   "brightness": 0.548,
+   "saturation": 0.093,
+   "contrast": 0.965,
+   "colors": 5,
+   "coverage": 0.427,
+   "visible": 0.4572,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": true,
+   "cls": "dyr",
+   "clsTop": [
+    [
+     "dyr",
+     0.918
+    ],
+    [
+     "ansikt",
+     0.052
+    ],
+    [
+     "gjenstand",
+     0.008
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Dyr: nikker",
+   "recipe": "Dyr: nikker",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "rig": false,
+   "rigReason": "munnregion for liten"
+  },
+  "931500-:udonge:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMPdgWQU6ohtwNh30pWzn-JP8_jQ6bHpzKr_tkDHqHa4rPxi8G9qiBSi5ByaosUd8u3_f2ebYMCrA",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:49.427Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#f1888b",
+    "#29282e"
+   ],
+   "brightness": 0.769,
+   "saturation": 0.127,
+   "contrast": 0.969,
+   "colors": 4,
+   "coverage": 0.58,
+   "visible": 0.6199,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": null,
+   "x4": true,
+   "cls": "dyr",
+   "clsTop": [
+    [
+     "dyr",
+     0.898
+    ],
+    [
+     "ansikt",
+     0.062
+    ],
+    [
+     "krystall",
+     0.011
+    ]
+   ],
+   "face": false,
+   "recipeAuto": "Dyr: halen logrer",
+   "recipe": "Dyr: halen logrer",
+   "recipeVersion": 8,
+   "mouthCurve": null,
+   "rig": false,
+   "rigReason": "ingen øyne",
+   "parts": [
+    {
+     "kind": "tail",
+     "file": "/life/931500-udonge/part-tail-0.webp",
+     "pivot": [
+      0.1949,
+      0.3894
+     ],
+     "cut": "carved"
+    }
+   ],
+   "pivot": null,
+   "pivotAnchor": null,
+   "pbase": "/life/931500-udonge/pbase.webp"
+  },
+  "931500-:yukkuri_m:": {
+   "icon": "a0b44yVZG6xneuQqGEgxNyzAxlmouy8Ipo0bUlJjRDfF9dQS1eD3AHU-t8xnioHyGdqSZpgsmMIM6FMPdgWQU6ohuABn3EoDky6Nbcy_RPCX9Gmt-o9QH_CL5LShj8axrnRVis0natgbIMu3_f1MsC-iDQ",
+   "sourceKind": "hd",
+   "type": "Emoticon",
+   "measured": "2026-12-28T08:39:49.434Z",
+   "firstSeen": "2026-12-28T08:38",
+   "palette": [
+    "#b98530",
+    "#060807"
+   ],
+   "brightness": 0.469,
+   "saturation": 0.266,
+   "contrast": 0.951,
+   "colors": 7,
+   "coverage": 0.523,
+   "visible": 0.5602,
+   "features": {
+    "sky": false,
+    "lights": [],
+    "face": 0.4
+   },
+   "measureVersion": 3,
+   "status": "ok",
+   "regions": {
+    "eyes": {
+     "x": 0.4381,
+     "y": 0.5283,
+     "w": 0.0838,
+     "h": 0.133
+    },
+    "mouth": {
+     "x": 0.3154,
+     "y": 0.6782,
+     "w": 0.1133,
+     "h": 0.074
+    },
+    "ears": null
+   },
+   "x4": true,
+   "cls": "ansikt",
+   "clsTop": [
+    [
+     "ansikt",
+     0.36
+    ],
+    [
+     "stjerne",
+     0.183
+    ],
+    [
+     "krystall",
+     0.14
+    ]
+   ],
+   "face": true,
+   "recipeAuto": "Ansikt: blunker og snakker",
+   "recipe": "Ansikt: blunker og snakker",
+   "recipeVersion": 8,
+   "mouthCurve": 0.851,
+   "eyeBoxes": [
+    {
+     "x": 0.4381,
+     "y": 0.5283,
+     "w": 0.0838,
+     "h": 0.133
+    }
+   ],
+   "rig": {
+    "files": {
+     "base": "/life/931500-yukkuri_m/base.webp",
+     "eyes": "/life/931500-yukkuri_m/eyes.webp",
+     "mouth-0": "/life/931500-yukkuri_m/mouth-0.webp",
+     "mouth-1": "/life/931500-yukkuri_m/mouth-1.webp",
+     "mouth-2": "/life/931500-yukkuri_m/mouth-2.webp"
+    },
+    "skin": "#f1cca3"
+   }
+  }
+ },
+ "games": {
+  "1061730": {
+   "sig": "bubble",
+   "key": "#a14644",
+   "deep": "#381417",
+   "seed": 1061730,
+   "conf": 0.72,
+   "src": "bilde",
+   "why": "generell tagg «Action» (Lyn / energi) teller ikke; bildet: Bobler 72 %",
+   "tag": "Action",
+   "round": 2,
+   "clip": [
+    [
+     "bubble",
+     0.72
+    ],
+    [
+     "glitch",
+     0.1
+    ],
+    [
+     "pixel",
+     0.069
+    ]
+   ],
+   "topDays30": 0,
+   "lastTopDay": null,
+   "v": 1
+  },
+  "1995880": {
+   "sig": "fog",
+   "key": null,
+   "deep": null,
+   "seed": 1995880,
+   "conf": 0.6,
+   "src": "tagg",
+   "why": "«Horror» vinner: bildet er svakt (Pikselstøv 33 %)",
+   "tag": "Horror",
+   "round": 1,
+   "clip": [
+    [
+     "pixel",
+     0.33
+    ],
+    [
+     "rain",
+     0.171
+    ],
+    [
+     "fog",
+     0.164
+    ]
+   ],
+   "topDays30": 0,
+   "lastTopDay": null,
+   "v": 1
+  },
+  "2413050": {
+   "sig": "neon",
+   "key": "#ff13b4",
+   "deep": "#470e3c",
+   "seed": 2413050,
+   "conf": 0.93,
+   "src": "bilde",
+   "why": "generell tagg «Action» (Lyn / energi) teller ikke; bildet: Neon-puls 93 %",
+   "tag": "Action",
+   "round": 2,
+   "clip": [
+    [
+     "neon",
+     0.934
+    ],
+    [
+     "pixel",
+     0.045
+    ],
+    [
+     "heat",
+     0.007
+    ]
+   ],
+   "topDays30": 0,
+   "lastTopDay": null,
+   "v": 1
+  },
+  "425650": {
+   "sig": "pixel",
+   "key": "#e78d2e",
+   "deep": "#3b121c",
+   "seed": 425650,
+   "conf": 0.98,
+   "src": "tagg+bilde",
+   "why": "generell tagg «2D» og bildet (58 %) er enige",
+   "tag": "2D",
+   "round": 2,
+   "clip": [
+    [
+     "pixel",
+     0.58
+    ],
+    [
+     "neon",
+     0.281
+    ],
+    [
+     "fog",
+     0.046
+    ]
+   ],
+   "topDays30": 0,
+   "lastTopDay": null,
+   "v": 1
+  },
+  "440660": {
+   "sig": "stars",
+   "key": "#72698f",
+   "deep": "#21202c",
+   "seed": 440660,
+   "conf": 0.98,
+   "src": "tagg+bilde",
+   "why": "generell tagg «Space» og bildet (90 %) er enige",
+   "tag": "Space",
+   "round": 2,
+   "clip": [
+    [
+     "stars",
+     0.9
+    ],
+    [
+     "neon",
+     0.054
+    ],
+    [
+     "pixel",
+     0.023
+    ]
+   ],
+   "topDays30": 0,
+   "lastTopDay": null,
+   "v": 1
+  },
+  "500590": {
+   "sig": "bubble",
+   "key": null,
+   "deep": null,
+   "seed": 500590,
+   "conf": 0.98,
+   "src": "tagg+bilde",
+   "why": "generell tagg «Casual» og bildet (74 %) er enige",
+   "tag": "Casual",
+   "round": 2,
+   "clip": [
+    [
+     "bubble",
+     0.737
+    ],
+    [
+     "neon",
+     0.05
+    ],
+    [
+     "pixel",
+     0.049
+    ]
+   ],
+   "topDays30": 0,
+   "lastTopDay": null,
+   "v": 1
+  },
+  "585820": {
+   "sig": "rays",
+   "key": null,
+   "deep": null,
+   "seed": 585820,
+   "conf": 0.45,
+   "src": "bilde",
+   "why": "generell tagg «PvP» (Lyn / energi) teller ikke; bildet: Lysstråler 45 %",
+   "tag": "PvP",
+   "round": 2,
+   "clip": [
+    [
+     "rays",
+     0.446
+    ],
+    [
+     "fog",
+     0.137
+    ],
+    [
+     "pixel",
+     0.093
+    ]
+   ],
+   "topDays30": 0,
+   "lastTopDay": null,
+   "v": 1
+  },
+  "589850": {
+   "sig": "bubble",
+   "key": "#00c6ef",
+   "deep": "#112331",
+   "seed": 589850,
+   "conf": 0.46,
+   "src": "bilde",
+   "why": "generell tagg «Action» (Lyn / energi) teller ikke; bildet: Bobler 46 %",
+   "tag": "Action",
+   "round": 2,
+   "clip": [
+    [
+     "bubble",
+     0.463
+    ],
+    [
+     "rays",
+     0.136
+    ],
+    [
+     "leaf",
+     0.104
+    ]
+   ],
+   "topDays30": 0,
+   "lastTopDay": null,
+   "v": 1
+  },
+  "598480": {
+   "sig": "fog",
+   "key": "#0d131b",
+   "deep": "#4b4a42",
+   "seed": 598480,
+   "conf": 0.98,
+   "src": "tagg+bilde",
+   "why": "spesifikk tagg «Horror» og bildet (44 %) er enige",
+   "tag": "Horror",
+   "round": 1,
+   "clip": [
+    [
+     "fog",
+     0.444
+    ],
+    [
+     "stars",
+     0.168
+    ],
+    [
+     "pixel",
+     0.162
+    ]
+   ],
+   "topDays30": 0,
+   "lastTopDay": null,
+   "v": 1
+  },
+  "679990": {
+   "sig": "neon",
+   "key": "#fde148",
+   "deep": "#2c1528",
+   "seed": 679990,
+   "conf": 0.62,
+   "src": "bilde",
+   "why": "generell tagg «Action» (Lyn / energi) teller ikke; bildet: Neon-puls 62 %",
+   "tag": "Action",
+   "round": 2,
+   "clip": [
+    [
+     "neon",
+     0.616
+    ],
+    [
+     "energy",
+     0.25
+    ],
+    [
+     "ember",
+     0.027
+    ]
+   ],
+   "topDays30": 0,
+   "lastTopDay": null,
+   "v": 1
+  },
+  "931500": {
+   "sig": "petal",
+   "variant": "sakura-rose",
+   "key": "#732934",
+   "deep": "#2b0e12",
+   "seed": 931500,
+   "conf": 0.98,
+   "src": "tagg+bilde",
+   "why": "generell tagg «Anime» og bildet (80 %) er enige",
+   "tag": "Anime",
+   "round": 2,
+   "clip": [
+    [
+     "petal",
+     0.795
+    ],
+    [
+     "leaf",
+     0.077
+    ],
+    [
+     "neon",
+     0.04
+    ]
+   ],
+   "topDays30": 0,
+   "lastTopDay": null,
+   "v": 1
+  }
+ }
+}

@@ -1,0 +1,10 @@
+node_modules
+tools
+tmp
+export
+public
+kilder
+vulkan
+resultat
+__pycache__
+*.tmp

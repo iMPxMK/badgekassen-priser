@@ -1,0 +1,883 @@
+{
+ "1995880-From the Blackness": {
+  "source": "2026-12-28T08:38:45.859Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "2413050-Sunset 1985": {
+  "source": "2026-12-28T08:38:46.804Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "425650-:hf1up:": {
+  "source": "2026-12-28T08:38:48.692Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "440660-Nebula": {
+  "source": "2026-12-28T08:38:49.529Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "500590-Wolfie": {
+  "source": "2026-12-28T08:38:51.388Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "585820-The Portal": {
+  "source": "2026-12-28T08:38:52.280Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "589850-:ButterflyBeydo:": {
+  "source": "2026-12-28T08:38:52.542Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "598480-:woo_rose:": {
+  "source": "2026-12-28T08:38:52.548Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "931500-Flandre Scarlet": {
+  "source": "2026-12-28T08:38:53.256Z",
+  "face": 0.167,
+  "regions": {
+   "eyes": null,
+   "mouth": null,
+   "ears": null
+  },
+  "mouthCurve": null,
+  "method": "haar"
+ },
+ "1061730-Blue Doctor": {
+  "source": "2026-12-28T08:38:54.403Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "1061730-Green Baby": {
+  "source": "2026-12-28T08:38:56.136Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "1061730-Orange GonGon": {
+  "source": "2026-12-28T08:38:57.743Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "1061730-Purple MeeMee": {
+  "source": "2026-12-28T08:38:59.429Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "1061730-:smbbanana:": {
+  "source": "2026-12-28T08:38:59.692Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "1061730-:smbhammer:": {
+  "source": "2026-12-28T08:38:59.699Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "1061730-:smbheart:": {
+  "source": "2026-12-28T08:38:59.707Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "1061730-:smbmoon:": {
+  "source": "2026-12-28T08:38:59.714Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "1061730-:smbskull:": {
+  "source": "2026-12-28T08:38:59.723Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "1995880-Camera": {
+  "source": "2026-12-28T08:39:00.181Z",
+  "face": 0.156,
+  "regions": {
+   "eyes": null,
+   "mouth": null,
+   "ears": null
+  },
+  "mouthCurve": null,
+  "method": "haar"
+ },
+ "1995880-Jennifer": {
+  "source": "2026-12-28T08:39:01.104Z",
+  "face": 0.055,
+  "regions": {
+   "eyes": {
+    "x": 0.147,
+    "y": 0.377,
+    "w": 0.195,
+    "h": 0.026
+   },
+   "mouth": {
+    "x": 0.199,
+    "y": 0.487,
+    "w": 0.089,
+    "h": 0.041
+   },
+   "ears": null
+  },
+  "mouthCurve": 0.532,
+  "method": "mesh"
+ },
+ "1995880-Suit Up": {
+  "source": "2026-12-28T08:39:02.660Z",
+  "face": 0.032,
+  "regions": {
+   "eyes": null,
+   "mouth": null,
+   "ears": null
+  },
+  "mouthCurve": null,
+  "method": "haar"
+ },
+ "1995880-:adbucket:": {
+  "source": "2026-12-28T08:39:02.930Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "1995880-:addogbed:": {
+  "source": "2026-12-28T08:39:02.938Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "1995880-:adjen:": {
+  "source": "2026-12-28T08:39:02.953Z",
+  "face": 0.334,
+  "regions": {
+   "eyes": {
+    "x": 0.251,
+    "y": 0.518,
+    "w": 0.482,
+    "h": 0.061
+   },
+   "mouth": {
+    "x": 0.372,
+    "y": 0.781,
+    "w": 0.227,
+    "h": 0.109
+   },
+   "ears": null
+  },
+  "mouthCurve": 0.657,
+  "method": "mesh"
+ },
+ "1995880-:adminni:": {
+  "source": "2026-12-28T08:39:02.964Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "1995880-:adsave:": {
+  "source": "2026-12-28T08:39:02.977Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "2413050-Cassette": {
+  "source": "2026-12-28T08:39:03.627Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "2413050-Gas Girls": {
+  "source": "2026-12-28T08:39:05.025Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "2413050-Miami Carpet": {
+  "source": "2026-12-28T08:39:06.459Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "2413050-Neo-Noir": {
+  "source": "2026-12-28T08:39:07.346Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "2413050-Neon Gas": {
+  "source": "2026-12-28T08:39:08.083Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "2413050-Retro Diner": {
+  "source": "2026-12-28T08:39:08.990Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "2413050-Retrowave 1986": {
+  "source": "2026-12-28T08:39:10.434Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "2413050-Sovietwave": {
+  "source": "2026-12-28T08:39:11.395Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "2413050-VHS Carpet": {
+  "source": "2026-12-28T08:39:12.297Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "425650-Frog King": {
+  "source": "2026-12-28T08:39:13.664Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "425650-The Necroking": {
+  "source": "2026-12-28T08:39:15.000Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "425650-The Necromancer (Profile Background)": {
+  "source": "2026-12-28T08:39:16.249Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "425650-:hfbutternutbro:": {
+  "source": "2026-12-28T08:39:16.521Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "425650-:hfpumpkin:": {
+  "source": "2026-12-28T08:39:16.527Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "425650-:hfskeleton:": {
+  "source": "2026-12-28T08:39:16.537Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "425650-:hfwitch:": {
+  "source": "2026-12-28T08:39:16.548Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "440660-Asteroids": {
+  "source": "2026-12-28T08:39:17.615Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "440660-Distant Galaxy": {
+  "source": "2026-12-28T08:39:18.565Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "440660-Epsilon 4": {
+  "source": "2026-12-28T08:39:19.777Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "440660-Navigation Hazards": {
+  "source": "2026-12-28T08:39:21.086Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "440660-:freyjafighter:": {
+  "source": "2026-12-28T08:39:21.350Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "440660-:odinfighter:": {
+  "source": "2026-12-28T08:39:21.356Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "440660-:skadifighter:": {
+  "source": "2026-12-28T08:39:21.364Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "440660-:surtfighter:": {
+  "source": "2026-12-28T08:39:21.371Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "440660-:tyrfighter:": {
+  "source": "2026-12-28T08:39:21.378Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "500590-Missing Pieces": {
+  "source": "2026-12-28T08:39:22.293Z",
+  "face": 0.043,
+  "regions": {
+   "eyes": {
+    "x": 0.535,
+    "y": 0.295,
+    "w": 0.17,
+    "h": 0.029
+   },
+   "mouth": {
+    "x": 0.57,
+    "y": 0.376,
+    "w": 0.096,
+    "h": 0.033
+   },
+   "ears": null
+  },
+  "mouthCurve": -1.109,
+  "method": "mesh"
+ },
+ "500590-Puppie Fun": {
+  "source": "2026-12-28T08:39:23.592Z",
+  "face": 0.037,
+  "regions": {
+   "eyes": {
+    "x": 0.41,
+    "y": 0.489,
+    "w": 0.157,
+    "h": 0.021
+   },
+   "mouth": {
+    "x": 0.456,
+    "y": 0.582,
+    "w": 0.059,
+    "h": 0.023
+   },
+   "ears": null
+  },
+  "mouthCurve": 1.076,
+  "method": "mesh"
+ },
+ "500590-Romance On Paws": {
+  "source": "2026-12-28T08:39:25.004Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "500590-Spotty": {
+  "source": "2026-12-28T08:39:26.380Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "500590-:puppycuriouspup:": {
+  "source": "2026-12-28T08:39:26.643Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "500590-:puppypawfect:": {
+  "source": "2026-12-28T08:39:26.652Z",
+  "face": 0.088,
+  "regions": {
+   "eyes": null,
+   "mouth": null,
+   "ears": null
+  },
+  "mouthCurve": null,
+  "method": "haar"
+ },
+ "500590-:puppypiece:": {
+  "source": "2026-12-28T08:39:26.663Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "500590-:puppyprettypup:": {
+  "source": "2026-12-28T08:39:26.673Z",
+  "face": 0.034,
+  "regions": {
+   "eyes": {
+    "x": 0.622,
+    "y": 0.581,
+    "w": 0.158,
+    "h": 0.033
+   },
+   "mouth": {
+    "x": 0.676,
+    "y": 0.641,
+    "w": 0.07,
+    "h": 0.03
+   },
+   "ears": null
+  },
+  "mouthCurve": -0.479,
+  "method": "mesh"
+ },
+ "500590-:puppywalk:": {
+  "source": "2026-12-28T08:39:26.681Z",
+  "face": 0.038,
+  "regions": {
+   "eyes": {
+    "x": 0.33,
+    "y": 0.606,
+    "w": 0.145,
+    "h": 0.082
+   },
+   "mouth": {
+    "x": 0.398,
+    "y": 0.653,
+    "w": 0.082,
+    "h": 0.052
+   },
+   "ears": null
+  },
+  "mouthCurve": -0.393,
+  "method": "mesh"
+ },
+ "585820-The Library": {
+  "source": "2026-12-28T08:39:27.887Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "585820-The Realm": {
+  "source": "2026-12-28T08:39:28.804Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "585820-:arthog:": {
+  "source": "2026-12-28T08:39:29.076Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "585820-:eighteen:": {
+  "source": "2026-12-28T08:39:29.081Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "585820-:gleamf:": {
+  "source": "2026-12-28T08:39:29.091Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "585820-:proudborne:": {
+  "source": "2026-12-28T08:39:29.098Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "585820-:regulus:": {
+  "source": "2026-12-28T08:39:29.104Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "585820-:silthar:": {
+  "source": "2026-12-28T08:39:29.111Z",
+  "face": 0.124,
+  "regions": {
+   "eyes": {
+    "x": 0.341,
+    "y": 0.355,
+    "w": 0.302,
+    "h": 0.041
+   },
+   "mouth": {
+    "x": 0.411,
+    "y": 0.534,
+    "w": 0.169,
+    "h": 0.043
+   },
+   "ears": null
+  },
+  "mouthCurve": 0.576,
+  "method": "mesh"
+ },
+ "585820-:threb:": {
+  "source": "2026-12-28T08:39:29.118Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "589850-Leashed Soul Immerse": {
+  "source": "2026-12-28T08:39:29.844Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "589850-Leashed Soul Memories": {
+  "source": "2026-12-28T08:39:31.097Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "589850-Leashed Soul Original": {
+  "source": "2026-12-28T08:39:32.787Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "589850-:FishBeydo:": {
+  "source": "2026-12-28T08:39:33.047Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "589850-:HappyBeydo:": {
+  "source": "2026-12-28T08:39:33.055Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "589850-:LeafBeydo:": {
+  "source": "2026-12-28T08:39:33.063Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "589850-:SadBeydo:": {
+  "source": "2026-12-28T08:39:33.071Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "598480-World of One: Home": {
+  "source": "2026-12-28T08:39:33.797Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "598480-World of One: Lighthouse": {
+  "source": "2026-12-28T08:39:35.286Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "598480-World of One: Lighthouse 2": {
+  "source": "2026-12-28T08:39:36.214Z",
+  "face": 0.122,
+  "regions": {
+   "eyes": null,
+   "mouth": null,
+   "ears": null
+  },
+  "mouthCurve": null,
+  "method": "haar"
+ },
+ "598480-:woo_candles:": {
+  "source": "2026-12-28T08:39:36.479Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "598480-:woo_crow:": {
+  "source": "2026-12-28T08:39:36.486Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "598480-:woo_lighthouse:": {
+  "source": "2026-12-28T08:39:36.493Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "598480-:woo_one:": {
+  "source": "2026-12-28T08:39:36.498Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "598480-:woo_other:": {
+  "source": "2026-12-28T08:39:36.503Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "679990-A.I.": {
+  "source": "2026-12-28T08:39:37.008Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "679990-On Patrol": {
+  "source": "2026-12-28T08:39:37.996Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "679990-The Ascent": {
+  "source": "2026-12-28T08:39:38.914Z",
+  "face": 0.047,
+  "regions": {
+   "eyes": null,
+   "mouth": null,
+   "ears": null
+  },
+  "mouthCurve": null,
+  "method": "haar"
+ },
+ "931500-Alice Margatroid": {
+  "source": "2026-12-28T08:39:40.448Z",
+  "face": 0.074,
+  "regions": {
+   "eyes": null,
+   "mouth": null,
+   "ears": null
+  },
+  "mouthCurve": null,
+  "method": "haar"
+ },
+ "931500-Aya Shameimaru": {
+  "source": "2026-12-28T08:39:41.559Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "931500-Cirno": {
+  "source": "2026-12-28T08:39:42.465Z",
+  "face": 0.09,
+  "regions": {
+   "eyes": {
+    "x": 0.739,
+    "y": 0.45,
+    "w": 0.067,
+    "h": 0.067
+   },
+   "mouth": null,
+   "ears": null
+  },
+  "mouthCurve": null,
+  "method": "haar"
+ },
+ "931500-Marisa Kirisame": {
+  "source": "2026-12-28T08:39:43.415Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "931500-Momiji Inubashiri": {
+  "source": "2026-12-28T08:39:44.316Z",
+  "face": 0.068,
+  "regions": {
+   "eyes": null,
+   "mouth": null,
+   "ears": null
+  },
+  "mouthCurve": null,
+  "method": "haar"
+ },
+ "931500-Nitori Kawashiro": {
+  "source": "2026-12-28T08:39:45.295Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "931500-Rei'sen": {
+  "source": "2026-12-28T08:39:46.807Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "931500-Reimu Hakurei": {
+  "source": "2026-12-28T08:39:47.699Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "931500-Sanae Kochiya": {
+  "source": "2026-12-28T08:39:49.101Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "931500-:aya:": {
+  "source": "2026-12-28T08:39:49.367Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "931500-:flandre:": {
+  "source": "2026-12-28T08:39:49.375Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "931500-:mokou:": {
+  "source": "2026-12-28T08:39:49.383Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "931500-:patchouli:": {
+  "source": "2026-12-28T08:39:49.390Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "931500-:picon:": {
+  "source": "2026-12-28T08:39:49.398Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "931500-:reisen:": {
+  "source": "2026-12-28T08:39:49.406Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "931500-:sanae:": {
+  "source": "2026-12-28T08:39:49.414Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "931500-:tei:": {
+  "source": "2026-12-28T08:39:49.420Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "931500-:udonge:": {
+  "source": "2026-12-28T08:39:49.427Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ },
+ "931500-:yukkuri_m:": {
+  "source": "2026-12-28T08:39:49.434Z",
+  "face": 0,
+  "regions": null,
+  "mouthCurve": null,
+  "method": "none"
+ }
+}
