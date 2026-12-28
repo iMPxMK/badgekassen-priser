@@ -33,6 +33,9 @@ STEG = [
     ("Oppskrift", ["node", "scripts/life.js", "--recipes", "--funn"], miljo, 600),
     ("Skarpere emoticons, Vulkan uten skjermkort", vulkan_kommando, vk, 900),
 ]
+# Prøve 2: temaene er ferdige, og Vulkan er alt prøvd. PC-ens egne bilder skal ikke skarpes opp på nytt.
+UTEN = {"Tema (CLIP)", "Skarpere emoticons, Vulkan uten skjermkort"} | ({"Skarpere emoticons, prosessor"} if os.environ.get("BILDER") == "pc" else set())
+STEG = [s for s in STEG if s[0] not in UTEN]
 tider = []
 for navn, kommando, env, tak in STEG:
     print(f"::group::{navn}", flush=True)

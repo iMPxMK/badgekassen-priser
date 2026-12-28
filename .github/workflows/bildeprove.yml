@@ -15,10 +15,14 @@ concurrency:
 
 jobs:
   prove:
-    name: Lag bildene og sammenlign
+    name: Modellene på bilder fra ${{ matrix.bilder }}
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix: { bilder: [pc, github] }
     env:
+      BILDER: ${{ matrix.bilder }}
       HF_HOME: ${{ github.workspace }}/tools/hf
       LIFE_TOOLS: ${{ github.workspace }}/tools
       HF_HUB_DISABLE_TELEMETRY: "1"
@@ -57,11 +61,41 @@ jobs:
           echo "fe01c269cfd10cdef8e018ab66ebe750cf79c7af4d1f9c16c737e1295229bacc  realesrgan-x4plus-anime.bin" | sha256sum -c
           echo "2b8fb6e0ae4d2d85704ca08c119a2f5ea40add4f2ecd512eb7f4cd44b6127ed4  realesrgan-x4plus-anime.param" | sha256sum -c
       - name: Lag bildene
-        run: python verktoy/kjor.py
-      - name: Sammenlign med dem nettsiden bruker
         run: |
-          python verktoy/sammenlign.py
-          cat resultat/rapport.md >> "$GITHUB_STEP_SUMMARY"
+          python verktoy/klargjor.py
+          python verktoy/kjor.py
+          python -c "import cv2; print('cv2==' + cv2.__version__)" | tee -a resultat/versjoner.txt
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: resultat, path: resultat, retention-days: 14, if-no-files-found: ignore }
+        with:
+          name: del-${{ matrix.bilder }}
+          path: |
+            data/life*.json
+            public/life
+            public/emoticons
+            kilder
+            resultat
+          retention-days: 3
+          if-no-files-found: ignore
+
+  arsak:
+    name: Finn årsaken og lag arket
+    needs: prove
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/download-artifact@v4
+        with: { path: deler, pattern: "del-*" }
+      - name: Sammenlign og lag arket
+        run: |
+          pip install -q numpy pillow
+          python verktoy/arsak.py
+          cat ark/arsak.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: de-ni, path: ark, retention-days: 14, if-no-files-found: ignore }
