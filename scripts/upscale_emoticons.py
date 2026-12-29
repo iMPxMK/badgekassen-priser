@@ -157,6 +157,13 @@ def prepare_rgba8(im):
         out = im.convert("RGBA")  # palett + transparency, L/LA, RGB + tRNS og 16-bits RGBA går alle til 8-bits RGBA
     w, h = out.size
     px = list(out.getdata())
+    # Prøve 3: hva skal ligge skjult i de helt gjennomsiktige pikslene når modellen ser på bildet?
+    kant = os.environ.get("KANT", "nabo")
+    if kant == "uten":
+        return out
+    if kant == "mork":
+        out.putdata([p if p[3] > 0 else (0, 0, 0, 0) for p in px])
+        return out
     filled = [p[3] > 0 for p in px]
     for _ in range(w + h):
         nxt = filled[:]

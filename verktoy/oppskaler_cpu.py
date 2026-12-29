@@ -33,21 +33,33 @@ modell = Path(os.environ["MODELLER"]) / v.n
 if nett.load_param(f"{modell}.param") or nett.load_model(f"{modell}.bin"):
     raise SystemExit(f"Fikk ikke lest modellen {modell}")
 
-t0, antall = time.time(), 0
-for fil in sorted(inn.glob("*.png")):
-    bilde = np.asarray(Image.open(fil).convert("RGBA"))
-    h, w = bilde.shape[:2]
-    rgb = cv2.copyMakeBorder(bilde[:, :, :3].copy(), KANT, KANT, KANT, KANT, cv2.BORDER_REPLICATE)
-    chw = np.ascontiguousarray(rgb.transpose(2, 0, 1).astype(np.float32) / 255.0)
+
+
+def modell_4x(rgb):
+    """HxWx3 (0-255) gjennom modellen, tilbake som float i fire ganger størrelsen."""
+    h, w = rgb.shape[:2]
+    stor = cv2.copyMakeBorder(rgb, KANT, KANT, KANT, KANT, cv2.BORDER_REPLICATE)
+    chw = np.ascontiguousarray(stor.transpose(2, 0, 1).astype(np.float32) / 255.0)
     trekk = nett.create_extractor()
     trekk.input("data", ncnn.Mat(chw).clone())
     feil, svar = trekk.extract("output")
     if feil:
-        raise SystemExit(f"Modellen feilet på {fil.name}")
-    stor = np.array(svar).transpose(1, 2, 0)
+        raise SystemExit("Modellen feilet")
     k = KANT * skala
-    stor = np.clip(stor[k : k + h * skala, k : k + w * skala] * 255.0 + 0.5, 0, 255).astype(np.uint8)
-    alfa = cv2.resize(bilde[:, :, 3].astype(np.float32), (w * skala, h * skala), interpolation=cv2.INTER_CUBIC)
+    return np.array(svar).transpose(1, 2, 0)[k : k + h * skala, k : k + w * skala] * 255.0
+
+
+t0, antall = time.time(), 0
+for fil in sorted(inn.glob("*.png")):
+    bilde = np.asarray(Image.open(fil).convert("RGBA"))
+    h, w = bilde.shape[:2]
+    stor = np.clip(modell_4x(bilde[:, :, :3].copy()) + 0.5, 0, 255).astype(np.uint8)
+    if os.environ.get("KANT") == "modell":  # omrisset skarpes av modellen, som et gråtonebilde
+        alfa = modell_4x(np.repeat(bilde[:, :, 3:], 3, axis=2)).mean(axis=2)
+        alfa[alfa < 6] = 0
+        alfa[alfa > 249] = 255
+    else:
+        alfa = cv2.resize(bilde[:, :, 3].astype(np.float32), (w * skala, h * skala), interpolation=cv2.INTER_CUBIC)
     alfa = np.clip(alfa + 0.5, 0, 255).astype(np.uint8)
     Image.fromarray(np.dstack([stor, alfa])).save(ut / f"{fil.stem}.{v.f}", lossless=True)
     antall += 1
