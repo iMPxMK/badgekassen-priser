@@ -2,6 +2,8 @@
  * Reglene for testnettene, uten nett og filer, så de kan testes (tests/natt.test.js).
  *  - Vinduet: en natt kan starte fra 16:30 UTC og må være ferdig før 06:10 UTC. Er det under 3 t igjen, hoppes den over.
  *  - Én natt kjøres én gang. Etter tre fullførte netter starter ingen flere.
+ *  - Rekker ikke natta alle stegene i del 2 (GitHub starter av og til mange timer for sent), utsettes resten og går først neste natt.
+ *    Natta teller likevel, men bare når de utsatte stegene gikk natta før: ingen steg kan være borte to netter på rad.
  *  - Nye priser godtas bare når minst 90 % av spillene er med og minst 95 % av de 1 500 beste har fersk pris.
  */
 "use strict";
@@ -61,6 +63,32 @@ function godkjenn(for_, ny, start, beste = 1500) {
   return { feil, tall: { spill: Object.keys(spillNy).length, spillFor: spillFor.length, rader: ny.items.length, topp: topp.length, ferske } };
 }
 
+const IKKE_TID = "ikke nok tid";
+
+/** Stegene natta før ikke rakk, går først. Ellers samme rekkefølge */
+function rekkefolge(steg, forrige) {
+  const sist = new Set((forrige?.steg ?? []).filter((s) => s.resultat.includes(IKKE_TID)).map((s) => s.navn));
+  return [...steg.filter((s) => sist.has(s.navn)), ...steg.filter((s) => !sist.has(s.navn))];
+}
+
+/** Stegene i del 2: hvilke er utsatt til neste natt, hva må ses på, og teller natta? `forrige` = del2.json fra natta før, eller null */
+function vurderSteg(d2, forrige) {
+  const gikkSist = new Set((forrige?.steg ?? []).filter((s) => !s.resultat.startsWith("hoppet over")).map((s) => s.navn));
+  const ut = { utsatt: [], feil: [], teller: !d2.gaOpp };
+  for (const s of d2.steg) {
+    if (s.resultat === "ok") continue;
+    if (s.resultat.includes(IKKE_TID) && gikkSist.has(s.navn)) {
+      ut.utsatt.push(s.navn);
+      continue;
+    }
+    ut.feil.push(`${s.navn}: ${s.resultat}`);
+    if (s.resultat.startsWith("hoppet over")) ut.teller = false;
+  }
+  // rakk den ingen steg, er ikke del 2 prøvd
+  if (!d2.steg.some((s) => !s.resultat.startsWith("hoppet over"))) ut.teller = false;
+  return ut;
+}
+
 /** To sett priser { hash: usd } → hvor mange er like, og hvilke skiller seg med over 20 % og over 0,10 $ */
 function avvik(a, b) {
   const ut = { felles: 0, like: 0, over10: 0, mistet: 0, store: [] };
@@ -94,4 +122,4 @@ function stille(now, status) {
 const erStruping = (l) => /Steam struper oss \(|Steam struper \((?:\d|\?)|^\s*(?:429|403) fra Steam|Steam svarte HTTP (?:429|403)/.test(l) || /stopp(?:et)?(?: pent)?:? ?\(?Steam struper/i.test(l);
 const gaOpp = (l) => /Steam struper oss fortsatt|stopp(?:et)?(?: pent)?:? ?\(?Steam struper|Steam svarte HTTP (?:429|403)/i.test(l);
 
-module.exports = { NETTER, avgjor, avvik, erStruping, gaOpp, godkjenn, nattVindu, stille };
+module.exports = { IKKE_TID, NETTER, avgjor, avvik, erStruping, gaOpp, godkjenn, nattVindu, rekkefolge, stille, vurderSteg };

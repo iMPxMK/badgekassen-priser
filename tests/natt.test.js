@@ -1,7 +1,7 @@
 "use strict";
 const { test } = require("node:test");
 const assert = require("node:assert/strict");
-const { avgjor, avvik, erStruping, gaOpp, godkjenn, nattVindu, stille } = require("../scripts/natt-lib.js");
+const { avgjor, avvik, erStruping, gaOpp, godkjenn, nattVindu, rekkefolge, stille, vurderSteg } = require("../scripts/natt-lib.js");
 const s = require("../scripts/steam-search.js");
 const { classify } = require("../scripts/fetch-boosters.js");
 const ms = (x) => Date.parse(x);
@@ -38,6 +38,22 @@ test("godkjenning: 90 % av spillene og 95 % av de beste", () => {
   assert.equal(f(89, 95), 1);
   assert.equal(f(90, 94), 1);
   assert.equal(godkjenn(fil(100, 100), {}, t0).feil.length, 1);
+});
+test("del 2: det natta ikke rakk, går først neste natt, og ingen steg kan være borte to netter på rad", () => {
+  const d2 = (o, gaOpp = false) => ({ gaOpp, steg: Object.entries(o).map(([navn, resultat]) => ({ navn, resultat })) });
+  const tid = "hoppet over, ikke nok tid";
+  const hel = d2({ A: "ok", B: "ok", C: "ok" });
+  const sen = d2({ A: "ok", B: tid, C: tid });
+  assert.deepEqual(vurderSteg(hel, null), { utsatt: [], feil: [], teller: true });
+  assert.deepEqual(vurderSteg(sen, hel), { utsatt: ["B", "C"], feil: [], teller: true });
+  assert.deepEqual(vurderSteg(sen, sen), { utsatt: [], feil: [`B: ${tid}`, `C: ${tid}`], teller: false });
+  assert.equal(vurderSteg(sen, null).teller, false);
+  assert.equal(vurderSteg(d2({ A: tid, B: tid, C: tid }), hel).teller, false);
+  assert.equal(vurderSteg(d2({ A: "ok", B: "hoppet over, Steam strupet", C: "ok" }), hel).teller, false);
+  assert.equal(vurderSteg(d2({ A: "ok", B: "ok", C: "ok" }, true), hel).teller, false);
+  assert.deepEqual(vurderSteg(d2({ A: "ok", B: "kode 1", C: "ok" }), hel), { utsatt: [], feil: ["B: kode 1"], teller: true });
+  const navn = (f) => rekkefolge([{ navn: "A" }, { navn: "B" }, { navn: "C" }], f).map((s) => s.navn).join("");
+  assert.deepEqual([navn(null), navn(hel), navn(sen)], ["ABC", "ABC", "BCA"]);
 });
 test("avvik: over 20 % og over 0,10 $ er stort", () => {
   const a = avvik({ a: 1, b: 1, c: 0.1, d: 2, e: 5 }, { a: 1, b: 1.15, c: 0.15, d: 3, e: 0 });

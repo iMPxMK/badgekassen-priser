@@ -9,7 +9,8 @@ const fs = require("fs");
 const path = require("path");
 const zlib = require("zlib");
 const { spawn } = require("child_process");
-const { avvik, erStruping, gaOpp, godkjenn } = require("./natt-lib.js");
+const { forrigeDel2 } = require("./forrige.js");
+const { IKKE_TID, avvik, erStruping, gaOpp, godkjenn, rekkefolge } = require("./natt-lib.js");
 
 const ROOT = path.join(__dirname, "..");
 const T = path.join(ROOT, "t", "data");
@@ -116,10 +117,12 @@ async function del2() {
   const ut = { natt: process.env.NATT, prove: PROVE, start: iso(), steg: [], strupinger: 0, gaOpp: false };
   const del1r = fs.existsSync(path.join(UT, "del1.json")) ? les(path.join(UT, "del1.json")) : null;
   let stopp = !!del1r?.gaOpp;
-  for (const s of steg) {
+  // under ti minutter gir nesten ingenting: da er det bedre at steget går først neste natt
+  const minst = PROVE ? 120 : 600;
+  for (const s of PROVE ? steg : rekkefolge(steg, forrigeDel2(process.env.NATT))) {
     const tid = Math.min(s.min * 60, igjen() - 120);
-    if ((s.steam && stopp) || tid < 120) {
-      ut.steg.push({ navn: s.navn, resultat: tid < 120 ? "hoppet over, ikke nok tid" : "hoppet over, Steam strupet" });
+    if ((s.steam && stopp) || tid < minst) {
+      ut.steg.push({ navn: s.navn, resultat: s.steam && stopp ? "hoppet over, Steam strupet" : `hoppet over, ${IKKE_TID}` });
       continue;
     }
     console.log(`\n=== ${s.navn} (høyst ${Math.round(tid / 60)} min)`);
