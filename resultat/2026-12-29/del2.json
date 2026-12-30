@@ -1,0 +1,82 @@
+{
+ "natt": "2026-12-29",
+ "prove": false,
+ "start": "2026-12-30T01:41:22.660Z",
+ "steg": [
+  {
+   "navn": "Utsalgspriser",
+   "resultat": "ok",
+   "minutter": 36.6,
+   "strupinger": 0,
+   "poster": null,
+   "siste": [
+    "2000/7425 spill, 26271 priser, 271 kall, 1969 s",
+    "Ferdig: 2100 spill og 27692 priser på 300 kall (1 runder ikke hele, 0 ubrukelige svar, 0 nettfeil, 0 strupinger). Stoppet: kallbudsjettet er brukt.",
+    "I alt: 124344 priser i 8800 spill."
+   ]
+  },
+  {
+   "navn": "Gems-verdier",
+   "resultat": "ok",
+   "minutter": 4.7,
+   "strupinger": 0,
+   "poster": 3108,
+   "siste": [
+    "gem-verdier 25/30",
+    "Gem-verdier ferdig: 30 spill hentet nå, 3108 totalt.",
+    "Ferdig."
+   ]
+  },
+  {
+   "navn": "SteamCardExchange",
+   "resultat": "ok",
+   "minutter": 21.2,
+   "strupinger": 0,
+   "poster": 3297,
+   "siste": [
+    "kortpriser 400/400",
+    "Kortpriser ferdig: 400 hentet nå, 1697 av 1697 spill har priser.",
+    "Ferdig."
+   ]
+  },
+  {
+   "navn": "Boosterpakker",
+   "resultat": "ok",
+   "minutter": 19.3,
+   "strupinger": 0,
+   "poster": 2516,
+   "siste": [
+    "794580  794580-SNK HEROINES Tag Team Frenzy Booster Pack: 1,80 kr (205 kjøpsordre), utsalg 10,48 kr",
+    "1189070  1189070-Slimy Sextet Booster Pack: 4,99 kr (31 kjøpsordre), utsalg 8,39 kr",
+    "I fila: 2516 spill, 2504 med pakke (2242 med bilde), 2504 med pris."
+   ]
+  },
+  {
+   "navn": "Kortpriser",
+   "resultat": "ok",
+   "minutter": 16.4,
+   "strupinger": 0,
+   "poster": 1201,
+   "siste": [
+    "125/129 spill, 133 forespørsler",
+    "Ferdig etter 983 s og 137 forespørsler: 137 kortsøk, 808 kort (808 med pris), 0 tomme svar som ikke overskrev noe, 0 ubrukelige svar, 0 nettverksfeil, 0 strupinger.",
+    "I fila: 1201 spill, 9366 kort, 9366 med pris."
+   ]
+  },
+  {
+   "navn": "Billigste badges",
+   "resultat": "ok",
+   "minutter": 97,
+   "strupinger": 0,
+   "poster": 6364,
+   "siste": [
+    "ordrebøker 1750/1800 (94 min)",
+    "ordrebøker 1800/1800 (97 min)",
+    "billigste: ferdig, 1851 kall til Steam på 97 min"
+   ]
+  }
+ ],
+ "strupinger": 0,
+ "gaOpp": false,
+ "slutt": "2026-12-30T04:57:22.074Z"
+}
