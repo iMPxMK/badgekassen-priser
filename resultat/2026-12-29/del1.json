@@ -1,0 +1,113 @@
+{
+ "natt": "2026-12-29",
+ "prove": false,
+ "start": "2026-12-29T20:52:25.916Z",
+ "slutt": "2026-12-30T01:40:56.753Z",
+ "kode": 0,
+ "strupinger": 0,
+ "gaOpp": false,
+ "siste": [
+  "- Nett: 0 nettverksfeil, 0 strupinger, 0 uten valuta, kurs fra norges-bank",
+  "- Tid: 17308 sek",
+  "- Publisert: 3000 rader, 1697 spill"
+ ],
+ "godkjent": true,
+ "feil": [],
+ "tall": {
+  "spill": 1697,
+  "spillFor": 1691,
+  "rader": 3000,
+  "topp": 1500,
+  "ferske": 1500,
+  "oppslag": 5358,
+  "nettfeil": 0,
+  "utenPris": 0,
+  "eldreEnn7d": 514,
+  "utenSettpris": 0,
+  "hentet": 5167
+ },
+ "motForrige": {
+  "felles": 4246,
+  "like": 3388,
+  "over10": 513,
+  "mistet": 35,
+  "store": [
+   {
+    "h": "537180-:DM_Mimi:",
+    "fra": 11.9621,
+    "til": 4.57
+   },
+   {
+    "h": "617670-Red Clouds [Zup!]",
+    "fra": 9.86,
+    "til": 13.75
+   },
+   {
+    "h": "482990-:hgredrose:",
+    "fra": 7.21,
+    "til": 3.98
+   },
+   {
+    "h": "795040-Pure Black",
+    "fra": 8.6,
+    "til": 6.6
+   },
+   {
+    "h": "340880-Lunacy",
+    "fra": 4.04,
+    "til": 5.78
+   },
+   {
+    "h": "445420-Wings of a Warrior",
+    "fra": 4.4491,
+    "til": 2.77
+   },
+   {
+    "h": "1011590-Blood Moon",
+    "fra": 5.35,
+    "til": 7.02
+   },
+   {
+    "h": "222140-Garden Life",
+    "fra": 1.78,
+    "til": 0.15
+   },
+   {
+    "h": "1138100-Ayaria Dawn",
+    "fra": 6.17,
+    "til": 4.66
+   },
+   {
+    "h": "508900-Green Clouds",
+    "fra": 2.84,
+    "til": 4.28
+   },
+   {
+    "h": "1646790-:lifeNeeded:",
+    "fra": 2.15,
+    "til": 1.06
+   },
+   {
+    "h": "432950-Moon Rose",
+    "fra": 2.24,
+    "til": 1.2
+   },
+   {
+    "h": "535490-:amy97:",
+    "fra": 2.69,
+    "til": 1.66
+   },
+   {
+    "h": "296870-Watchers",
+    "fra": 4.39,
+    "til": 3.37
+   },
+   {
+    "h": "551550-RANK \"D\" (Profile Background)",
+    "fra": 3.62,
+    "til": 2.78
+   }
+  ],
+  "antallStore": 60
+ }
+}
