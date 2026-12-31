@@ -1,0 +1,113 @@
+{
+ "natt": "2026-12-30",
+ "prove": false,
+ "start": "2026-12-30T20:20:07.255Z",
+ "slutt": "2026-12-31T01:36:36.583Z",
+ "kode": 0,
+ "strupinger": 0,
+ "gaOpp": false,
+ "siste": [
+  "- Nett: 0 nettverksfeil, 0 strupinger, 0 uten valuta, kurs fra norges-bank",
+  "- Tid: 18987 sek",
+  "- Publisert: 3000 rader, 1698 spill"
+ ],
+ "godkjent": true,
+ "feil": [],
+ "tall": {
+  "spill": 1698,
+  "spillFor": 1697,
+  "rader": 3000,
+  "topp": 1500,
+  "ferske": 1500,
+  "oppslag": 5695,
+  "nettfeil": 0,
+  "utenPris": 0,
+  "eldreEnn7d": 538,
+  "utenSettpris": 0,
+  "hentet": 5483
+ },
+ "motForrige": {
+  "felles": 4393,
+  "like": 3369,
+  "over10": 764,
+  "mistet": 46,
+  "store": [
+   {
+    "h": "585190-:gummyegg:",
+    "fra": 1.81,
+    "til": 0.05
+   },
+   {
+    "h": "1011590-Blood Moon",
+    "fra": 7.02,
+    "til": 8.65
+   },
+   {
+    "h": "2727660-:BrokenFarted:",
+    "fra": 2.13,
+    "til": 0.5
+   },
+   {
+    "h": "1000470-The Paper Void",
+    "fra": 3.62,
+    "til": 2.04
+   },
+   {
+    "h": "508900-Green Clouds",
+    "fra": 4.28,
+    "til": 2.84
+   },
+   {
+    "h": "3180070-The Porch",
+    "fra": 4.06,
+    "til": 2.65
+   },
+   {
+    "h": "581760-Cucumber (Profile Background)",
+    "fra": 1.28,
+    "til": 0.04
+   },
+   {
+    "h": "551550-RANK \"D\" (Profile Background)",
+    "fra": 2.78,
+    "til": 1.56
+   },
+   {
+    "h": "648430-Midas",
+    "fra": 2.3808,
+    "til": 3.46
+   },
+   {
+    "h": "340250-Music Castle - Sunset",
+    "fra": 0.1186,
+    "til": 1
+   },
+   {
+    "h": "342360-Train of Afterlife",
+    "fra": 3.48,
+    "til": 2.6
+   },
+   {
+    "h": "733070-The Big One",
+    "fra": 1.62,
+    "til": 0.76
+   },
+   {
+    "h": "2004080-Pink Bedroom",
+    "fra": 0.95,
+    "til": 0.12
+   },
+   {
+    "h": "2422610-:ZoeyHeart:",
+    "fra": 3.69,
+    "til": 4.44
+   },
+   {
+    "h": "1057540-:ChristmasTree2:",
+    "fra": 1.57,
+    "til": 0.89
+   }
+  ],
+  "antallStore": 69
+ }
+}
